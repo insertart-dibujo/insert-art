@@ -291,25 +291,26 @@
       criterios: [
         ['2.3', 'Analyses, values and creates compositions inspired by nature, introducing basic compositional aspects and experimenting with at least two two-dimensional graphic techniques.'],
         ['5.2', 'Acquire and develop their own imagination through creative thinking whose messages are channelled through visual and audiovisual means, starting to integrate concepts such as reasoning, empathy and sensitivity.'],
+        ['5.3', 'Begin to discover and select the most suitable procedures and techniques in relation to the presentation and representation goals pursued.'],
         ['8.2', 'Recognise the communicative intention of different visual projects through the functions and resources of visual and audiovisual language, and begin to apply it in individual and group projects.']
       ],
       niveles: ['Insufficient (1–4)', 'Pass (5)', 'Good (6)', 'Very good (7–8)', 'Outstanding (9–10)'],
       criterio: 'Criterion',
       bloques: [
         ['Block 1. Sketchbook page (activity 1)', [
-          ['IL 3.1', 'Design of the beast', '2.3', 'Builds the beast with parts of three different animals; reproduces and isolates (left side) and applies it in the drawing.', ['No design, or the original animals cannot be recognised. Reproduce and isolate are missing.', 'Basic design; one animal can be recognised. Reproduce or isolate incomplete.', 'Beast with recognisable parts of three animals; reproduces and isolates correctly.', 'Well-resolved beast; the isolated details clearly appear in the design.', 'Very elaborate beast; meticulous observation and isolated details skilfully integrated.']],
-          ['IL 3.2', 'Layout and visual hierarchy', '8.2', 'Organises the page following the layout and explains and applies visual hierarchy.', ['Does not follow the layout; the page is messy.', 'Partly follows the layout; the hierarchy is unclear and not explained.', 'Follows the layout; explains visual hierarchy and applies it correctly.', 'Clear page; the beast dominates and title and name stand out with intention.', 'Very effective and creative page; hierarchy is explained and applied with varied resources.']],
-          ['IL 3.3', 'Shape, texture and colour code', '8.2', 'Explains these concepts (front and back) and applies them to the beast.', ['Does not explain the concepts or does not apply them.', 'Explains some very briefly; little application.', 'Explains the three concepts and applies them correctly.', 'Clear explanation with suitable vocabulary; shape (silhouette), textures and colour communicate the character.', 'Complete, personal explanation; shape, texture and colour very well integrated in the beast.']],
-          ['IL 3.4', 'Transform, associate, qualities and powers', '5.2', 'Explains how they transformed and associated the animals, and describes coherent qualities and powers.', ['Does not explain the operations; no qualities or powers.', 'Minimal explanation; qualities and powers loosely related to the beast.', 'Explains transform and associate; coherent qualities and powers.', 'Clear explanation of the resources used; character with its own identity.', 'Very original creature; reasoned explanation linking animals, appearance and powers.']]]],
+          ['IL 2.3.1', 'Composition inspired by nature', '2.3', 'Makes a composition inspired by nature: analyses three real animals, reproduces and isolates them from observation (left side) and builds their beast with them.', ['No design, or the original animals cannot be recognised. Reproduce and isolate are missing.', 'Basic design; one animal can be recognised. Reproduce or isolate incomplete.', 'Beast with recognisable parts of three animals; reproduces and isolates correctly.', 'Well-resolved beast; the isolated details clearly appear in the design.', 'Very elaborate beast; meticulous observation and isolated details skilfully integrated.']],
+          ['IL 8.2.1', 'Communicative intention of the page', '8.2', 'Recognises the communicative intention of visual hierarchy and begins to apply it on their page: follows the layout so that the beast, the title and the name are read first.', ['Does not follow the layout; the page is messy.', 'Partly follows the layout; the hierarchy is unclear and not explained.', 'Follows the layout; explains visual hierarchy and applies it correctly.', 'Clear page; the beast dominates and title and name stand out with intention.', 'Very effective and creative page; hierarchy is explained and applied with varied resources.']],
+          ['IL 8.2.2', 'Visual language resources: shape, texture and colour', '8.2', 'Recognises the resources of visual language (shape and silhouette, texture and colour code), explains them on the front and back and applies them to their beast.', ['Does not explain the concepts or does not apply them.', 'Explains some very briefly; little application.', 'Explains the three concepts and applies them correctly.', 'Clear explanation with suitable vocabulary; shape (silhouette), textures and colour communicate the character.', 'Complete, personal explanation; shape, texture and colour very well integrated in the beast.']],
+          ['IL 5.2.1', 'Own imagination and creative thinking', '5.2', 'Develops their own imagination with creative thinking: transforms and associates the three animals and gives their beast coherent qualities and powers, explained with reasoning.', ['Does not explain the operations; no qualities or powers.', 'Minimal explanation; qualities and powers loosely related to the beast.', 'Explains transform and associate; coherent qualities and powers.', 'Clear explanation of the resources used; character with its own identity.', 'Very original creature; reasoned explanation linking animals, appearance and powers.']]]],
         ['Block 2. Colour (activity 2)', [
-          ['IL 3.5', 'Colour theory', '8.2', 'Distinguishes additive and subtractive mixing, identifies complementary colours and warm and cool ranges.', ['Does not distinguish the concepts.', 'Distinguishes them with mistakes.', 'Distinguishes and explains them correctly.', 'Explains them with specific vocabulary and own examples.', 'Full command; relates the concepts to their own card.']],
-          ['IL 3.6', 'Element palette', '8.2', 'Creates a palette coherent with the element and uses the complementary colour as the focal point.', ['Palette unrelated to the element.', 'Partly related palette; no complementary colour.', 'Palette coherent with the element.', 'Coherent palette with intentional use of the complementary colour, and justifies it.', 'Very expressive, well-justified palette; careful mixing.']]]],
+          ['IL 8.2.3', 'Colour resources', '8.2', 'Recognises the resources of colour in visual language: distinguishes additive and subtractive mixing, complementary colours and warm and cool ranges.', ['Does not distinguish the concepts.', 'Distinguishes them with mistakes.', 'Distinguishes and explains them correctly.', 'Explains them with specific vocabulary and own examples.', 'Full command; relates the concepts to their own card.']],
+          ['IL 8.2.4', 'Applying colour: the element palette', '8.2', 'Begins to apply colour resources in their project: creates the palette of their element and uses the complementary colour as the focal point.', ['Palette unrelated to the element.', 'Partly related palette; no complementary colour.', 'Palette coherent with the element.', 'Coherent palette with intentional use of the complementary colour, and justifies it.', 'Very expressive, well-justified palette; careful mixing.']]]],
         ['Block 3. The final card (activity 3)', [
-          ['IL 3.7', 'Composition of the card', '2.3', 'Organises the card with balance, proportion and rhythm.', ['Messy or incomplete areas.', 'All areas are there, with careless distribution.', 'Ordered composition and suitable proportion between areas.', 'Intentional balance, good proportion and rhythm in the frame.', 'Very elaborate composition; balance, proportion and rhythm justified.']],
-          ['IL 3.8', 'Techniques and natural inspiration', '2.3', 'Makes the card with at least two graphic techniques based on the original animals.', ['A single technique, or the natural origin cannot be recognised.', 'Two techniques with basic control.', 'Two techniques used neatly; recognisable natural origin.', 'Masters two techniques and combines them with intention.', 'Excellent command; skilfully adds a third technique or texture.']],
-          ['IL 3.9', 'From sketchbook to card', '5.2', 'The final card develops and improves the beast designed in the sketchbook.', ['The card is unrelated to the sketchbook work.', 'Weak link; the beast hardly evolves.', 'The card clearly comes from the sketchbook design.', 'The beast evolves and improves on the initial design.', 'Very notable evolution; the card gathers and surpasses all previous work.']],
-          ['IL 3.10', 'Colour and hierarchy on the card', '8.2', 'Colour communicates the element and visual hierarchy orders the reading of the card.', ['Colour unrelated to the element; the main thing cannot be told apart.', 'Unclear colour and hierarchy.', 'Coherent colour and correct hierarchy.', 'Expressive colour with complementary; hierarchy reinforced with size or contrast.', 'Colour communicates the element without reading; very effective hierarchy.']],
-          ['IL 3.11', 'Oral presentation', '8.2', 'Presents their card and explains its communicative intention with specific vocabulary.', ['Does not explain their card.', 'Explains it very briefly, without specific vocabulary.', 'Uses some specific terms.', 'Justifies shape, colour and composition with suitable vocabulary.', 'Clear, complete argument; links intention and result.']]]]
+          ['IL 2.3.2', 'Basic composition elements', '2.3', 'Introduces basic composition elements on the card: organises it with balance, proportion and rhythm.', ['Messy or incomplete areas.', 'All areas are there, with careless distribution.', 'Ordered composition and suitable proportion between areas.', 'Intentional balance, good proportion and rhythm in the frame.', 'Very elaborate composition; balance, proportion and rhythm justified.']],
+          ['IL 5.3.1', 'Most suitable procedures and techniques', '5.3', 'Selects the most suitable procedures and techniques to represent their beast: combines at least two graphic techniques with intention.', ['A single technique, or techniques that do not suit what they want to represent.', 'Two techniques with basic control.', 'Two techniques used neatly, suited to what they represent.', 'Chooses and combines two techniques with intention.', 'Excellent selection; skilfully adds a third technique or texture.']],
+          ['IL 5.2.2', 'From imagination to card', '5.2', 'Develops their own imagination in the final card: the beast from the sketchbook evolves and improves until it conveys its message.', ['The card is unrelated to the sketchbook work.', 'Weak link; the beast hardly evolves.', 'The card clearly comes from the sketchbook design.', 'The beast evolves and improves on the initial design.', 'Very notable evolution; the card gathers and surpasses all previous work.']],
+          ['IL 8.2.5', 'Applying visual language on the card', '8.2', 'Applies visual language resources on the card: colour communicates the element and visual hierarchy orders its reading.', ['Colour unrelated to the element; the main thing cannot be told apart.', 'Unclear colour and hierarchy.', 'Coherent colour and correct hierarchy.', 'Expressive colour with complementary; hierarchy reinforced with size or contrast.', 'Colour communicates the element without reading; very effective hierarchy.']],
+          ['IL 8.2.6', 'Communicative intention of the card', '8.2', 'Recognises and explains to the group the communicative intention of their card, with specific vocabulary.', ['Does not explain their card.', 'Explains it very briefly, without specific vocabulary.', 'Uses some specific terms.', 'Justifies shape, colour and composition with suitable vocabulary.', 'Clear, complete argument; links intention and result.']]]]
       ]
     },
     form: {
@@ -320,37 +321,37 @@
         cols: ['Explains it', 'Applies it'],
         grupos: [
           ['Front of the page', [
-            ['IL 1.1', '8.2', 'Page layout: title at the top, name below, design in the centre and each concept in its area.', 'a'],
-            ['IL 1.2', '2.3', 'Design of the beast with recognisable parts of three different animals.', 'a'],
-            ['IL 1.3', '8.2', 'Visual hierarchy: the beast dominates the page; title and name stand out over the texts.', 'ea'],
-            ['IL 1.5', '2.3', 'Reproduce (left side): drawing parts of the animals from observation.', 'ea'],
-            ['IL 1.6', '2.3', 'Isolate (left side): enlarged details (magnifiers) that appear on the beast.', 'ea'],
-            ['IL 1.7', '8.2', 'Texture (bottom): tactile/visual difference and at least two marks applied.', 'ea'],
-            ['IL 1.8', '5.2', 'Qualities and powers (right side) coherent with the animals and the appearance.', 'e']]],
+            ['IL 8.2.1', '8.2', 'Page layout: title at the top, name below, design in the centre and each concept in its area.', 'a'],
+            ['IL 2.3.1', '2.3', 'Design of the beast with recognisable parts of three different animals.', 'a'],
+            ['IL 8.2.1', '8.2', 'Visual hierarchy: the beast dominates the page; title and name stand out over the texts.', 'ea'],
+            ['IL 2.3.1', '2.3', 'Reproduce (left side): drawing parts of the animals from observation.', 'ea'],
+            ['IL 2.3.1', '2.3', 'Isolate (left side): enlarged details (magnifiers) that appear on the beast.', 'ea'],
+            ['IL 8.2.2', '8.2', 'Texture (bottom): tactile/visual difference and at least two marks applied.', 'ea'],
+            ['IL 5.2.1', '5.2', 'Qualities and powers (right side) coherent with the animals and the appearance.', 'e']]],
           ['Back of the page', [
-            ['IL 1.9', '5.2', 'Transform: explains the operation and identifies the resources used.', 'ea'],
-            ['IL 1.10', '5.2', 'Associate: explains how and why the parts were combined.', 'ea'],
-            ['IL 1.11', '8.2', 'Shape: outline, silhouette, shape language and silhouette test.', 'ea']]]
+            ['IL 5.2.1', '5.2', 'Transform: explains the operation and identifies the resources used.', 'ea'],
+            ['IL 5.2.1', '5.2', 'Associate: explains how and why the parts were combined.', 'ea'],
+            ['IL 8.2.2', '8.2', 'Shape: outline, silhouette, shape language and silhouette test.', 'ea']]]
         ]
       },
       escala: {
         titulo: 'Colour rating scale · activity 2',
         niveles: ['Beginning', 'In progress', 'Achieved', 'Outstanding'],
         items: [
-          ['IL 2.1', 'Distinguishes additive and subtractive mixing and identifies their primaries and secondaries.'],
-          ['IL 2.2', 'Obtains the secondaries by subtractive mixing with class materials.'],
-          ['IL 2.3', 'Identifies the pairs of complementary colours on the colour wheel.'],
-          ['IL 2.4', 'Tells warm and cool ranges apart and links them to sensations.'],
-          ['IL 2.5', 'Creates a palette coherent with their creature’s element.'],
-          ['IL 2.6', 'Uses the complementary colour as the focal point.'],
-          ['IL 2.7', 'Justifies their palette with specific vocabulary.']
+          ['IL 8.2.3', 'Distinguishes additive and subtractive mixing and identifies their primaries and secondaries.'],
+          ['IL 8.2.3', 'Obtains the secondaries by subtractive mixing with class materials.'],
+          ['IL 8.2.3', 'Identifies the pairs of complementary colours on the colour wheel.'],
+          ['IL 8.2.3', 'Tells warm and cool ranges apart and links them to sensations.'],
+          ['IL 8.2.4', 'Creates a palette coherent with their creature’s element.'],
+          ['IL 8.2.4', 'Uses the complementary colour as the focal point.'],
+          ['IL 8.2.4', 'Justifies their palette with specific vocabulary.']
         ]
       },
       diana: {
         titulo: 'Progress target · activity 3',
         intro: 'Each axis is one aspect of the card. Tap the ring you are on: the further out, the better. Use the 1st review halfway through and the 2nd at the end, and compare the two targets.',
         niveles: ['Beginning', 'In progress', 'Achieved', 'Outstanding'],
-        ejes: [['Composition', 'IL 3.7'], ['Techniques', 'IL 3.8'], ['Sketchbook to card', 'IL 3.9'], ['Colour and hierarchy', 'IL 3.10'], ['Oral presentation', 'IL 3.11']],
+        ejes: [['Composition', 'IL 2.3.2'], ['Techniques', 'IL 5.3.1'], ['Sketchbook to card', 'IL 5.2.2'], ['Colour and hierarchy', 'IL 8.2.5'], ['Oral presentation', 'IL 8.2.6']],
         rondas: ['1st review', '2nd review']
       }
     },

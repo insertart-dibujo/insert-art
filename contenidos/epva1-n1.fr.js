@@ -291,25 +291,26 @@
       criterios: [
         ['2.3', 'Analyse, apprécie et réalise des compositions inspirées de la nature en introduisant des notions de composition de base et en expérimentant au moins deux techniques graphiques en deux dimensions.'],
         ['5.2', 'Acquérir et développer son imaginaire propre grâce à une pensée créative dont les messages passent par des moyens plastiques, visuels et audiovisuels, en commençant à intégrer des notions comme la raison, l’empathie ou la sensibilité.'],
+        ['5.3', 'Commencer à découvrir et à sélectionner les procédés et les techniques les plus adaptés aux fins de présentation et de représentation poursuivies.'],
         ['8.2', 'Reconnaître l’intention de communication de différents projets plastiques à partir des fonctions et des ressources du langage visuel et audiovisuel, et commencer à l’appliquer dans des projets individuels et collectifs.']
       ],
       niveles: ['Insuffisant (1–4)', 'Passable (5)', 'Assez bien (6)', 'Bien (7–8)', 'Très bien (9–10)'],
       criterio: 'Critère',
       bloques: [
         ['Bloc 1. Page du carnet d’artiste (activité 1)', [
-          ['IL 3.1', 'Dessin de la bête', '2.3', 'Construit la bête avec des parties de trois animaux différents ; reproduit et isole (côté gauche) et l’applique au dessin.', ['Pas de dessin, ou on ne reconnaît pas les animaux d’origine. Reproduire et isoler manquent.', 'Dessin de base ; on reconnaît un animal. Reproduire ou isoler incomplets.', 'Bête avec des parties reconnaissables de trois animaux ; reproduit et isole correctement.', 'Bête bien réussie ; les détails isolés apparaissent clairement dans le dessin.', 'Bête très élaborée ; observation minutieuse et détails isolés intégrés avec justesse.']],
-          ['IL 3.2', 'Mise en page et hiérarchie visuelle', '8.2', 'Organise la page selon le schéma, explique et applique la hiérarchie visuelle.', ['Ne suit pas le schéma ; la page est désordonnée.', 'Suit le schéma en partie ; la hiérarchie est peu claire et n’est pas expliquée.', 'Suit le schéma ; explique la hiérarchie visuelle et l’applique correctement.', 'Page claire ; la bête domine, titre et nom ressortent avec intention.', 'Page très efficace et créative ; la hiérarchie est expliquée et appliquée avec des moyens variés.']],
-          ['IL 3.3', 'Forme, texture et code couleur', '8.2', 'Explique ces notions (recto et verso) et les applique à la bête.', ['N’explique pas les notions ou ne les applique pas.', 'En explique certaines très brièvement ; peu d’application.', 'Explique les trois notions et les applique correctement.', 'Explication claire avec un vocabulaire adapté ; la forme (silhouette), les textures et la couleur communiquent le caractère.', 'Explication complète et personnelle ; forme, texture et couleur très bien intégrées à la bête.']],
-          ['IL 3.4', 'Transformer, associer, qualités et pouvoirs', '5.2', 'Explique comment il a transformé et associé les animaux et décrit des qualités et pouvoirs cohérents.', ['N’explique pas les opérations ; ni qualités ni pouvoirs.', 'Explication minimale ; qualités et pouvoirs peu liés à la bête.', 'Explique transformer et associer ; qualités et pouvoirs cohérents.', 'Explication claire des procédés utilisés ; personnage à l’identité propre.', 'Créature très originale ; explication raisonnée qui relie animaux, apparence et pouvoirs.']]]],
+          ['IL 2.3.1', 'Composition inspirée de la nature', '2.3', 'Réalise une composition inspirée de la nature : analyse trois animaux réels, les reproduit et les isole par l’observation (côté gauche) et construit avec eux sa bête.', ['Pas de dessin, ou on ne reconnaît pas les animaux d’origine. Reproduire et isoler manquent.', 'Dessin de base ; on reconnaît un animal. Reproduire ou isoler incomplets.', 'Bête avec des parties reconnaissables de trois animaux ; reproduit et isole correctement.', 'Bête bien réussie ; les détails isolés apparaissent clairement dans le dessin.', 'Bête très élaborée ; observation minutieuse et détails isolés intégrés avec justesse.']],
+          ['IL 8.2.1', 'Intention de communication de la page', '8.2', 'Reconnaît l’intention de communication de la hiérarchie visuelle et commence à l’appliquer sur sa page : suit le schéma pour que la bête, le titre et le nom se lisent en premier.', ['Ne suit pas le schéma ; la page est désordonnée.', 'Suit le schéma en partie ; la hiérarchie est peu claire et n’est pas expliquée.', 'Suit le schéma ; explique la hiérarchie visuelle et l’applique correctement.', 'Page claire ; la bête domine, titre et nom ressortent avec intention.', 'Page très efficace et créative ; la hiérarchie est expliquée et appliquée avec des moyens variés.']],
+          ['IL 8.2.2', 'Ressources du langage visuel : forme, texture et couleur', '8.2', 'Reconnaît les ressources du langage visuel (forme et silhouette, texture et code couleur), les explique au recto et au verso et les applique à sa bête.', ['N’explique pas les notions ou ne les applique pas.', 'En explique certaines très brièvement ; peu d’application.', 'Explique les trois notions et les applique correctement.', 'Explication claire avec un vocabulaire adapté ; la forme (silhouette), les textures et la couleur communiquent le caractère.', 'Explication complète et personnelle ; forme, texture et couleur très bien intégrées à la bête.']],
+          ['IL 5.2.1', 'Imaginaire propre et pensée créative', '5.2', 'Développe son imaginaire propre avec une pensée créative : transforme et associe les trois animaux et donne à sa bête des qualités et des pouvoirs cohérents, expliqués avec raison.', ['N’explique pas les opérations ; ni qualités ni pouvoirs.', 'Explication minimale ; qualités et pouvoirs peu liés à la bête.', 'Explique transformer et associer ; qualités et pouvoirs cohérents.', 'Explication claire des procédés utilisés ; personnage à l’identité propre.', 'Créature très originale ; explication raisonnée qui relie animaux, apparence et pouvoirs.']]]],
         ['Bloc 2. La couleur (activité 2)', [
-          ['IL 3.5', 'Théorie de la couleur', '8.2', 'Distingue synthèse additive et soustractive, identifie les complémentaires et les gammes chaudes et froides.', ['Ne distingue pas les notions.', 'Les distingue avec des erreurs.', 'Les distingue et les explique correctement.', 'Les explique avec un vocabulaire spécifique et des exemples personnels.', 'Maîtrise complète ; relie les notions à sa propre carte.']],
-          ['IL 3.6', 'Palette de l’élément', '8.2', 'Crée une palette cohérente avec l’élément et utilise la complémentaire comme point d’attention.', ['Palette sans rapport avec l’élément.', 'Palette en partie liée ; sans complémentaire.', 'Palette cohérente avec l’élément.', 'Palette cohérente avec un usage voulu de la complémentaire, et la justifie.', 'Palette très expressive et bien justifiée ; mélanges soignés.']]]],
+          ['IL 8.2.3', 'Ressources de la couleur', '8.2', 'Reconnaît les ressources de la couleur dans le langage visuel : distingue la synthèse additive et soustractive, les complémentaires et les gammes chaudes et froides.', ['Ne distingue pas les notions.', 'Les distingue avec des erreurs.', 'Les distingue et les explique correctement.', 'Les explique avec un vocabulaire spécifique et des exemples personnels.', 'Maîtrise complète ; relie les notions à sa propre carte.']],
+          ['IL 8.2.4', 'Appliquer la couleur : la palette de l’élément', '8.2', 'Commence à appliquer les ressources de la couleur dans son projet : crée la palette de son élément et utilise la complémentaire comme point d’attention.', ['Palette sans rapport avec l’élément.', 'Palette en partie liée ; sans complémentaire.', 'Palette cohérente avec l’élément.', 'Palette cohérente avec un usage voulu de la complémentaire, et la justifie.', 'Palette très expressive et bien justifiée ; mélanges soignés.']]]],
         ['Bloc 3. La carte finale (activité 3)', [
-          ['IL 3.7', 'Composition de la carte', '2.3', 'Organise la carte avec équilibre, proportion et rythme.', ['Zones désordonnées ou incomplètes.', 'Toutes les zones sont là, avec une répartition peu soignée.', 'Composition ordonnée et proportion adaptée entre les zones.', 'Équilibre voulu, bonne proportion et rythme dans le cadre.', 'Composition très élaborée ; équilibre, proportion et rythme justifiés.']],
-          ['IL 3.8', 'Techniques et inspiration naturelle', '2.3', 'Réalise la carte avec au moins deux techniques graphiques à partir des animaux d’origine.', ['Une seule technique, ou on ne reconnaît pas l’origine naturelle.', 'Deux techniques avec une maîtrise de base.', 'Deux techniques utilisées proprement ; origine naturelle reconnaissable.', 'Maîtrise deux techniques et les combine avec intention.', 'Excellente maîtrise ; ajoute avec justesse une troisième technique ou texture.']],
-          ['IL 3.9', 'Du carnet à la carte', '5.2', 'La carte finale développe et améliore la bête conçue dans le carnet.', ['La carte n’a pas de rapport avec le travail du carnet.', 'Lien faible ; la bête évolue à peine.', 'La carte part clairement du dessin du carnet.', 'La bête évolue et s’améliore par rapport au dessin initial.', 'Évolution très nette ; la carte reprend et dépasse tout le travail précédent.']],
-          ['IL 3.10', 'Couleur et hiérarchie sur la carte', '8.2', 'La couleur communique l’élément et la hiérarchie visuelle ordonne la lecture de la carte.', ['Couleur sans rapport avec l’élément ; on ne distingue pas l’essentiel.', 'Couleur et hiérarchie peu claires.', 'Couleur cohérente et hiérarchie correcte.', 'Couleur expressive avec complémentaire ; hiérarchie renforcée par la taille ou le contraste.', 'La couleur communique l’élément sans lire ; hiérarchie très efficace.']],
-          ['IL 3.11', 'Présentation orale', '8.2', 'Présente sa carte et explique son intention de communication avec un vocabulaire spécifique.', ['N’explique pas sa carte.', 'L’explique très brièvement, sans vocabulaire spécifique.', 'Utilise quelques termes spécifiques.', 'Justifie forme, couleur et composition avec un vocabulaire adapté.', 'Argumentation claire et complète ; relie intention et résultat.']]]]
+          ['IL 2.3.2', 'Aspects de base de la composition', '2.3', 'Introduit des aspects de base de la composition dans la carte : l’organise avec équilibre, proportion et rythme.', ['Zones désordonnées ou incomplètes.', 'Toutes les zones sont là, avec une répartition peu soignée.', 'Composition ordonnée et proportion adaptée entre les zones.', 'Équilibre voulu, bonne proportion et rythme dans le cadre.', 'Composition très élaborée ; équilibre, proportion et rythme justifiés.']],
+          ['IL 5.3.1', 'Procédés et techniques les plus adaptés', '5.3', 'Sélectionne les procédés et les techniques les plus adaptés pour représenter sa bête : combine au moins deux techniques graphiques et plastiques avec intention.', ['Une seule technique, ou des techniques qui ne conviennent pas à ce qu’il veut représenter.', 'Deux techniques avec un contrôle de base.', 'Deux techniques propres, adaptées à ce qu’il représente.', 'Choisit et combine deux techniques avec intention.', 'Excellente sélection ; ajoute avec justesse une troisième technique ou texture.']],
+          ['IL 5.2.2', 'De l’imaginaire à la carte', '5.2', 'Développe son imaginaire propre dans la carte finale : la bête du carnet évolue et s’améliore jusqu’à transmettre son message.', ['La carte n’a pas de rapport avec le travail du carnet.', 'Lien faible ; la bête évolue à peine.', 'La carte part clairement du dessin du carnet.', 'La bête évolue et s’améliore par rapport au dessin initial.', 'Évolution très nette ; la carte reprend et dépasse tout le travail précédent.']],
+          ['IL 8.2.5', 'Appliquer le langage visuel sur la carte', '8.2', 'Applique les ressources du langage visuel sur la carte : la couleur communique l’élément et la hiérarchie visuelle ordonne sa lecture.', ['Couleur sans rapport avec l’élément ; on ne distingue pas l’essentiel.', 'Couleur et hiérarchie peu claires.', 'Couleur cohérente et hiérarchie correcte.', 'Couleur expressive avec complémentaire ; hiérarchie renforcée par la taille ou le contraste.', 'La couleur communique l’élément sans lire ; hiérarchie très efficace.']],
+          ['IL 8.2.6', 'Intention de communication de la carte', '8.2', 'Reconnaît et explique au groupe l’intention de communication de sa carte, avec un vocabulaire spécifique.', ['N’explique pas sa carte.', 'L’explique très brièvement, sans vocabulaire spécifique.', 'Utilise quelques termes spécifiques.', 'Justifie forme, couleur et composition avec un vocabulaire adapté.', 'Argumentation claire et complète ; relie intention et résultat.']]]]
       ]
     },
     form: {
@@ -320,37 +321,37 @@
         cols: ['Il l’explique', 'Il l’applique'],
         grupos: [
           ['Recto de la page', [
-            ['IL 1.1', '8.2', 'Mise en page : titre en haut, nom en dessous, dessin au centre et chaque notion dans sa zone.', 'a'],
-            ['IL 1.2', '2.3', 'Dessin de la bête avec des parties reconnaissables de trois animaux différents.', 'a'],
-            ['IL 1.3', '8.2', 'Hiérarchie visuelle : la bête domine la page ; titre et nom ressortent sur les textes.', 'ea'],
-            ['IL 1.5', '2.3', 'Reproduire (côté gauche) : dessin d’observation de parties des animaux.', 'ea'],
-            ['IL 1.6', '2.3', 'Isoler (côté gauche) : détails agrandis (loupes) qui apparaissent sur la bête.', 'ea'],
-            ['IL 1.7', '8.2', 'Texture (en bas) : différence tactile/visuelle et au moins deux graphismes appliqués.', 'ea'],
-            ['IL 1.8', '5.2', 'Qualités et pouvoirs (côté droit) cohérents avec les animaux et l’apparence.', 'e']]],
+            ['IL 8.2.1', '8.2', 'Mise en page : titre en haut, nom en dessous, dessin au centre et chaque notion dans sa zone.', 'a'],
+            ['IL 2.3.1', '2.3', 'Dessin de la bête avec des parties reconnaissables de trois animaux différents.', 'a'],
+            ['IL 8.2.1', '8.2', 'Hiérarchie visuelle : la bête domine la page ; titre et nom ressortent sur les textes.', 'ea'],
+            ['IL 2.3.1', '2.3', 'Reproduire (côté gauche) : dessin d’observation de parties des animaux.', 'ea'],
+            ['IL 2.3.1', '2.3', 'Isoler (côté gauche) : détails agrandis (loupes) qui apparaissent sur la bête.', 'ea'],
+            ['IL 8.2.2', '8.2', 'Texture (en bas) : différence tactile/visuelle et au moins deux graphismes appliqués.', 'ea'],
+            ['IL 5.2.1', '5.2', 'Qualités et pouvoirs (côté droit) cohérents avec les animaux et l’apparence.', 'e']]],
           ['Verso de la page', [
-            ['IL 1.9', '5.2', 'Transformer : explique l’opération et identifie les procédés utilisés.', 'ea'],
-            ['IL 1.10', '5.2', 'Associer : explique comment et pourquoi il a combiné les parties.', 'ea'],
-            ['IL 1.11', '8.2', 'La forme : contour, silhouette, langage des formes et test de la silhouette.', 'ea']]]
+            ['IL 5.2.1', '5.2', 'Transformer : explique l’opération et identifie les procédés utilisés.', 'ea'],
+            ['IL 5.2.1', '5.2', 'Associer : explique comment et pourquoi il a combiné les parties.', 'ea'],
+            ['IL 8.2.2', '8.2', 'La forme : contour, silhouette, langage des formes et test de la silhouette.', 'ea']]]
         ]
       },
       escala: {
         titulo: 'Échelle d’appréciation de la couleur · activité 2',
         niveles: ['Débutant', 'En cours', 'Acquis', 'Remarquable'],
         items: [
-          ['IL 2.1', 'Distingue synthèse additive et soustractive et identifie leurs primaires et secondaires.'],
-          ['IL 2.2', 'Obtient les secondaires par mélange soustractif avec le matériel de classe.'],
-          ['IL 2.3', 'Identifie les paires de complémentaires sur le cercle chromatique.'],
-          ['IL 2.4', 'Distingue gammes chaudes et froides et les associe à des sensations.'],
-          ['IL 2.5', 'Crée une palette cohérente avec l’élément de sa créature.'],
-          ['IL 2.6', 'Utilise la complémentaire comme point d’attention.'],
-          ['IL 2.7', 'Justifie sa palette avec un vocabulaire spécifique.']
+          ['IL 8.2.3', 'Distingue synthèse additive et soustractive et identifie leurs primaires et secondaires.'],
+          ['IL 8.2.3', 'Obtient les secondaires par mélange soustractif avec le matériel de classe.'],
+          ['IL 8.2.3', 'Identifie les paires de complémentaires sur le cercle chromatique.'],
+          ['IL 8.2.3', 'Distingue gammes chaudes et froides et les associe à des sensations.'],
+          ['IL 8.2.4', 'Crée une palette cohérente avec l’élément de sa créature.'],
+          ['IL 8.2.4', 'Utilise la complémentaire comme point d’attention.'],
+          ['IL 8.2.4', 'Justifie sa palette avec un vocabulaire spécifique.']
         ]
       },
       diana: {
         titulo: 'Cible de progrès · activité 3',
         intro: 'Chaque axe est un aspect de la carte. Touche l’anneau où tu te trouves : plus c’est vers l’extérieur, mieux c’est. Utilise la 1re révision à mi-parcours et la 2e à la fin, et compare les deux cibles.',
         niveles: ['Débutant', 'En cours', 'Acquis', 'Remarquable'],
-        ejes: [['Composition', 'IL 3.7'], ['Techniques', 'IL 3.8'], ['Du carnet à la carte', 'IL 3.9'], ['Couleur et hiérarchie', 'IL 3.10'], ['Présentation orale', 'IL 3.11']],
+        ejes: [['Composition', 'IL 2.3.2'], ['Techniques', 'IL 5.3.1'], ['Du carnet à la carte', 'IL 5.2.2'], ['Couleur et hiérarchie', 'IL 8.2.5'], ['Présentation orale', 'IL 8.2.6']],
         rondas: ['1re révision', '2e révision']
       }
     },

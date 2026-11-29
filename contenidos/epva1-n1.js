@@ -360,25 +360,26 @@
       criterios: [
         ['2.3', 'Analiza, valora y realiza composiciones inspiradas en la naturaleza introduciendo aspectos básicos compositivos y experimentando al menos con dos técnicas de expresión gráfico-plásticas bidimensionales.'],
         ['5.2', 'Adquirir y desarrollar el imaginario propio a través de la implementación de un pensamiento creativo caracterizado por mensajes cuya canalización discurre a través de cauces plásticos, visuales y audiovisuales, favoreciendo el comienzo de la integración de conceptos como la racionalidad, la empatía o la sensibilidad.'],
+        ['5.3', 'Empezar a descubrir y seleccionar aquellos procedimientos y técnicas más idóneos en relación con los fines de presentación y representación perseguidos.'],
         ['8.2', 'Reconocer la intención comunicativa de distintos proyectos plásticos desde las distintas funciones y recursos que tiene el lenguaje visual y audiovisual y comenzar con su aplicación dentro del desarrollo proyectual individual y colectivo.']
       ],
       niveles: ['Insuficiente (1–4)', 'Suficiente (5)', 'Bien (6)', 'Notable (7–8)', 'Sobresaliente (9–10)'],
       criterio: 'Criterio',
       bloques: [
         ['Bloque 1. Página del cuaderno de artista (actividad 1)', [
-          ['IL 3.1', 'Diseño de la bestia', '2.3', 'Construye la bestia con partes de tres animales distintos; reproduce y aísla (lateral izquierdo) y lo aplica en el dibujo.', ['No hay diseño, o no se reconocen los animales de origen. Faltan reproducir y aislar.', 'Diseño básico; se reconoce algún animal. Reproducir o aislar incompletos.', 'Bestia con partes reconocibles de tres animales; reproduce y aísla de forma correcta.', 'Bestia bien resuelta; los detalles aislados aparecen claramente en el diseño.', 'Bestia muy elaborada; observación minuciosa y detalles aislados integrados con acierto.']],
-          ['IL 3.2', 'Distribución y jerarquía visual', '8.2', 'Organiza la página según el esquema y explica y aplica la jerarquía visual.', ['No sigue el esquema; la página está desordenada.', 'Sigue el esquema en parte; la jerarquía es poco clara y no la explica.', 'Sigue el esquema; explica la jerarquía visual y la aplica correctamente.', 'Página clara; la bestia domina y título y nombre destacan con intención.', 'Página muy eficaz y creativa; la jerarquía se explica y se aplica con recursos variados.']],
-          ['IL 3.3', 'Forma, textura y código de color', '8.2', 'Explica estos conceptos (anverso y reverso) y los aplica en la bestia.', ['No explica los conceptos o no los aplica.', 'Explica alguno de forma muy breve; aplicación escasa.', 'Explica los tres conceptos y los aplica de forma correcta.', 'Explicación clara con vocabulario adecuado; la forma (silueta), las texturas y el color comunican el carácter.', 'Explicación completa y personal; forma, textura y color muy bien integrados en la bestia.']],
-          ['IL 3.4', 'Transformar, asociar, cualidades y poderes', '5.2', 'Explica cómo ha transformado y asociado los animales, y describe cualidades y poderes coherentes.', ['No explica las operaciones; sin cualidades ni poderes.', 'Explicación mínima; cualidades y poderes poco relacionados con la bestia.', 'Explica transformar y asociar; cualidades y poderes coherentes.', 'Explicación clara de los recursos usados; personaje con identidad propia.', 'Criatura muy original; explicación razonada que une animales, aspecto y poderes.']]]],
+          ['IL 2.3.1', 'Composición inspirada en la naturaleza', '2.3', 'Realiza una composición inspirada en la naturaleza: analiza tres animales reales, los reproduce y los aísla por observación (lateral izquierdo) y construye con ellos su bestia.', ['No hay diseño, o no se reconocen los animales de origen. Faltan reproducir y aislar.', 'Diseño básico; se reconoce algún animal. Reproducir o aislar incompletos.', 'Bestia con partes reconocibles de tres animales; reproduce y aísla de forma correcta.', 'Bestia bien resuelta; los detalles aislados aparecen claramente en el diseño.', 'Bestia muy elaborada; observación minuciosa y detalles aislados integrados con acierto.']],
+          ['IL 8.2.1', 'Intención comunicativa de la página', '8.2', 'Reconoce la intención comunicativa de la jerarquía visual y comienza a aplicarla en su página: sigue el esquema para que la bestia, el título y el nombre se lean primero.', ['No sigue el esquema; la página está desordenada.', 'Sigue el esquema en parte; la jerarquía es poco clara y no la explica.', 'Sigue el esquema; explica la jerarquía visual y la aplica correctamente.', 'Página clara; la bestia domina y título y nombre destacan con intención.', 'Página muy eficaz y creativa; la jerarquía se explica y se aplica con recursos variados.']],
+          ['IL 8.2.2', 'Recursos del lenguaje visual: forma, textura y color', '8.2', 'Reconoce los recursos del lenguaje visual (forma y silueta, textura y código de color), los explica en el anverso y el reverso y los aplica en su bestia.', ['No explica los conceptos o no los aplica.', 'Explica alguno de forma muy breve; aplicación escasa.', 'Explica los tres conceptos y los aplica de forma correcta.', 'Explicación clara con vocabulario adecuado; la forma (silueta), las texturas y el color comunican el carácter.', 'Explicación completa y personal; forma, textura y color muy bien integrados en la bestia.']],
+          ['IL 5.2.1', 'Imaginario propio y pensamiento creativo', '5.2', 'Desarrolla su imaginario propio con pensamiento creativo: transforma y asocia los tres animales y da a su bestia cualidades y poderes coherentes, explicados con racionalidad.', ['No explica las operaciones; sin cualidades ni poderes.', 'Explicación mínima; cualidades y poderes poco relacionados con la bestia.', 'Explica transformar y asociar; cualidades y poderes coherentes.', 'Explicación clara de los recursos usados; personaje con identidad propia.', 'Criatura muy original; explicación razonada que une animales, aspecto y poderes.']]]],
         ['Bloque 2. El color (actividad 2)', [
-          ['IL 3.5', 'Teoría del color', '8.2', 'Distingue mezcla aditiva y sustractiva, identifica complementarios y gamas cálidas y frías.', ['No distingue los conceptos.', 'Los distingue con errores.', 'Los distingue y los explica correctamente.', 'Los explica con vocabulario específico y ejemplos propios.', 'Dominio completo; relaciona los conceptos con su propia carta.']],
-          ['IL 3.6', 'Paleta del elemento', '8.2', 'Crea una paleta coherente con el elemento y usa el complementario como punto de atención.', ['Paleta sin relación con el elemento.', 'Paleta relacionada de forma parcial; sin complementario.', 'Paleta coherente con el elemento.', 'Paleta coherente con uso intencionado del complementario, y la justifica.', 'Paleta muy expresiva y bien justificada; mezclas cuidadas.']]]],
+          ['IL 8.2.3', 'Recursos del color', '8.2', 'Reconoce los recursos del color en el lenguaje visual: distingue la mezcla aditiva y la sustractiva, los complementarios y las gamas cálidas y frías.', ['No distingue los conceptos.', 'Los distingue con errores.', 'Los distingue y los explica correctamente.', 'Los explica con vocabulario específico y ejemplos propios.', 'Dominio completo; relaciona los conceptos con su propia carta.']],
+          ['IL 8.2.4', 'Aplicación del color: la paleta del elemento', '8.2', 'Comienza a aplicar los recursos del color en su proyecto: crea la paleta de su elemento y usa el complementario como punto de atención.', ['Paleta sin relación con el elemento.', 'Paleta relacionada de forma parcial; sin complementario.', 'Paleta coherente con el elemento.', 'Paleta coherente con uso intencionado del complementario, y la justifica.', 'Paleta muy expresiva y bien justificada; mezclas cuidadas.']]]],
         ['Bloque 3. La carta final (actividad 3)', [
-          ['IL 3.7', 'Composición de la carta', '2.3', 'Organiza la carta con equilibrio, proporción y ritmo.', ['Zonas desordenadas o incompletas.', 'Están todas las zonas, con distribución poco cuidada.', 'Composición ordenada y proporción adecuada entre zonas.', 'Equilibrio intencionado, buena proporción y ritmo en el marco.', 'Composición muy elaborada; equilibrio, proporción y ritmo justificados.']],
-          ['IL 3.8', 'Técnicas e inspiración natural', '2.3', 'Realiza la carta con al menos dos técnicas gráfico-plásticas a partir de los animales de origen.', ['Una sola técnica, o no se reconoce el origen natural.', 'Dos técnicas con control básico.', 'Dos técnicas con limpieza; origen natural reconocible.', 'Domina dos técnicas y las combina con intención.', 'Excelente dominio; incorpora una tercera técnica o textura con acierto.']],
-          ['IL 3.9', 'Del cuaderno a la carta', '5.2', 'La carta final desarrolla y mejora la bestia diseñada en el cuaderno.', ['La carta no tiene relación con el trabajo del cuaderno.', 'Relación escasa; la bestia apenas evoluciona.', 'La carta parte claramente del diseño del cuaderno.', 'La bestia evoluciona y mejora respecto al diseño inicial.', 'Evolución muy notable; la carta recoge y supera todo el trabajo previo.']],
-          ['IL 3.10', 'Color y jerarquía en la carta', '8.2', 'El color comunica el elemento y la jerarquía visual ordena la lectura de la carta.', ['Color sin relación con el elemento; no se distingue lo principal.', 'Color y jerarquía poco claros.', 'Color coherente y jerarquía correcta.', 'Color expresivo con complementario; jerarquía reforzada con tamaño o contraste.', 'El color comunica el elemento sin leer; jerarquía muy eficaz.']],
-          ['IL 3.11', 'Presentación oral', '8.2', 'Presenta su carta y explica su intención comunicativa con vocabulario específico.', ['No explica su carta.', 'La explica de forma muy breve, sin vocabulario específico.', 'Usa algún término específico.', 'Justifica forma, color y composición con vocabulario adecuado.', 'Argumentación clara y completa; relaciona intención y resultado.']]]]
+          ['IL 2.3.2', 'Aspectos básicos compositivos', '2.3', 'Introduce aspectos básicos compositivos en la carta: la organiza con equilibrio, proporción y ritmo.', ['Zonas desordenadas o incompletas.', 'Están todas las zonas, con distribución poco cuidada.', 'Composición ordenada y proporción adecuada entre zonas.', 'Equilibrio intencionado, buena proporción y ritmo en el marco.', 'Composición muy elaborada; equilibrio, proporción y ritmo justificados.']],
+          ['IL 5.3.1', 'Procedimientos y técnicas más idóneos', '5.3', 'Selecciona los procedimientos y técnicas más idóneos para representar su bestia: combina al menos dos técnicas gráfico-plásticas con intención.', ['Una sola técnica, o técnicas que no se adecúan a lo que quiere representar.', 'Dos técnicas con control básico.', 'Dos técnicas con limpieza, adecuadas a lo que representa.', 'Elige y combina dos técnicas con intención.', 'Selección excelente; incorpora con acierto una tercera técnica o textura.']],
+          ['IL 5.2.2', 'Del imaginario a la carta', '5.2', 'Desarrolla su imaginario propio en la carta final: la bestia del cuaderno evoluciona y mejora hasta transmitir su mensaje.', ['La carta no tiene relación con el trabajo del cuaderno.', 'Relación escasa; la bestia apenas evoluciona.', 'La carta parte claramente del diseño del cuaderno.', 'La bestia evoluciona y mejora respecto al diseño inicial.', 'Evolución muy notable; la carta recoge y supera todo el trabajo previo.']],
+          ['IL 8.2.5', 'Aplicación del lenguaje visual en la carta', '8.2', 'Aplica los recursos del lenguaje visual en la carta: el color comunica el elemento y la jerarquía visual ordena su lectura.', ['Color sin relación con el elemento; no se distingue lo principal.', 'Color y jerarquía poco claros.', 'Color coherente y jerarquía correcta.', 'Color expresivo con complementario; jerarquía reforzada con tamaño o contraste.', 'El color comunica el elemento sin leer; jerarquía muy eficaz.']],
+          ['IL 8.2.6', 'Intención comunicativa de la carta', '8.2', 'Reconoce y explica al grupo la intención comunicativa de su carta, con vocabulario específico.', ['No explica su carta.', 'La explica de forma muy breve, sin vocabulario específico.', 'Usa algún término específico.', 'Justifica forma, color y composición con vocabulario adecuado.', 'Argumentación clara y completa; relaciona intención y resultado.']]]]
       ]
     },
 
@@ -391,37 +392,37 @@
         cols: ['Lo explica', 'Lo aplica'],
         grupos: [
           ['Anverso de la página', [
-            ['IL 1.1', '8.2', 'Distribución de la página: título arriba, nombre debajo, diseño en el centro y cada concepto en su zona.', 'a'],
-            ['IL 1.2', '2.3', 'Diseño de la bestia con partes reconocibles de tres animales distintos.', 'a'],
-            ['IL 1.3', '8.2', 'Jerarquía visual: la bestia domina la página; título y nombre destacan sobre los textos.', 'ea'],
-            ['IL 1.5', '2.3', 'Reproducir (lateral izquierdo): dibujo por observación de partes de los animales.', 'ea'],
-            ['IL 1.6', '2.3', 'Aislar (lateral izquierdo): detalles ampliados (lupas) que aparecen en la bestia.', 'ea'],
-            ['IL 1.7', '8.2', 'Textura (abajo): diferencia táctil/visual y al menos dos grafismos aplicados.', 'ea'],
-            ['IL 1.8', '5.2', 'Cualidades y poderes (lateral derecho) coherentes con los animales y el aspecto.', 'e']]],
+            ['IL 8.2.1', '8.2', 'Distribución de la página: título arriba, nombre debajo, diseño en el centro y cada concepto en su zona.', 'a'],
+            ['IL 2.3.1', '2.3', 'Diseño de la bestia con partes reconocibles de tres animales distintos.', 'a'],
+            ['IL 8.2.1', '8.2', 'Jerarquía visual: la bestia domina la página; título y nombre destacan sobre los textos.', 'ea'],
+            ['IL 2.3.1', '2.3', 'Reproducir (lateral izquierdo): dibujo por observación de partes de los animales.', 'ea'],
+            ['IL 2.3.1', '2.3', 'Aislar (lateral izquierdo): detalles ampliados (lupas) que aparecen en la bestia.', 'ea'],
+            ['IL 8.2.2', '8.2', 'Textura (abajo): diferencia táctil/visual y al menos dos grafismos aplicados.', 'ea'],
+            ['IL 5.2.1', '5.2', 'Cualidades y poderes (lateral derecho) coherentes con los animales y el aspecto.', 'e']]],
           ['Reverso de la página', [
-            ['IL 1.9', '5.2', 'Transformar: explica la operación e identifica los recursos usados.', 'ea'],
-            ['IL 1.10', '5.2', 'Asociar: explica cómo y por qué ha combinado las partes.', 'ea'],
-            ['IL 1.11', '8.2', 'La forma: contorno, silueta, lenguaje de las formas y prueba de la silueta.', 'ea']]]
+            ['IL 5.2.1', '5.2', 'Transformar: explica la operación e identifica los recursos usados.', 'ea'],
+            ['IL 5.2.1', '5.2', 'Asociar: explica cómo y por qué ha combinado las partes.', 'ea'],
+            ['IL 8.2.2', '8.2', 'La forma: contorno, silueta, lenguaje de las formas y prueba de la silueta.', 'ea']]]
         ]
       },
       escala: {
         titulo: 'Escala de valoración del color · actividad 2',
         niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'],
         items: [
-          ['IL 2.1', 'Distingue mezcla aditiva y sustractiva e identifica sus primarios y secundarios.'],
-          ['IL 2.2', 'Obtiene los secundarios por mezcla sustractiva con los materiales de clase.'],
-          ['IL 2.3', 'Identifica los pares de complementarios en el círculo cromático.'],
-          ['IL 2.4', 'Diferencia gamas cálidas y frías y las asocia a sensaciones.'],
-          ['IL 2.5', 'Crea una paleta coherente con el elemento de su criatura.'],
-          ['IL 2.6', 'Usa el complementario como punto de atención.'],
-          ['IL 2.7', 'Justifica su paleta con vocabulario específico.']
+          ['IL 8.2.3', 'Distingue mezcla aditiva y sustractiva e identifica sus primarios y secundarios.'],
+          ['IL 8.2.3', 'Obtiene los secundarios por mezcla sustractiva con los materiales de clase.'],
+          ['IL 8.2.3', 'Identifica los pares de complementarios en el círculo cromático.'],
+          ['IL 8.2.3', 'Diferencia gamas cálidas y frías y las asocia a sensaciones.'],
+          ['IL 8.2.4', 'Crea una paleta coherente con el elemento de su criatura.'],
+          ['IL 8.2.4', 'Usa el complementario como punto de atención.'],
+          ['IL 8.2.4', 'Justifica su paleta con vocabulario específico.']
         ]
       },
       diana: {
         titulo: 'Diana de progreso · actividad 3',
         intro: 'Cada eje es un aspecto de la carta. Pulsa el anillo en el que estás: cuanto más hacia fuera, mejor. Usa la 1.ª revisión a mitad del trabajo y la 2.ª al final, y compara las dos dianas.',
         niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'],
-        ejes: [['Composición', 'IL 3.7'], ['Técnicas', 'IL 3.8'], ['Del cuaderno a la carta', 'IL 3.9'], ['Color y jerarquía', 'IL 3.10'], ['Presentación oral', 'IL 3.11']],
+        ejes: [['Composición', 'IL 2.3.2'], ['Técnicas', 'IL 5.3.1'], ['Del cuaderno a la carta', 'IL 5.2.2'], ['Color y jerarquía', 'IL 8.2.5'], ['Presentación oral', 'IL 8.2.6']],
         rondas: ['1.ª revisión', '2.ª revisión']
       }
     },
@@ -620,25 +621,25 @@
     return b;
   }
   function montarFb(box) {
-    const F = T('form'), D = F.fb, v = leer('fb', {});
-    box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p>` + D.grupos.map(([g, items]) => `
+    const F = T('form'), D = F.fb, v = leer('fb2', {});
+    box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p>` + D.grupos.map(([g, items], gi) => `
       <table class="fw-t"><caption>${g}</caption><thead><tr><th>IL</th><th></th><th>${D.cols[0]}</th><th>${D.cols[1]}</th></tr></thead><tbody>
-      ${items.map(([il, c, txt, que]) => `<tr><td><b>${il}</b><small>${c}</small></td><td>${txt}</td>
-        ${['e', 'a'].map(k => `<td>${que.includes(k) ? `<input type="checkbox" aria-label="${il} · ${D.cols[k === 'e' ? 0 : 1]}" data-k="${il}${k}" ${v[il + k] ? 'checked' : ''}>` : '—'}</td>`).join('')}</tr>`).join('')}
+      ${items.map(([il, c, txt, que], ii) => `<tr><td><b>${il}</b><small>${c}</small></td><td>${txt}</td>
+        ${['e', 'a'].map(k => `<td>${que.includes(k) ? `<input type="checkbox" aria-label="${il} · ${D.cols[k === 'e' ? 0 : 1]}" data-k="${gi}.${ii}${k}" ${v[gi + '.' + ii + k] ? 'checked' : ''}>` : '—'}</td>`).join('')}</tr>`).join('')}
       </tbody></table>`).join('');
-    box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('fb', {}); s[i.dataset.k] = i.checked; guardar('fb', s); if (i.checked) sfx('coin'); });
-    box.appendChild(borrarBtn(F, () => { guardar('fb', {}); montarFb(box); }));
+    box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('fb2', {}); s[i.dataset.k] = i.checked; guardar('fb2', s); if (i.checked) sfx('coin'); });
+    box.appendChild(borrarBtn(F, () => { guardar('fb2', {}); montarFb(box); }));
   }
   function montarEscala(box) {
-    const F = T('form'), D = F.escala, v = leer('escala', {});
+    const F = T('form'), D = F.escala, v = leer('escala2', {});
     box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p>
       <table class="fw-t fw-esc"><thead><tr><th>IL</th><th></th>${D.niveles.map(n => `<th>${n}</th>`).join('')}</tr></thead><tbody>
-      ${D.items.map(([il, txt]) => `<tr><td><b>${il}</b><small>8.2</small></td><td>${txt}</td>${D.niveles.map((n, j) => `<td><input type="radio" name="esc-${il}" aria-label="${il} · ${n}" value="${j}" ${v[il] === j ? 'checked' : ''}></td>`).join('')}</tr>`).join('')}
+      ${D.items.map(([il, txt], j0) => `<tr><td><b>${il}</b><small>8.2</small></td><td>${txt}</td>${D.niveles.map((n, j) => `<td><input type="radio" name="esc-${j0}" aria-label="${il} · ${n}" value="${j}" ${v[j0] === j ? 'checked' : ''}></td>`).join('')}</tr>`).join('')}
       </tbody></table><div class="fw-bar"><span></span><i><b></b></i></div>`;
-    const bar = () => { const s = leer('escala', {}), n = D.items.length; const pts = D.items.reduce((a, [il]) => a + (s[il] != null ? s[il] + 1 : 0), 0); box.querySelector('.fw-bar span').textContent = `${Math.round(pts / (n * 4) * 100)} %`; box.querySelector('.fw-bar b').style.width = (pts / (n * 4) * 100) + '%'; };
-    box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('escala', {}); s[i.name.slice(4)] = +i.value; guardar('escala', s); sfx('coin'); bar(); });
+    const bar = () => { const s = leer('escala2', {}), n = D.items.length; const pts = D.items.reduce((a, it, j) => a + (s[j] != null ? s[j] + 1 : 0), 0); box.querySelector('.fw-bar span').textContent = `${Math.round(pts / (n * 4) * 100)} %`; box.querySelector('.fw-bar b').style.width = (pts / (n * 4) * 100) + '%'; };
+    box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('escala2', {}); s[i.name.slice(4)] = +i.value; guardar('escala2', s); sfx('coin'); bar(); });
     bar();
-    box.appendChild(borrarBtn(F, () => { guardar('escala', {}); montarEscala(box); }));
+    box.appendChild(borrarBtn(F, () => { guardar('escala2', {}); montarEscala(box); }));
   }
   function montarDiana(box) {
     const F = T('form'), D = F.diana; let ronda = leer('dianaR', 0);
@@ -962,7 +963,7 @@
         ['Técnicas húmedas y secas', 'e7ICFeXD5RQ', '7 min', 'Artes Plásticas y Visuales']
       ]
     },
-    ACT_IL: [['IL 3.1', 'IL 3.2', 'IL 3.3', 'IL 3.4'], ['IL 3.5', 'IL 3.6'], ['IL 3.7', 'IL 3.8', 'IL 3.9', 'IL 3.10', 'IL 3.11']],
+    ACT_IL: [['IL 2.3.1', 'IL 8.2.1', 'IL 8.2.2', 'IL 5.2.1'], ['IL 8.2.3', 'IL 8.2.4'], ['IL 2.3.2', 'IL 5.3.1', 'IL 5.2.2', 'IL 8.2.5', 'IL 8.2.6']],
     figs: { carta: figCarta, pagina: figPagina, formas: figFormas, juego: figJuego, arena: figArena, rueda: figRueda },
     init
   });
