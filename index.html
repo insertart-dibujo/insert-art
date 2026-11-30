@@ -272,6 +272,17 @@ main{min-height:calc(100vh - 60px)}
 .level.icono .dates{font-size:12px}
 .level.icono .chip{margin-top:8px}
 .level.marco .in{margin-top:40px;width:min(60%,180px)}
+.level.triptico .in{margin-top:96px;width:min(46%,132px)}
+.level.triptico .t{font-size:20px;line-height:1.05}
+.level.triptico .num{font-size:9px}
+.level.triptico .dates{font-size:11px}
+.trip-izq,.trip-der{transition:transform .35s ease;transform-box:view-box}
+.trip-izq{transform-origin:78px 160px}.trip-der{transform-origin:222px 160px}
+.level.triptico:hover .trip-izq,.level.triptico:focus-visible .trip-izq{transform:scaleX(1.12)}
+.level.triptico:hover .trip-der,.level.triptico:focus-visible .trip-der{transform:scaleX(1.12)}
+.level.triptico:hover .olla-svg{transform:none}
+@media (prefers-reduced-motion:reduce){.trip-izq,.trip-der{transition:none}}
+
 .level.marco .t{font-size:25px}
 .marco .bocadillo{animation:vapor 3s ease-in-out infinite;transform-box:fill-box;transform-origin:left bottom}
 .olla .burbujas circle{animation:burbuja 2.6s ease-in infinite;transform-box:fill-box;transform-origin:center}
@@ -631,6 +642,7 @@ ul.cards3 span{font-size:15px;opacity:.85}
 <script src="contenidos/exp4-n2.en.js"></script>
 <script src="contenidos/exp4-n2.fr.js"></script>
 <script src="contenidos/exp4-n2.ru.js"></script>
+<script src="js/cerrojo.js"></script>
 <script src="contenidos/epva3-n1.js"></script>
 <script src="contenidos/epva3-n1.en.js"></script>
 <script src="contenidos/epva3-n1.fr.js"></script>
@@ -639,6 +651,8 @@ ul.cards3 span{font-size:15px;opacity:.85}
 <script src="contenidos/epva3-n2.en.js"></script>
 <script src="contenidos/epva3-n2.fr.js"></script>
 <script src="contenidos/epva3-n2.ru.js"></script>
+<script src="contenidos/epva3-n1.cerrado.js"></script>
+<script src="contenidos/epva3-n2.cerrado.js"></script>
 <script>
 /* ===================== DATOS (de las temporalizaciones 2026/27) ===================== */
 const MATERIAS = [
@@ -664,7 +678,7 @@ const MATERIAS = [
   { id:"epva3", pj:"img/spray.png", corto:"EPVA", curso:"3.º ESO", grupos:"3.º A · B · C", c:"var(--fucsia)",
     nombre:"Educación Plástica, Visual y Audiovisual", cuaderno:"Cuaderno de artista",
     niveles:[
-      ["Un tríptico histórico",1,"2026-10-01","2026-10-30"],
+      ["Un tríptico histórico",1,"2026-10-01","2026-10-30","triptico"],
       ["Puertas imaginarias del IES",1,"2026-11-03","2026-12-16"],
       ["Color y percepción",1,"2026-11-30","2026-12-21"],
       ["¿Real o falsa? Leer imágenes",2,"2027-01-07","2027-02-04"],
@@ -753,7 +767,27 @@ const MARCO_SVG = `<svg class="olla-svg marco-svg" viewBox="0 0 300 300" aria-hi
     <text x="236" y="56" text-anchor="middle" font-family="Permanent Marker, cursive" font-size="22" fill="#141218">JA JA</text>
   </g>
 </svg>`;
-const ICONOS = { olla: OLLA_SVG, marco: MARCO_SVG };
+const TRIPTICO_SVG = `<svg class="olla-svg trip-svg" viewBox="0 0 300 300" aria-hidden="true">
+  <g class="trip-izq">
+    <path d="M78 46 L22 66 L22 254 L78 274 Z" fill="#232029"/>
+    <path d="M78 46 L22 66 L22 254 L78 274 Z" fill="none" stroke="var(--c)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M34 98 L66 88 M34 112 L66 103 M34 126 L60 118" stroke="#f3efe6" stroke-width="3" opacity=".45"/>
+    <path d="M32 218 l14 -36 l12 22 l8 -12 l10 20" fill="none" stroke="var(--fluor)" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <g class="trip-der">
+    <path d="M222 46 L278 66 L278 254 L222 274 Z" fill="#232029"/>
+    <path d="M222 46 L278 66 L278 254 L222 274 Z" fill="none" stroke="var(--c)" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="250" cy="104" r="9" fill="none" stroke="var(--fluor)" stroke-width="3"/>
+    <path d="M250 113 v14 M236 150 L266 160 M236 164 L266 174 M236 178 L258 186" stroke="#f3efe6" stroke-width="3" opacity=".45"/>
+  </g>
+  <rect x="78" y="46" width="144" height="228" fill="#1d1a22"/>
+  <path d="M106 112 V82 a44 44 0 0 1 88 0 V112" fill="none" stroke="var(--fluor)" stroke-width="4"/>
+  <path d="M118 112 V86 c0 -22 64 -22 64 0 V112" fill="none" stroke="var(--fluor)" stroke-width="2" stroke-dasharray="3 5" opacity=".8"/>
+  <path d="M96 112 H204" stroke="var(--fluor)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="78" y="46" width="144" height="228" fill="none" stroke="var(--c)" stroke-width="6"/>
+  <path d="M78 52 V268 M222 52 V268" stroke="var(--fluor)" stroke-width="3" stroke-dasharray="7 6"/>
+</svg>`;
+const ICONOS = { olla: OLLA_SVG, marco: MARCO_SVG, triptico: TRIPTICO_SVG };
 const aviso = () => U().aviso ? `<p class="aviso-trad">${U().aviso}</p>` : "";
 
 /* textos fijos de la página */
@@ -795,8 +829,8 @@ function pintarCarteles(){
 }
 
 function tabsHTML(lista, activa, base){
-  return `<div class="tabs" role="tablist">${lista.map(([k,l])=>
-    `<button class="tab" role="tab" data-k="${k}" aria-selected="${k===activa}" data-base="${base}">${l}</button>`).join("")}</div>`;
+  return `<div class="tabs" role="tablist">${lista.map(([k,l,ck])=>
+    `<button class="tab${ck?" tab-ck":""}" role="tab" data-k="${k}" aria-selected="${k===activa}" data-base="${base}">${l}</button>`).join("")}</div>`;
 }
 function enlazarTabs(cont, render){
   cont.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
@@ -869,6 +903,7 @@ function pintarNivel(m, j){
   const cont = (window.CONTENIDOS || {})[`${m.id}-n${j+1}`] || {};
   /* unidades sin traducción a este idioma: se muestran en español, de izquierda a derecha */
   const sinTrad = Object.keys(cont).length && (cont.tiene ? !cont.tiene(I18N.lang) : I18N.lang === "ar");
+  const cerradas = window.CERROJO ? CERROJO.pestanas(`${m.id}-n${j+1}`) : [];
   const ini = tomarPestana("mision");
   v.innerHTML = `
     <div class="level-head">
@@ -883,7 +918,7 @@ function pintarNivel(m, j){
         <span class="st-${cl}" style="clip-path:none"><span class="chip" style="margin:0">${txt}</span></span>
       </div>
     </div>
-    ${tabsHTML(PESTANAS_NIVEL(),ini,"n")}
+    ${tabsHTML(PESTANAS_NIVEL().concat(cerradas.map(k=>[k,U().tabsCerrados[k],1])),ini,"n")}
     <div class="panel-wrap">
       ${sinTrad ? `<p class="no-trad">${U().sinTrad}</p>` : aviso()}
       <div id="n-panel"${sinTrad ? ' dir="ltr" lang="es"' : ''}></div>
@@ -893,7 +928,8 @@ function pintarNivel(m, j){
   const textos = { mision:o.mision, teoria:o.teoria, actividades:o.actividades(cuadernoDe(m).toLowerCase()), recursos:o.recursos, rubrica:o.rubrica };
   const render = k => {
     const p = $("#n-panel");
-    if (cont[k]) { p.innerHTML = cont[k].html(); cont[k].init && cont[k].init(p); }
+    if (cerradas.includes(k)) CERROJO.render(p, `${m.id}-n${j+1}`, k);
+    else if (cont[k]) { p.innerHTML = cont[k].html(); cont[k].init && cont[k].init(p); }
     else p.innerHTML = obras(textos[k]);
   };
   enlazarTabs(v, render); render(ini);
