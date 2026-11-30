@@ -15,7 +15,7 @@
       st: { done: 'Superado', live: 'En juego', locked: 'Bloqueado' },
       mapaDe: m => `◂ Mapa de ${m}`, otros: 'Otros niveles',
       tabsNivel: { mision: 'Misión', teoria: 'Teoría', actividades: 'Actividades', recursos: 'Recursos', rubrica: 'Rúbrica' },
-      tabsCerrados: { recuperacion: 'Recuperación', adaptacion: 'Adaptación' },
+      tabsCerrados: { pr: 'PR', recuperacion: 'Recuperación', adaptacion: 'Adaptación' },
       obras: 'Zona en obras',
       o: {
         material: 'Aquí irá la lista de material que necesitas para esta materia.',
@@ -48,7 +48,7 @@
       st: { done: 'Cleared', live: 'In play', locked: 'Locked' },
       mapaDe: m => `◂ ${m} map`, otros: 'Other levels',
       tabsNivel: { mision: 'Mission', teoria: 'Theory', actividades: 'Activities', recursos: 'Resources', rubrica: 'Rubric' },
-      tabsCerrados: { recuperacion: 'Make-up work', adaptacion: 'Adaptation' },
+      tabsCerrados: { pr: 'PR', recuperacion: 'Make-up work', adaptacion: 'Adaptation' },
       obras: 'Under construction',
       o: {
         material: 'The list of materials you need for this subject will go here.',
@@ -81,7 +81,7 @@
       st: { done: 'Réussi', live: 'En jeu', locked: 'Verrouillé' },
       mapaDe: m => `◂ Carte de ${m}`, otros: 'Autres niveaux',
       tabsNivel: { mision: 'Mission', teoria: 'Théorie', actividades: 'Activités', recursos: 'Ressources', rubrica: 'Grille' },
-      tabsCerrados: { recuperacion: 'Rattrapage', adaptacion: 'Adaptation' },
+      tabsCerrados: { pr: 'PR', recuperacion: 'Rattrapage', adaptacion: 'Adaptation' },
       obras: 'Zone en travaux',
       o: {
         material: 'Ici, il y aura la liste du matériel nécessaire pour cette matière.',
@@ -114,7 +114,7 @@
       st: { done: 'Пройден', live: 'Идёт сейчас', locked: 'Закрыт' },
       mapaDe: m => `◂ Карта: ${m}`, otros: 'Другие уровни',
       tabsNivel: { mision: 'Миссия', teoria: 'Теория', actividades: 'Задания', recursos: 'Ресурсы', rubrica: 'Критерии' },
-      tabsCerrados: { recuperacion: 'Пересдача', adaptacion: 'Адаптация' },
+      tabsCerrados: { pr: 'PR', recuperacion: 'Пересдача', adaptacion: 'Адаптация' },
       obras: 'Идёт строительство',
       o: {
         material: 'Здесь будет список материалов для этого предмета.',
@@ -147,7 +147,7 @@
       st: { done: 'دازت', live: 'خدامين عليها دابا', locked: 'مسدودة' },
       mapaDe: m => `▸ خريطة ${m}`, otros: 'مستويات أخرين',
       tabsNivel: { mision: 'المهمة', teoria: 'الدرس', actividades: 'الأنشطة', recursos: 'الموارد', rubrica: 'التقييم' },
-      tabsCerrados: { recuperacion: 'الاستدراك', adaptacion: 'التكييف' },
+      tabsCerrados: { pr: 'PR', recuperacion: 'الاستدراك', adaptacion: 'التكييف' },
       obras: 'باقي كنخدمو عليها',
       o: {
         material: 'هنا غادي تكون لائحة الأدوات اللي خاصاك ف هاد المادة.',

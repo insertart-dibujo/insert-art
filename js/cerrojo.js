@@ -10,11 +10,11 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
   const TXT = {
-    es: { cerrado: 'Contenido protegido', pide: 'Escribe la contraseña que te ha dado tu profesor.', clave: 'Contraseña', entrar: 'Entrar', mal: 'Contraseña incorrecta. Revísala y vuelve a probar.', soloEs: '', cerrar: 'Cerrar', cuadSi: '📒 Se realiza en el cuaderno de artista', cuadNo: 'No se realiza en el cuaderno de artista', tiempo: 'Tiempo aproximado', criterio: 'Criterio', il: 'Indicador de logro', nota: 'Cómo se puntúa (rúbrica de la unidad)', unir: 'Toca un elemento de la izquierda y después su pareja de la derecha.', clasif: 'Toca una tarjeta y después el grupo al que pertenece.', bien: '¡Bien!', otra: 'No es esa. Prueba otra vez.', hecho: '¡Completado!', reiniciar: 'Empezar de nuevo' },
-    en: { cerrado: 'Protected content', pide: 'Type the password your teacher gave you.', clave: 'Password', entrar: 'Enter', mal: 'Wrong password. Check it and try again.', soloEs: 'This section is only available in Spanish.', cerrar: 'Close', cuadSi: '📒 Done in the artist’s sketchbook', cuadNo: 'Not done in the artist’s sketchbook', tiempo: 'Approximate time', criterio: 'Criterion', il: 'Achievement indicator', nota: 'How it is marked (unit rubric)', unir: 'Tap an item on the left and then its match on the right.', clasif: 'Tap a card and then the group it belongs to.', bien: 'Well done!', otra: 'Not that one. Try again.', hecho: 'Completed!', reiniciar: 'Start again' },
-    fr: { cerrado: 'Contenu protégé', pide: 'Écris le mot de passe que ton professeur t’a donné.', clave: 'Mot de passe', entrar: 'Entrer', mal: 'Mot de passe incorrect. Vérifie-le et réessaie.', soloEs: 'Cette section n’est disponible qu’en espagnol.', cerrar: 'Fermer', cuadSi: '📒 Se fait dans le carnet d’artiste', cuadNo: 'Ne se fait pas dans le carnet d’artiste', tiempo: 'Durée approximative', criterio: 'Critère', il: 'Indicateur de réussite', nota: 'Comment c’est noté (grille de l’unité)', unir: 'Touche un élément à gauche, puis son partenaire à droite.', clasif: 'Touche une carte, puis le groupe auquel elle appartient.', bien: 'Bravo !', otra: 'Ce n’est pas ça. Réessaie.', hecho: 'Terminé !', reiniciar: 'Recommencer' },
-    ru: { cerrado: 'Защищённый раздел', pide: 'Введи пароль, который дал тебе учитель.', clave: 'Пароль', entrar: 'Войти', mal: 'Неверный пароль. Проверь его и попробуй ещё раз.', soloEs: 'Этот раздел доступен только на испанском.', cerrar: 'Закрыть', cuadSi: '📒 Выполняется в альбоме художника', cuadNo: 'Выполняется не в альбоме художника', tiempo: 'Примерное время', criterio: 'Критерий', il: 'Показатель', nota: 'Как оценивается (критерии раздела)', unir: 'Нажми на элемент слева, а затем на его пару справа.', clasif: 'Нажми на карточку, а затем на группу, к которой она относится.', bien: 'Молодец!', otra: 'Не то. Попробуй ещё раз.', hecho: 'Готово!', reiniciar: 'Начать заново' },
-    ar: { cerrado: 'محتوى محمي', pide: 'كتب كلمة السر اللي عطاك الأستاذ.', clave: 'كلمة السر', entrar: 'دخول', mal: 'كلمة السر غالطة. راجعها وعاود جرّب.', soloEs: 'هاد الجزء كاين غير بالإسبانية.', cerrar: 'سدّ', cuadSi: '📒 كيتدار ف دفتر الفنان', cuadNo: 'ما كيتدارش ف دفتر الفنان', tiempo: 'الوقت تقريبا', criterio: 'المعيار', il: 'مؤشر النجاح', nota: 'كيفاش كيتنقّط', unir: 'ورك على شي حاجة ف اليسر ومن بعد على اللي كتناسبها ف اليمن.', clasif: 'ورك على كارطة ومن بعد على المجموعة ديالها.', bien: 'مزيان!', otra: 'ماشي هادي. عاود جرّب.', hecho: 'سالا!', reiniciar: 'عاود من اللول' }
+    es: { manSi: '📒 Se realiza en el Manual de DT', manNo: 'No se realiza en el Manual de DT', ayuda: 'Frases de ayuda', comprueba: 'Antes de entregar, comprueba', evalua: 'Se evalúa con estos indicadores de la rúbrica de la unidad', relCurso: 'Criterio del curso', relAda: 'criterio de la adaptación', imprimir: '🖨 Imprimir ficha', fichasT: 'Fichas para imprimir', cerrado: 'Contenido protegido', pide: 'Escribe la contraseña que te ha dado tu profesor.', clave: 'Contraseña', entrar: 'Entrar', mal: 'Contraseña incorrecta. Revísala y vuelve a probar.', soloEs: '', cerrar: 'Cerrar', cuadSi: '📒 Se realiza en el cuaderno de artista', cuadNo: 'No se realiza en el cuaderno de artista', tiempo: 'Tiempo aproximado', criterio: 'Criterio', il: 'Indicador de logro', nota: 'Cómo se puntúa (rúbrica de la unidad)', unir: 'Toca un elemento de la izquierda y después su pareja de la derecha.', clasif: 'Toca una tarjeta y después el grupo al que pertenece.', bien: '¡Bien!', otra: 'No es esa. Prueba otra vez.', hecho: '¡Completado!', reiniciar: 'Empezar de nuevo' },
+    en: { manSi: '📒 Done in the DT Manual', manNo: 'Not done in the DT Manual', ayuda: 'Sentence starters', comprueba: 'Before handing in, check', evalua: 'Assessed with these indicators from the unit rubric', relCurso: 'Course criterion', relAda: 'adaptation criterion', imprimir: '🖨 Print worksheet', fichasT: 'Printable worksheets', cerrado: 'Protected content', pide: 'Type the password your teacher gave you.', clave: 'Password', entrar: 'Enter', mal: 'Wrong password. Check it and try again.', soloEs: 'This section is only available in Spanish.', cerrar: 'Close', cuadSi: '📒 Done in the artist’s sketchbook', cuadNo: 'Not done in the artist’s sketchbook', tiempo: 'Approximate time', criterio: 'Criterion', il: 'Achievement indicator', nota: 'How it is marked (unit rubric)', unir: 'Tap an item on the left and then its match on the right.', clasif: 'Tap a card and then the group it belongs to.', bien: 'Well done!', otra: 'Not that one. Try again.', hecho: 'Completed!', reiniciar: 'Start again' },
+    fr: { manSi: '📒 Se fait dans le Manuel de DT', manNo: 'Ne se fait pas dans le Manuel de DT', ayuda: 'Phrases pour t’aider', comprueba: 'Avant de rendre, vérifie', evalua: 'Évalué avec ces indicateurs de la grille de l’unité', relCurso: 'Critère du cours', relAda: 'critère de l’adaptation', imprimir: '🖨 Imprimer la fiche', fichasT: 'Fiches à imprimer', cerrado: 'Contenu protégé', pide: 'Écris le mot de passe que ton professeur t’a donné.', clave: 'Mot de passe', entrar: 'Entrer', mal: 'Mot de passe incorrect. Vérifie-le et réessaie.', soloEs: 'Cette section n’est disponible qu’en espagnol.', cerrar: 'Fermer', cuadSi: '📒 Se fait dans le carnet d’artiste', cuadNo: 'Ne se fait pas dans le carnet d’artiste', tiempo: 'Durée approximative', criterio: 'Critère', il: 'Indicateur de réussite', nota: 'Comment c’est noté (grille de l’unité)', unir: 'Touche un élément à gauche, puis son partenaire à droite.', clasif: 'Touche une carte, puis le groupe auquel elle appartient.', bien: 'Bravo !', otra: 'Ce n’est pas ça. Réessaie.', hecho: 'Terminé !', reiniciar: 'Recommencer' },
+    ru: { manSi: '📒 Выполняется в пособии по ТЧ', manNo: 'Выполняется не в пособии по ТЧ', ayuda: 'Фразы-подсказки', comprueba: 'Перед сдачей проверь', evalua: 'Оценивается по этим показателям из критериев раздела', relCurso: 'Критерий курса', relAda: 'критерий адаптации', imprimir: '🖨 Распечатать лист', fichasT: 'Листы для печати', cerrado: 'Защищённый раздел', pide: 'Введи пароль, который дал тебе учитель.', clave: 'Пароль', entrar: 'Войти', mal: 'Неверный пароль. Проверь его и попробуй ещё раз.', soloEs: 'Этот раздел доступен только на испанском.', cerrar: 'Закрыть', cuadSi: '📒 Выполняется в альбоме художника', cuadNo: 'Выполняется не в альбоме художника', tiempo: 'Примерное время', criterio: 'Критерий', il: 'Показатель', nota: 'Как оценивается (критерии раздела)', unir: 'Нажми на элемент слева, а затем на его пару справа.', clasif: 'Нажми на карточку, а затем на группу, к которой она относится.', bien: 'Молодец!', otra: 'Не то. Попробуй ещё раз.', hecho: 'Готово!', reiniciar: 'Начать заново' },
+    ar: { manSi: '📒 كيتدار ف دليل الرسم التقني', manNo: 'ما كيتدارش ف دليل الرسم التقني', ayuda: 'جمل باش تبدا', comprueba: 'قبل ما تسلّم، تأكد', evalua: 'كيتقيّم بهاد المؤشرات ديال التقييم', relCurso: 'معيار القسم', relAda: 'معيار التكييف', imprimir: '🖨 طبع الورقة', fichasT: 'أوراق للطبع', cerrado: 'محتوى محمي', pide: 'كتب كلمة السر اللي عطاك الأستاذ.', clave: 'كلمة السر', entrar: 'دخول', mal: 'كلمة السر غالطة. راجعها وعاود جرّب.', soloEs: 'هاد الجزء كاين غير بالإسبانية.', cerrar: 'سدّ', cuadSi: '📒 كيتدار ف دفتر الفنان', cuadNo: 'ما كيتدارش ف دفتر الفنان', tiempo: 'الوقت تقريبا', criterio: 'المعيار', il: 'مؤشر النجاح', nota: 'كيفاش كيتنقّط', unir: 'ورك على شي حاجة ف اليسر ومن بعد على اللي كتناسبها ف اليمن.', clasif: 'ورك على كارطة ومن بعد على المجموعة ديالها.', bien: 'مزيان!', otra: 'ماشي هادي. عاود جرّب.', hecho: 'سالا!', reiniciar: 'عاود من اللول' }
   };
   const t = () => TXT[lang()] || TXT.es;
 
@@ -30,11 +30,15 @@
 
   /* ---------- contenido ---------- */
   function actividad(a, i, T) {
-    const cuad = typeof a.cuaderno === 'boolean' ? `<p class="act-cuad${a.cuaderno ? ' si' : ''}">${a.cuaderno ? T.cuadSi : T.cuadNo}</p>` : '';
+    const cuad = typeof a.cuaderno === 'boolean' ? `<p class="act-cuad${a.cuaderno ? ' si' : ''}">${a.manual ? (a.cuaderno ? T.manSi : T.manNo) : (a.cuaderno ? T.cuadSi : T.cuadNo)}</p>` : '';
     const meta = `<p class="ck-meta">${a.criterio ? `<span><b>${T.criterio} ${a.criterio[0]}</b>${a.criterio[1] ? ` · ${a.criterio[1]}` : ''}</span>` : ''}${a.tiempo ? `<span>⏱ ${T.tiempo}: ${a.tiempo}</span>` : ''}</p>`;
     const il = a.il ? `<article class="il ck-il"><header><span class="il-code">${a.il[0]}</span><h3>${a.il[1]}</h3><span class="il-crit">${T.criterio} ${a.criterio ? a.criterio[0] : ''}</span></header><p>${a.il[2]}</p>
-      ${a.il[3] ? `<p class="ck-h">${T.nota}</p><ol class="lv ck-lv">${a.il[3].map((x, j) => `<li class="lv${a.il[3].length === 4 ? [0, 2, 3, 4][j] : j}"><b>${a.niveles[j]}</b><span>${x}</span></li>`).join('')}</ol>` : ''}</article>` : '';
-    return `<li><span class="act-n">${a.n || i + 1}</span><div><p class="act-tag">${a.tag || ''}</p><h3>${a.titulo}</h3>${cuad}${meta}${window.CRIT ? CRIT.cuerpo(a.cuerpo) : ''}${a.extra ? `<div class="act-extra">${a.extra}</div>` : ''}${a.eval ? `<div class="ck-eval">${a.eval}</div>` : ''}${il}</div></li>`;
+      ${a.il[3] ? `<p class="ck-h">${T.nota}</p><ol class="lv ck-lv" style="--n:${a.il[3].length}">${a.il[3].map((x, j) => `<li class="lv${a.il[3].length === 4 ? [0, 2, 3, 4][j] : j}"><b>${a.niveles[j]}</b><span>${x}</span></li>`).join('')}</ol>` : ''}</article>` : '';
+    const ayuda = a.ayuda ? `<div class="ck-ayuda"><p class="ck-h">💬 ${T.ayuda}</p><ul>${a.ayuda.map(x => `<li>${x}</li>`).join('')}</ul></div>` : '';
+    const comp = a.comprueba ? `<div class="ck-comp"><p class="ck-h">✅ ${T.comprueba}</p>${a.comprueba.map(x => `<label><input type="checkbox"><span>${x}</span></label>`).join('')}</div>` : '';
+    const ev = a.evalua ? `<div class="ck-eval"><b>${T.evalua}:</b><ul>${a.evalua.map(([c, n, k]) => `<li><b>${c}</b> ${n}${k ? ` <small>(${T.criterio} ${k})</small>` : ''}</li>`).join('')}</ul></div>` : '';
+    const rel = a.relacion ? `<div class="ck-eval">${a.relacion.map(([c, k, d]) => `<p><b>${T.relCurso} ${c} → ${T.relAda} ${k}:</b> ${d}</p>`).join('')}${a.logro ? `<p>${a.logro}</p>` : ''}</div>` : '';
+    return `<li><span class="act-n">${a.n || i + 1}</span><div><p class="act-tag">${a.tag || ''}</p><h3>${a.titulo}</h3>${cuad}${meta}${window.CRIT ? CRIT.cuerpo(a.cuerpo) : ''}${ayuda}${a.extra ? `<div class="act-extra">${a.extra}</div>` : ''}${comp}${a.eval ? `<div class="ck-eval">${a.eval}</div>` : ''}${rel}${ev}${il}</div></li>`;
   }
   function pagina(D) {
     const T = t();
@@ -42,6 +46,7 @@
       <p class="act-intro">${D.intro}</p>
       ${D.antes || ''}
       <ol class="act-list">${D.acts.map((a, i) => actividad(a, i, T)).join('')}</ol>
+      ${D.fichas ? `<h2 class="rec-h">${T.fichasT}</h2>${D.fichas.map(([t, svg]) => `<section class="ck-ficha"><div class="ck-fh"><h3>${t}</h3><button type="button" class="ck-print">${T.imprimir}</button></div><div class="ck-papel">${svg}</div></section>`).join('')}` : ''}
       ${D.cierre || ''}
     </div>`;
   }
@@ -88,6 +93,13 @@
     p.innerHTML = (D[lang()] || lang() === 'es' ? '' : `<p class="no-trad">${t().soloEs}</p>`) + `<div${D[lang()] ? '' : ' dir="ltr" lang="es"'}>${pagina(datos)}</div>`;
     p.querySelectorAll('[data-unir]').forEach(unir);
     p.querySelectorAll('[data-cats]').forEach(clasif);
+    p.querySelectorAll('.ck-print').forEach(b => b.onclick = () => imprimir(b.closest('.ck-ficha').querySelector('.ck-papel')));
+  }
+  function imprimir(papel) {
+    const caja = document.createElement('div'); caja.id = 'ck-imp'; caja.innerHTML = papel.innerHTML;
+    document.body.appendChild(caja); document.body.classList.add('ck-imprimiendo');
+    const fin = () => { document.body.classList.remove('ck-imprimiendo'); caja.remove(); removeEventListener('afterprint', fin); };
+    addEventListener('afterprint', fin); setTimeout(() => window.print(), 50); setTimeout(fin, 60000);
   }
   async function render(p, id, k) {
     const blob = (window.CERRADO[id] || {})[k]; if (!blob) return;
@@ -126,7 +138,7 @@
 .ck-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:0 0 10px;opacity:.9}
 .ck-meta b{color:var(--c)}
 .ck-h{font-weight:700;margin:4px 0 8px}
-.ck-lv{grid-template-columns:repeat(4,1fr)}
+.ck-lv{grid-template-columns:repeat(var(--n,4),1fr)}
 .act-list .ck-lv li{display:block;border:0;border-top:4px solid;padding:10px;background:#0f0e13}
 .act-list .ck-lv .lv0{border-color:#8a8592}.act-list .ck-lv .lv2{border-color:var(--rosa)}.act-list .ck-lv .lv3{border-color:var(--fucsia)}.act-list .ck-lv .lv4{border-color:var(--fluor)}
 .ck-eval{border:2px dashed var(--acero);padding:10px 14px;margin:12px 0;font-size:15px}
@@ -149,6 +161,27 @@
 .ck-cat{border:2px dashed var(--c);padding:8px;min-height:90px}
 .ck-ct{font:inherit;font-weight:700;width:100%;padding:8px;border:0;background:var(--c);color:#141218;cursor:pointer}
 .ck-in{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ck-ayuda,.ck-comp{border:2px solid var(--acero);padding:10px 14px;margin:12px 0;max-width:760px}
+.act-list .ck-ayuda li,.act-list .ck-eval li,.act-list .ck-caja li{display:list-item;border:0;padding:0;background:none;grid-template-columns:none;gap:0}
+.ck-ayuda ul{margin:4px 0 0 20px;margin-inline-start:20px}[dir=rtl] .ck-ayuda ul,[dir=rtl] .ck-eval ul{margin:4px 20px 0 0}.ck-ayuda li{margin:3px 0;font-style:italic}
+.ck-comp label{display:flex;gap:10px;align-items:flex-start;margin:6px 0;cursor:pointer}
+.ck-comp input{width:20px;height:20px;accent-color:var(--fluor);flex:none;margin-top:2px}
+.ck-eval ul{margin:6px 0 0 20px}.ck-eval p{margin:4px 0}
+.ck-ficha{margin:18px 0 26px;max-width:860px}
+.ck-fh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.ck-fh h3{font-family:var(--marker);font-weight:400;font-size:22px;color:var(--c)}
+.ck-print{font:inherit;font-weight:700;padding:8px 14px;border:2px solid var(--c);background:transparent;color:var(--c);cursor:pointer}
+.ck-papel{background:#fff;color:#111;padding:14px;border-radius:4px}
+.ck-papel svg{display:block;width:100%;height:auto}
+#ck-imp{display:none}
+@media print{
+  body.ck-imprimiendo>*:not(#ck-imp){display:none!important}
+  body.ck-imprimiendo{background:#fff!important}
+  body.ck-imprimiendo::before,body.ck-imprimiendo::after{display:none!important}
+  body.ck-imprimiendo #ck-imp{display:block;color:#000}
+  #ck-imp svg{width:100%;height:auto;max-height:26cm}
+  @page{size:A4 portrait;margin:1cm}
+}
 .ck-msg{min-height:1.4em;margin-top:8px;font-weight:600;color:var(--fluor)}
 @media (max-width:820px){.ck-lv{grid-template-columns:1fr}}
 @media (max-width:520px){.ck-cols{grid-template-columns:1fr 1fr;gap:8px}.ck-b{font-size:14px;padding:8px}}
