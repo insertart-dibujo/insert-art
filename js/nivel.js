@@ -54,7 +54,7 @@ ol.fases-n2.f8 em{display:none}
     const KEY = 'insertart-' + id + '-cotejo';
 
     /* ---------- vídeos ---------- */
-    const ytLink = ([t, vid, dur, canal]) => `<li><a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener noreferrer" title="${ui().abreYT}"><span class="v-play" aria-hidden="true">▶</span><span><b>${t}</b><small>${canal} · ${dur}</small></span></a></li>`;
+    const ytLink = ([t, vid, dur, canal]) => `<li><a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener noreferrer" title="${ui().abreYT}"><span class="v-play" aria-hidden="true">▶</span><span><b>${t}</b><small>${canal}${dur ? ' · ' + dur : ''}</small></span></a></li>`;
     const bloqueVideos = k => VIDEOS[k] ? `<div class="videos"><p>${ui().verMas}</p><ul>${VIDEOS[k].map(ytLink).join('')}</ul></div>` : '';
 
     /* ---------- teoría ---------- */
