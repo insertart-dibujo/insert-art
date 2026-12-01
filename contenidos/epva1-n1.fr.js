@@ -250,15 +250,16 @@
           cuaderno: true,
           obj: 'Comprendre la synthèse additive et soustractive, les complémentaires et les gammes, et créer la palette de l’élément de ta bête.',
           pasos: [
+            'Télécharge et imprime la <b>fiche de la couleur</b> avec le bouton ci-dessous (ou demande-la à ton professeur). Elle a deux feuilles A4.',
             'Joue au <b>jeu des mélanges</b> du jour 4 pour vérifier que tu comprends la synthèse additive et la soustractive.',
-            ['<b>Recto</b> de la fiche · je comprends la couleur :', ['A · mélanges de couleur additif et soustractif ;', 'B · cercle chromatique, complémentaires et gammes.']],
-            ['<b>Verso</b> · j’applique la couleur :', ['C · la palette de mon élément (3 couleurs + 1 complémentaire) ;', 'D · ma bête en couleur : décalque-la et colorie-la en 5 étapes ;', 'E · je justifie ma couleur avec le vocabulaire de l’unité.']],
-            'Découpe la fiche et <b>colle-la sur la page qui suit</b> ta bête.',
+            ['<b>Feuille 1 · je comprends la couleur</b> (pièces pour le <b>recto</b>) :', ['A · Comment se mélangent les couleurs ? Écris la couleur obtenue en synthèse additive (lumière) et colorie les cercles de la soustractive (pigment) ;', 'B · cercle chromatique : colorie les primaires, secondaires et tertiaires, relie 3 paires de complémentaires et colorie une gamme chaude et une gamme froide.']],
+            ['<b>Feuille 2 · j’applique la couleur</b> (pièces pour le <b>verso</b>) :', ['C · la palette de mon élément : 3 couleurs de base + 1 complémentaire ;', 'D · ma bête en couleur : décalque-la, numérote la carte des couleurs, colorie-la en cochant les 5 étapes et fais le test du code avec un ou une camarade ;', 'E · je justifie ma couleur : complète les phrases avec au moins deux mots de l’unité.']],
+            '<b>Découpe</b> chaque pièce le long du pointillé : colle A et B au <b>recto</b> et C, D et E au <b>verso</b> de la page qui suit ta bête.',
             'Ce que tu ne finis pas en classe, termine-le à la maison.'
           ],
-          donde: 'Sur la fiche donnée par le professeur, collée dans le carnet d’artiste.',
+          donde: 'Sur la fiche de la couleur (télécharge-la ci-dessous), découpée et collée dans le carnet d’artiste.',
           entrega: 'La fiche collée dans le carnet, que le professeur vérifie.'
-        }, '<div class="fw" data-fw="escala"></div>'],
+        }, '<p><a class="btn-dl" href="descargas/epva1-n1-plantilla-color.pdf" download>⬇ Télécharger la fiche de la couleur (PDF · 2 feuilles A4)</a></p><div class="fw" data-fw="escala"></div>'],
         ['La carte finale', 'Réunit tout ce qui précède', {
           cuaderno: false,
           obj: 'Composer la carte de ta bête avec équilibre, proportion et rythme, au moins deux techniques et une couleur qui communique son élément, et la présenter au groupe.',

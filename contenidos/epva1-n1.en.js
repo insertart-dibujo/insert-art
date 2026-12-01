@@ -250,15 +250,16 @@
           cuaderno: true,
           obj: 'Understand additive and subtractive mixing, complementary colours and colour ranges, and create the palette of your beast’s element.',
           pasos: [
+            'Download and print the <b>colour worksheet</b> with the button below (or ask your teacher for it). It has two A4 sheets.',
             'Play the <b>mixing game</b> on day 4 to check you understand additive and subtractive mixing.',
-            ['<b>Front</b> of the worksheet · I understand colour:', ['A · additive and subtractive colour mixing;', 'B · colour wheel, complementary colours and colour ranges.']],
-            ['<b>Back</b> · I apply colour:', ['C · my element’s palette (3 colours + 1 complementary);', 'D · my beast in colour: trace it and colour it in 5 steps;', 'E · I justify my colour with the unit’s vocabulary.']],
-            'Cut out the worksheet and <b>stick it on the page after</b> your beast.',
+            ['<b>Sheet 1 · I understand colour</b> (pieces for the <b>front</b>):', ['A · How do colours mix? Write the colour made in additive mixing (light) and colour the circles for subtractive mixing (pigment);', 'B · colour wheel: colour the primaries, secondaries and tertiaries, link 3 pairs of complementary colours and colour a warm range and a cool range.']],
+            ['<b>Sheet 2 · I apply colour</b> (pieces for the <b>back</b>):', ['C · my element’s palette: 3 base colours + 1 complementary;', 'D · my beast in colour: trace it, number the colour map, colour it ticking the 5 steps and do the code test with a classmate;', 'E · I justify my colour: complete the sentences using at least two words from the unit.']],
+            '<b>Cut out</b> each piece along the dashed line: stick A and B on the <b>front</b> and C, D and E on the <b>back</b> of the page after your beast.',
             'Finish at home whatever you do not finish in class.'
           ],
-          donde: 'On the worksheet the teacher hands out, stuck in the artist’s sketchbook.',
+          donde: 'On the colour worksheet (download it below), cut out and stuck in the artist’s sketchbook.',
           entrega: 'The worksheet stuck in the sketchbook, checked by the teacher.'
-        }, '<div class="fw" data-fw="escala"></div>'],
+        }, '<p><a class="btn-dl" href="descargas/epva1-n1-plantilla-color.pdf" download>⬇ Download the colour worksheet (PDF · 2 A4 sheets)</a></p><div class="fw" data-fw="escala"></div>'],
         ['The final card', 'Brings everything together', {
           cuaderno: false,
           obj: 'Compose your beast’s card with balance, proportion and rhythm, at least two techniques and a colour that communicates its element, and present it to the group.',

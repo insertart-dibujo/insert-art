@@ -318,15 +318,16 @@
           cuaderno: true,
           obj: 'Comprender la mezcla aditiva y sustractiva, los complementarios y las gamas, y crear la paleta del elemento de tu bestia.',
           pasos: [
+            'Descarga e imprime la <b>plantilla del color</b> con el botón de abajo (o pídesela a tu profesor). Tiene dos hojas A4.',
             'Juega al <b>juego de mezclas</b> del día 4 para comprobar que entiendes la mezcla aditiva y la sustractiva.',
-            ['<b>Anverso</b> de la plantilla · comprendo el color:', ['A · mezclas de color aditiva y sustractiva;', 'B · círculo cromático, complementarios y gamas.']],
-            ['<b>Reverso</b> · aplico el color:', ['C · la paleta de mi elemento (3 colores + 1 complementario);', 'D · mi bestia a color: cálcala y coloréala en 5 pasos;', 'E · justifico mi color con vocabulario de la unidad.']],
-            'Recorta la plantilla y <b>pégala en la página siguiente</b> a tu bestia.',
+            ['<b>Hoja 1 · comprendo el color</b> (piezas para el <b>anverso</b>):', ['A · ¿Cómo se mezclan los colores? Escribe el color que se forma en la mezcla aditiva (luz) y colorea los círculos de la sustractiva (pigmento);', 'B · círculo cromático: colorea primarios, secundarios y terciarios, une 3 parejas de complementarios y colorea una gama cálida y una fría.']],
+            ['<b>Hoja 2 · aplico el color</b> (piezas para el <b>reverso</b>):', ['C · la paleta de mi elemento: 3 colores base + 1 complementario;', 'D · mi bestia a color: cálcala, numera el mapa de color, coloréala marcando los 5 pasos y haz la prueba del código con un compañero o compañera;', 'E · justifico mi color: completa las frases con al menos dos palabras de la unidad.']],
+            '<b>Recorta</b> cada pieza por la línea discontinua: pega A y B en el <b>anverso</b> y C, D y E en el <b>reverso</b> de la página siguiente a tu bestia.',
             'Lo que no termines en clase, acábalo en casa.'
           ],
-          donde: 'En la plantilla que entrega el profesor, pegada en el cuaderno de artista.',
+          donde: 'En la plantilla del color (descárgala abajo), recortada y pegada en el cuaderno de artista.',
           entrega: 'La plantilla pegada en el cuaderno, que revisa el profesor.'
-        }, '<div class="fw" data-fw="escala"></div>'],
+        }, '<p><a class="btn-dl" href="descargas/epva1-n1-plantilla-color.pdf" download>⬇ Descargar la plantilla del color (PDF · 2 hojas A4)</a></p><div class="fw" data-fw="escala"></div>'],
         ['La carta final', 'Reúne todo lo anterior', {
           cuaderno: false,
           obj: 'Componer la carta de tu bestia con equilibrio, proporción y ritmo, al menos dos técnicas y un color que comunique su elemento, y presentarla al grupo.',
