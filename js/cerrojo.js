@@ -32,8 +32,9 @@
   function actividad(a, i, T) {
     const cuad = typeof a.cuaderno === 'boolean' ? `<p class="act-cuad${a.cuaderno ? ' si' : ''}">${a.manual ? (a.cuaderno ? T.manSi : T.manNo) : (a.cuaderno ? T.cuadSi : T.cuadNo)}</p>` : '';
     const meta = `<p class="ck-meta">${a.criterio ? `<span><b>${T.criterio} ${a.criterio[0]}</b>${a.criterio[1] ? ` · ${a.criterio[1]}` : ''}</span>` : ''}${a.tiempo ? `<span>⏱ ${T.tiempo}: ${a.tiempo}</span>` : ''}</p>`;
-    const il = a.il ? `<article class="il ck-il"><header><span class="il-code">${a.il[0]}</span><h3>${a.il[1]}</h3><span class="il-crit">${T.criterio} ${a.criterio ? a.criterio[0] : ''}</span></header><p>${a.il[2]}</p>
-      ${a.il[3] ? `<p class="ck-h">${T.nota}</p><ol class="lv ck-lv" style="--n:${a.il[3].length}">${a.il[3].map((x, j) => `<li class="lv${a.il[3].length === 4 ? [0, 2, 3, 4][j] : j}"><b>${a.niveles[j]}</b><span>${x}</span></li>`).join('')}</ol>` : ''}</article>` : '';
+    const ilHTML = L => `<article class="il ck-il"><header><span class="il-code">${L[0]}</span><h3>${L[1]}</h3><span class="il-crit">${T.criterio} ${a.criterio ? a.criterio[0] : ''}</span></header><p>${L[2]}</p>
+      ${L[3] ? `<p class="ck-h">${T.nota}</p><ol class="lv ck-lv" style="--n:${L[3].length}">${L[3].map((x, j) => `<li class="lv${L[3].length === 4 ? [0, 2, 3, 4][j] : j}"><b>${a.niveles[j]}</b><span>${x}</span></li>`).join('')}</ol>` : ''}</article>`;
+    const il = a.ils ? a.ils.map(ilHTML).join('') : a.il ? ilHTML(a.il) : '';
     const ayuda = a.ayuda ? `<div class="ck-ayuda"><p class="ck-h">💬 ${T.ayuda}</p><ul>${a.ayuda.map(x => `<li>${x}</li>`).join('')}</ul></div>` : '';
     const comp = a.comprueba ? `<div class="ck-comp"><p class="ck-h">✅ ${T.comprueba}</p>${a.comprueba.map(x => `<label><input type="checkbox"><span>${x}</span></label>`).join('')}</div>` : '';
     const ev = a.evalua ? `<div class="ck-eval"><b>${T.evalua}:</b><ul>${a.evalua.map(([c, n, k]) => `<li><b>${c}</b> ${n}${k ? ` <small>(${T.criterio} ${k})</small>` : ''}</li>`).join('')}</ul></div>` : '';
