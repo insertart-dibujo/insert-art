@@ -337,6 +337,7 @@
       },
       escala: {
         titulo: 'Échelle d’appréciation de la couleur · activité 2',
+        pieza: 'pièce', nota: 'Les numéros <b>2.1 à 2.7</b> de ta fiche de la couleur sont ces sept items. Ils sont tous évalués avec le <b>critère 8.2</b> : de 2.1 à 2.4 avec l’IL 8.2.3 et de 2.5 à 2.7 avec l’IL 8.2.4.',
         niveles: ['Débutant', 'En cours', 'Acquis', 'Remarquable'],
         items: [
           ['IL 8.2.3', 'Distingue synthèse additive et soustractive et identifie leurs primaires et secondaires.'],

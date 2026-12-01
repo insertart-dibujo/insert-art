@@ -408,6 +408,7 @@
       },
       escala: {
         titulo: 'Escala de valoración del color · actividad 2',
+        pieza: 'pieza', nota: 'Los números <b>2.1 a 2.7</b> que aparecen en tu plantilla del color son estos siete ítems. Todos se evalúan con el <b>criterio 8.2</b>: del 2.1 al 2.4 con el IL 8.2.3 y del 2.5 al 2.7 con el IL 8.2.4.',
         niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'],
         items: [
           ['IL 8.2.3', 'Distingue mezcla aditiva y sustractiva e identifica sus primarios y secundarios.'],
@@ -633,9 +634,9 @@
   }
   function montarEscala(box) {
     const F = T('form'), D = F.escala, v = leer('escala2', {});
-    box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p>
+    box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p>${D.nota ? `<p class="fw-p">${D.nota}</p>` : ''}
       <table class="fw-t fw-esc"><thead><tr><th>IL</th><th></th>${D.niveles.map(n => `<th>${n}</th>`).join('')}</tr></thead><tbody>
-      ${D.items.map(([il, txt], j0) => `<tr><td><b>${il}</b><small>8.2</small></td><td>${txt}</td>${D.niveles.map((n, j) => `<td><input type="radio" name="esc-${j0}" aria-label="${il} · ${n}" value="${j}" ${v[j0] === j ? 'checked' : ''}></td>`).join('')}</tr>`).join('')}
+      ${D.items.map(([il, txt], j0) => `<tr><td><b>${il}</b><small>8.2 · ${D.pieza || 'pieza'} ${'AABBCDE'[j0] || ''} (2.${j0 + 1})</small></td><td>${txt}</td>${D.niveles.map((n, j) => `<td><input type="radio" name="esc-${j0}" aria-label="${il} · ${n}" value="${j}" ${v[j0] === j ? 'checked' : ''}></td>`).join('')}</tr>`).join('')}
       </tbody></table><div class="fw-bar"><span></span><i><b></b></i></div>`;
     const bar = () => { const s = leer('escala2', {}), n = D.items.length; const pts = D.items.reduce((a, it, j) => a + (s[j] != null ? s[j] + 1 : 0), 0); box.querySelector('.fw-bar span').textContent = `${Math.round(pts / (n * 4) * 100)} %`; box.querySelector('.fw-bar b').style.width = (pts / (n * 4) * 100) + '%'; };
     box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('escala2', {}); s[i.name.slice(4)] = +i.value; guardar('escala2', s); sfx('coin'); bar(); });

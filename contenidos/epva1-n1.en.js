@@ -337,6 +337,7 @@
       },
       escala: {
         titulo: 'Colour rating scale · activity 2',
+        pieza: 'piece', nota: 'The numbers <b>2.1 to 2.7</b> on your colour worksheet are these seven items. They are all assessed with <b>criterion 8.2</b>: 2.1 to 2.4 with IL 8.2.3 and 2.5 to 2.7 with IL 8.2.4.',
         niveles: ['Beginning', 'In progress', 'Achieved', 'Outstanding'],
         items: [
           ['IL 8.2.3', 'Distinguishes additive and subtractive mixing and identifies their primaries and secondaries.'],
