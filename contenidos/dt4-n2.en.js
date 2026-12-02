@@ -245,6 +245,35 @@
         </ol>
         <div class="mix-game d2-game" data-d2="azulejo"></div>`]
     },
+    form: {
+      aviso: 'Formative assessment: it does not give a mark. It helps you see how you are doing and what to improve. It is saved only on this device.',
+      borrar: 'Clear', confirmar: 'Sure? Tap again.',
+      fb: { titulo: 'Feedback template · activity 1', intro: 'Go over your Handbook page with your teacher or a classmate and tick what you have already achieved.', crit: 'Criterion', cols: ['I do it', 'I explain it'], grupos: [
+        ['Context of the tilework', [
+          ['IL 1.2.1', '1.2', 'Place, period and technique of the tilework (alicatado, cuerda seca or arista).', '01'],
+          ['IL 1.2.1', '1.2', 'Why geometry was so important for the master builders.', '1']]],
+        ['Geometry of the tilework', [
+          ['IL 1.2.2', '1.2', 'Main star or polygon and its lines of symmetry.', '01'],
+          ['IL 1.2.2', '1.2', 'Transformation that repeats and where you see it.', '01'],
+          ['IL 2.1.1', '2.1', 'Freehand sketch with the grid marked in colour and its type.', '01'],
+          ['IL 2.1.1', '2.1', 'Module marked on the sketch.', '0']]]] },
+      escala: { titulo: 'Rating scale · activity 2', intro: 'Mark the level of each construction in your Handbook. Mark it again when you improve it.', niveles: ['Beginning', 'Developing', 'Achieved', 'Outstanding'], items: [
+        ['IL 2.2.1', 'I classify triangles and quadrilaterals and label the elements of a regular polygon.'],
+        ['IL 2.2.1', 'I construct the octagon (inscribed and given the side) and the dodecagon.'],
+        ['IL 2.2.1', 'I construct the 8- and 12-pointed stars choosing the right step.'],
+        ['IL 2.2.2', 'I construct a regular square grid and a regular triangular grid.'],
+        ['IL 2.2.3', 'I apply the four transformations and two reflections in parallel axes.'],
+        ['IL 2.2.3', 'I construct the Nasrid bone and bow tie.'],
+        ['IL 2.3.1', 'My Handbook is neat and the construction lines are visible.']] },
+      diana: { titulo: 'Tile target · activity 3', intro: 'Each axis is one aspect of your tile. Tap the ring you are on: the further out, the better. Use the 1st review with your sketches and the 2nd with the finished tile, and compare the two shapes.', niveles: ['Beginning', 'Developing', 'Achieved', 'Outstanding'],
+        ejes: [['Sketches', 'IL 2.1.2'], ['Grid and module', 'IL 2.2.4'], ['Polygon or star', 'IL 2.2.4'], ['Transformations', 'IL 2.2.4'], ['Finish', 'IL 2.3.2']], rondas: ['1st review: sketches', '2nd review: tile'],
+        mejora: t => `To improve: ${t}.` },
+      semaforo: { titulo: 'Revision traffic light · exam', intro: 'Before the exam, mark how you are doing with each topic. Revise anything red or amber in the Theory tab and with its games.', dia: 'Theory · day',
+        luces: ['I need to revise it', 'Nearly there', 'I have mastered it'], items: [
+          ['History of technical drawing and Andalusian heritage', 1], ['Classifying polygons', 2], ['Elements of a regular polygon', 2], ['Constructing regular polygons', 2], ['Star polygons', 2],
+          ['Modules and grids', 3], ['Transformations and two reflections', 4], ['Homothety', 4], ['Nasrid pieces', 4]],
+        repasa: t => `Revise first: ${t}.`, listo: 'All green! You are ready for the exam.' }
+    },
     juegos: {
       poligono: { titulo: 'Which polygon am I?', instr: 'Tap a shape and then the column where it goes.', cats: ['Regular and convex', 'Irregular and convex', 'Irregular and concave'],
         items: [['Regular hexagon', 0], ['Regular pentagon', 0], ['Concave pentagon', 2], ['Irregular quadrilateral', 1], ['Rectangle', 1], ['Arrow (heptagon)', 2], ['Isosceles triangle', 1], ['Regular octagon', 0]],
@@ -315,7 +344,7 @@
           ],
           donde: 'Individually, in your TD Handbook.',
           entrega: 'Photos of the pages in the Classroom assignment.'
-        }],
+        }, '<div class="fw" data-fw="fb"></div>'],
         ['Construction workshop', 'Handbook', {
           cuaderno: true,
           obj: 'Build with instruments the constructions you need for your tile.',
@@ -333,7 +362,7 @@
           ],
           donde: 'Individually, in your TD Handbook.',
           entrega: 'Photos of the pages in the Classroom assignment.'
-        }],
+        }, '<div class="fw" data-fw="escala"></div>'],
         ['My Nasrid tile', 'Design', {
           cuaderno: false,
           obj: 'Design and make a tile with Nasrid geometry for the group mural.',
@@ -348,7 +377,7 @@
           ],
           donde: 'Sketches in your TD Handbook; tile in cardboard, in class.',
           entrega: 'The tile, in class. Photos of the sketches and the tile in the Classroom assignment.'
-        }],
+        }, '<div class="fw" data-fw="diana"></div>'],
         ['Exam', 'Exam', {
           obj: 'Show what you have learnt in the unit.',
           pasos: [
@@ -359,7 +388,7 @@
           ],
           donde: 'In class. Your teacher will tell you the date.',
           entrega: 'Written test in class.'
-        }]
+        }, '<div class="fw" data-fw="semaforo"></div>']
       ],
       cuadSi: '📐 Done in the TD Handbook', cuadNo: 'Not done in the TD Handbook',
       cotejoT: 'Checklist: how are you doing?',
@@ -373,7 +402,7 @@
       progreso: (n, t) => `${n} of ${t} done`, borrar: 'Clear my ticks', confirmar: 'Sure? Press again to clear.'
     },
     rub: {
-      intro: 'This is how the unit is assessed. Each indicator is scored from 1 to 10. The mark for each criterion is the average of its indicators.',
+      intro: 'This is how the unit is assessed. Each indicator is scored from 1 to 10. The mark for each criterion is the average of its indicators. The feedback template, the rating scale, the target and the traffic light in each activity guide you while you work; your mark comes from this rubric.',
       criteriosT: 'Assessment criteria',
       criterios: [
         ['1.2', 'Analyse the importance of geometry in the History of Art, especially in the Andalusian Artistic Heritage.'],

@@ -245,6 +245,35 @@
         </ol>
         <div class="mix-game d2-game" data-d2="azulejo"></div>`]
     },
+    form: {
+      aviso: 'Évaluation formative : elle ne donne pas de note. Elle t’aide à savoir où tu en es et quoi améliorer. Elle est enregistrée seulement sur cet appareil.',
+      borrar: 'Effacer', confirmar: 'Sûr ? Appuie encore.',
+      fb: { titulo: 'Grille de feedback · activité 1', intro: 'Revois ta page du Manuel avec ton professeur ou un camarade et coche ce qui est déjà réussi.', crit: 'Critère', cols: ['Je le fais', 'Je l’explique'], grupos: [
+        ['Contexte du zellige', [
+          ['IL 1.2.1', '1.2', 'Lieu, époque et technique du zellige (alicatado, cuerda seca ou arista).', '01'],
+          ['IL 1.2.1', '1.2', 'Pourquoi la géométrie était si importante pour les maîtres d’œuvre.', '1']]],
+        ['Géométrie du zellige', [
+          ['IL 1.2.2', '1.2', 'Étoile ou polygone principal et ses axes de symétrie.', '01'],
+          ['IL 1.2.2', '1.2', 'Transformation qui se répète et où on la voit.', '01'],
+          ['IL 2.1.1', '2.1', 'Croquis à main levée avec le réseau marqué en couleur et son type.', '01'],
+          ['IL 2.1.1', '2.1', 'Module marqué sur le croquis.', '0']]]] },
+      escala: { titulo: 'Échelle d’appréciation · activité 2', intro: 'Indique le niveau de chaque construction de ton Manuel. Indique-le de nouveau quand tu l’améliores.', niveles: ['Débutant', 'En cours', 'Atteint', 'Remarquable'], items: [
+        ['IL 2.2.1', 'Je classe triangles et quadrilatères et je nomme les éléments du polygone régulier.'],
+        ['IL 2.2.1', 'Je construis l’octogone (inscrit et connaissant le côté) et le dodécagone.'],
+        ['IL 2.2.1', 'Je construis les étoiles à 8 et 12 branches en choisissant bien le pas.'],
+        ['IL 2.2.2', 'Je construis un réseau carré et un réseau triangulaire réguliers.'],
+        ['IL 2.2.3', 'J’applique les quatre transformations et la composée de deux symétries.'],
+        ['IL 2.2.3', 'Je construis l’os et le nœud papillon nasrides.'],
+        ['IL 2.3.1', 'Mon Manuel est propre, avec les tracés de construction visibles.']] },
+      diana: { titulo: 'Cible du carreau · activité 3', intro: 'Chaque axe est un aspect de ton carreau. Appuie sur l’anneau où tu te trouves : plus c’est vers l’extérieur, mieux c’est. Utilise la 1re révision avec les esquisses et la 2e avec le carreau terminé, puis compare les deux formes.', niveles: ['Débutant', 'En cours', 'Atteint', 'Remarquable'],
+        ejes: [['Esquisses', 'IL 2.1.2'], ['Réseau et module', 'IL 2.2.4'], ['Polygone ou étoile', 'IL 2.2.4'], ['Transformations', 'IL 2.2.4'], ['Finition', 'IL 2.3.2']], rondas: ['1re révision : esquisses', '2e révision : carreau'],
+        mejora: t => `À améliorer : ${t}.` },
+      semaforo: { titulo: 'Feu tricolore de révision · examen', intro: 'Avant l’examen, indique où tu en es pour chaque contenu. Révise ce qui est rouge ou orange dans la Théorie et avec ses jeux.', dia: 'Théorie · jour',
+        luces: ['Je dois le réviser', 'Presque', 'Je le maîtrise'], items: [
+          ['Histoire du dessin technique et patrimoine andalou', 1], ['Classement des polygones', 2], ['Éléments du polygone régulier', 2], ['Construction des polygones réguliers', 2], ['Polygones étoilés', 2],
+          ['Modules et réseaux', 3], ['Transformations et composée de symétries', 4], ['Homothétie', 4], ['Pièces nasrides', 4]],
+        repasa: t => `Révise d’abord : ${t}.`, listo: 'Tout est vert ! Tu es prêt pour l’examen.' }
+    },
     juegos: {
       poligono: { titulo: 'Quel polygone suis-je ?', instr: 'Appuie sur une figure, puis sur la colonne où elle va.', cats: ['Régulier et convexe', 'Irrégulier et convexe', 'Irrégulier et concave'],
         items: [['Hexagone régulier', 0], ['Pentagone régulier', 0], ['Pentagone concave', 2], ['Quadrilatère irrégulier', 1], ['Rectangle', 1], ['Flèche (heptagone)', 2], ['Triangle isocèle', 1], ['Octogone régulier', 0]],
@@ -315,7 +344,7 @@
           ],
           donde: 'Seul(e), dans ton Manuel de DT.',
           entrega: 'Photos des pages dans le devoir Classroom.'
-        }],
+        }, '<div class="fw" data-fw="fb"></div>'],
         ['Atelier de constructions', 'Manuel', {
           cuaderno: true,
           obj: 'Construire aux instruments les tracés nécessaires pour ton carreau.',
@@ -333,7 +362,7 @@
           ],
           donde: 'Seul(e), dans ton Manuel de DT.',
           entrega: 'Photos des pages dans le devoir Classroom.'
-        }],
+        }, '<div class="fw" data-fw="escala"></div>'],
         ['Mon carreau nasride', 'Conception', {
           cuaderno: false,
           obj: 'Concevoir et fabriquer un carreau à la géométrie nasride pour la fresque collective.',
@@ -348,7 +377,7 @@
           ],
           donde: 'Esquisses dans ton Manuel de DT ; carreau en carton, en classe.',
           entrega: 'Le carreau, en classe. Photos des esquisses et du carreau dans le devoir Classroom.'
-        }],
+        }, '<div class="fw" data-fw="diana"></div>'],
         ['Examen', 'Examen', {
           obj: 'Montrer ce que tu as appris dans l’unité.',
           pasos: [
@@ -359,7 +388,7 @@
           ],
           donde: 'En classe. Ton professeur te donnera la date.',
           entrega: 'Épreuve écrite en classe.'
-        }]
+        }, '<div class="fw" data-fw="semaforo"></div>']
       ],
       cuadSi: '📐 Se fait dans le Manuel de DT', cuadNo: 'Ne se fait pas dans le Manuel de DT',
       cotejoT: 'Liste de contrôle : où en es-tu ?',
@@ -373,7 +402,7 @@
       progreso: (n, t) => `${n} sur ${t}`, borrar: 'Effacer mes coches', confirmar: 'Sûr ? Appuie encore pour effacer.'
     },
     rub: {
-      intro: 'Voici comment cette unité est évaluée. Chaque indicateur est noté de 1 à 10. La note de chaque critère est la moyenne de ses indicateurs.',
+      intro: 'Voici comment cette unité est évaluée. Chaque indicateur est noté de 1 à 10. La note de chaque critère est la moyenne de ses indicateurs. La grille de feedback, l’échelle, la cible et le feu tricolore de chaque activité t’orientent pendant le travail ; la note vient de cette grille d’évaluation.',
       criteriosT: 'Critères d’évaluation',
       criterios: [
         ['1.2', 'Analyser l’importance de la géométrie dans l’Histoire de l’Art, en particulier dans le Patrimoine artistique andalou.'],

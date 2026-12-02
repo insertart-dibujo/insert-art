@@ -400,6 +400,35 @@
         <div class="mix-game d2-game" data-d2="azulejo"></div>`]
     },
 
+    form: {
+      aviso: 'Evaluación formativa: no pone nota. Te sirve para saber cómo vas y qué mejorar. Se guarda solo en este dispositivo.',
+      borrar: 'Borrar', confirmar: '¿Seguro? Pulsa otra vez.',
+      fb: { titulo: 'Plantilla de feedback · actividad 1', intro: 'Repasa tu página del Manual con tu profesor o con un compañero y marca lo que ya está conseguido.', crit: 'Criterio', cols: ['Lo hago', 'Lo explico'], grupos: [
+        ['Contexto del alicatado', [
+          ['IL 1.2.1', '1.2', 'Lugar, época y técnica del alicatado (alicatado, cuerda seca o arista).', '01'],
+          ['IL 1.2.1', '1.2', 'Por qué la geometría era tan importante para los alarifes.', '1']]],
+        ['Geometría del alicatado', [
+          ['IL 1.2.2', '1.2', 'Estrella o polígono principal y sus ejes de simetría.', '01'],
+          ['IL 1.2.2', '1.2', 'Transformación que se repite y dónde se ve.', '01'],
+          ['IL 2.1.1', '2.1', 'Croquis a mano alzada con la red marcada en color y su tipo.', '01'],
+          ['IL 2.1.1', '2.1', 'Módulo marcado en el croquis.', '0']]]] },
+      escala: { titulo: 'Escala de valoración · actividad 2', intro: 'Marca en qué nivel está cada construcción de tu Manual. Vuelve a marcarla cuando la mejores.', niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'], items: [
+        ['IL 2.2.1', 'Clasifico triángulos y cuadriláteros y rotulo los elementos del polígono regular.'],
+        ['IL 2.2.1', 'Construyo el octógono (inscrito y dado el lado) y el dodecágono.'],
+        ['IL 2.2.1', 'Construyo las estrellas de 8 y 12 puntas eligiendo bien el paso.'],
+        ['IL 2.2.2', 'Construyo una red cuadrada y una triangular regulares.'],
+        ['IL 2.2.3', 'Aplico las cuatro transformaciones y el producto de dos simetrías.'],
+        ['IL 2.2.3', 'Construyo el hueso y la pajarita nazaríes.'],
+        ['IL 2.3.1', 'Mi Manual está limpio y con los trazados auxiliares visibles.']] },
+      diana: { titulo: 'Diana del azulejo · actividad 3', intro: 'Cada eje es un aspecto de tu azulejo. Pulsa el anillo en el que estás: cuanto más hacia fuera, mejor. Usa la 1.ª revisión con los bocetos y la 2.ª con el azulejo terminado, y compara las dos formas.', niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'],
+        ejes: [['Bocetos', 'IL 2.1.2'], ['Red y módulo', 'IL 2.2.4'], ['Polígono o estrella', 'IL 2.2.4'], ['Transformaciones', 'IL 2.2.4'], ['Acabado', 'IL 2.3.2']], rondas: ['1.ª revisión: bocetos', '2.ª revisión: azulejo'],
+        mejora: t => `Para mejorar: ${t}.` },
+      semaforo: { titulo: 'Semáforo de repaso · examen', intro: 'Antes del examen, marca cómo llevas cada contenido. Lo que esté en rojo o en ámbar, repásalo en la Teoría y con sus juegos.', dia: 'Teoría · día',
+        luces: ['Necesito repasarlo', 'Casi lo tengo', 'Lo domino'], items: [
+          ['Historia del dibujo técnico y patrimonio andaluz', 1], ['Clasificación de polígonos', 2], ['Elementos del polígono regular', 2], ['Construcción de polígonos regulares', 2], ['Polígonos estrellados', 2],
+          ['Módulos y redes', 3], ['Transformaciones y producto de simetrías', 4], ['Homotecia', 4], ['Piezas nazaríes', 4]],
+        repasa: t => `Repasa primero: ${t}.`, listo: '¡Todo en verde! Estás listo para el examen.' }
+    },
     juegos: {
       poligono: { titulo: '¿Qué polígono soy?', instr: 'Pulsa una figura y después la columna donde va.', cats: ['Regular y convexo', 'Irregular y convexo', 'Irregular y cóncavo'],
         items: [['Hexágono regular', 0], ['Pentágono regular', 0], ['Pentágono cóncavo', 2], ['Cuadrilátero irregular', 1], ['Rectángulo', 1], ['Flecha (heptágono)', 2], ['Triángulo isósceles', 1], ['Octógono regular', 0]],
@@ -471,7 +500,7 @@
           ],
           donde: 'Individual, en tu Manual de DT.',
           entrega: 'Fotos de las páginas en la tarea de Classroom.'
-        }],
+        }, '<div class="fw" data-fw="fb"></div>'],
         ['Taller de construcciones', 'Manual', {
           cuaderno: true,
           obj: 'Construir con instrumentos los trazados que necesitas para tu azulejo.',
@@ -489,7 +518,7 @@
           ],
           donde: 'Individual, en tu Manual de DT.',
           entrega: 'Fotos de las páginas en la tarea de Classroom.'
-        }],
+        }, '<div class="fw" data-fw="escala"></div>'],
         ['Mi azulejo nazarí', 'Diseño', {
           cuaderno: false,
           obj: 'Diseñar y construir un azulejo con geometría nazarí para el mural colectivo.',
@@ -504,7 +533,7 @@
           ],
           donde: 'Bocetos en tu Manual de DT; azulejo en cartón, en clase.',
           entrega: 'El azulejo, en clase. Fotos de los bocetos y del azulejo en la tarea de Classroom.'
-        }],
+        }, '<div class="fw" data-fw="diana"></div>'],
         ['Examen', 'Examen', {
           obj: 'Demostrar lo que has aprendido en la unidad.',
           pasos: [
@@ -515,7 +544,7 @@
           ],
           donde: 'En clase. La fecha te la dirá tu profesor.',
           entrega: 'Prueba escrita en clase.'
-        }]
+        }, '<div class="fw" data-fw="semaforo"></div>']
       ],
       cuadSi: '📐 Se realiza en el Manual de DT', cuadNo: 'No se realiza en el Manual de DT',
       cotejoT: 'Lista de cotejo: ¿cómo vas?',
@@ -530,7 +559,7 @@
     },
 
     rub: {
-      intro: 'Así se evalúa esta unidad. Cada indicador se puntúa de 1 a 10. La nota de cada criterio es la media de sus indicadores.',
+      intro: 'Así se evalúa esta unidad. Cada indicador se puntúa de 1 a 10. La nota de cada criterio es la media de sus indicadores. La plantilla de feedback, la escala, la diana y el semáforo de cada actividad te orientan mientras trabajas; la nota sale de esta rúbrica.',
       criteriosT: 'Criterios de evaluación',
       criterios: [
         ['1.2', 'Analizar la importancia de la geometría en la Historia del Arte, especialmente en el Patrimonio Artístico Andaluz.'],
@@ -777,9 +806,87 @@
     pintar();
   }
 
+  /* =============== EVALUACIÓN FORMATIVA =============== */
+  const FKEY = 'insertart-dt4-n2-fw-';
+  const leer = (k, d) => { try { return JSON.parse(localStorage.getItem(FKEY + k)) ?? d; } catch (e) { return d; } };
+  const guardar = (k, v) => { try { localStorage.setItem(FKEY + k, JSON.stringify(v)); } catch (e) { } };
+  const FORM = () => { const tr = (window[NS] || {})[lang()]; return (tr && tr.form) || ES.form; };
+  function borrarBtn(F, fn) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'fw-borrar'; b.textContent = F.borrar; let armado = false;
+    b.onclick = () => { if (!armado) { armado = true; b.textContent = F.confirmar; setTimeout(() => { armado = false; b.textContent = F.borrar; }, 3000); return; } fn(); };
+    return b;
+  }
+  const barra = (box, frac, txt) => { box.querySelector('.fw-bar span').textContent = txt; box.querySelector('.fw-bar b').style.width = (frac * 100) + '%'; };
+
+  /* Plantilla de feedback (actividad 1) */
+  function montarFb(box) {
+    const F = FORM(), D = F.fb, v = leer('fb', {});
+    const total = D.grupos.reduce((a, [, it]) => a + it.reduce((b, x) => b + x[3].length, 0), 0);
+    box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p><p class="fw-p">${D.intro}</p>` + D.grupos.map(([g, items], gi) => `
+      <table class="fw-t"><caption>${g}</caption><thead><tr><th>IL</th><th></th><th>${D.cols[0]}</th><th>${D.cols[1]}</th></tr></thead><tbody>
+      ${items.map(([il, c, txt, que], ii) => `<tr><td><b>${il}</b><small>${D.crit} ${c}</small></td><td>${txt}</td>
+        ${[0, 1].map(k => `<td>${que.includes(String(k)) ? `<input type="checkbox" aria-label="${il} · ${D.cols[k]}" data-k="${gi}.${ii}.${k}" ${v[gi + '.' + ii + '.' + k] ? 'checked' : ''}>` : '—'}</td>`).join('')}</tr>`).join('')}
+      </tbody></table>`).join('') + '<div class="fw-bar"><span></span><i><b></b></i></div>';
+    const bar = () => { const s = leer('fb', {}), k = Object.values(s).filter(Boolean).length; barra(box, k / total, `${k} / ${total}`); };
+    box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('fb', {}); s[i.dataset.k] = i.checked; guardar('fb', s); if (i.checked) sfx('coin'); bar(); });
+    bar(); box.appendChild(borrarBtn(F, () => { guardar('fb', {}); montarFb(box); }));
+  }
+  /* Escala de valoración (actividad 2) */
+  function montarEscala(box) {
+    const F = FORM(), D = F.escala, v = leer('escala', {});
+    box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p><p class="fw-p">${D.intro}</p>
+      <table class="fw-t fw-esc"><thead><tr><th>IL</th><th></th>${D.niveles.map(n => `<th>${n}</th>`).join('')}</tr></thead><tbody>
+      ${D.items.map(([il, txt], j0) => `<tr><td><b>${il}</b></td><td>${txt}</td>${D.niveles.map((n, j) => `<td><input type="radio" name="d2esc-${j0}" aria-label="${il} · ${n}" value="${j}" ${v[j0] === j ? 'checked' : ''}></td>`).join('')}</tr>`).join('')}
+      </tbody></table><div class="fw-bar"><span></span><i><b></b></i></div>`;
+    const bar = () => { const s = leer('escala', {}), n = D.items.length; const pts = D.items.reduce((a, it, j) => a + (s[j] != null ? s[j] + 1 : 0), 0); barra(box, pts / (n * 4), `${Math.round(pts / (n * 4) * 100)} %`); };
+    box.querySelectorAll('input').forEach(i => i.onchange = () => { const s = leer('escala', {}); s[i.name.split('-')[1]] = +i.value; guardar('escala', s); sfx('coin'); bar(); });
+    bar(); box.appendChild(borrarBtn(F, () => { guardar('escala', {}); montarEscala(box); }));
+  }
+  /* Diana de evaluación (actividad 3) */
+  function montarDiana(box) {
+    const F = FORM(), D = F.diana; let ronda = leer('dianaR', 0);
+    const N = D.ejes.length, CX = 260, CY = 185, R = 120, COL = ['#ff2d6f', '#d6ff3a'];
+    const pt = (i, lv) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N, r = R * (lv + 1) / 4; return [CX + r * Math.cos(a), CY + r * Math.sin(a)]; };
+    function pintar() {
+      const v = leer('diana', [{}, {}]);
+      const anillos = [4, 3, 2, 1].map(k => `<circle cx="${CX}" cy="${CY}" r="${R * k / 4}" class="dn-ring"/>`).join('');
+      const ejes = D.ejes.map(([n, il], i) => { let [x, y] = pt(i, 4.0); const [x2, y2] = pt(i, 3); const an = Math.abs(x - CX) < 20 ? 'middle' : (x > CX ? 'start' : 'end'); if (y < CY - R) y -= 8; if (y > CY + 20) y += 10; return `<line x1="${CX}" y1="${CY}" x2="${x2}" y2="${y2}" class="dn-eje"/><text x="${x}" y="${y}" text-anchor="${an}" class="dn-l">${n}</text><text x="${x}" y="${y + 13}" text-anchor="${an}" class="dn-s">${il}</text>`; }).join('');
+      const zonas = D.ejes.map((e, i) => [0, 1, 2, 3].map(lv => { const [x, y] = pt(i, lv); return `<circle cx="${x}" cy="${y}" r="9" class="dn-hit${v[ronda][i] === lv ? ' on' : ''}" data-i="${i}" data-lv="${lv}" tabindex="0" role="button" aria-label="${e[0]} · ${D.niveles[lv]}" style="--dc:${COL[ronda]}"/>`; }).join('')).join('');
+      const poli = r => { const ok = D.ejes.every((e, i) => v[r][i] != null); const ps = D.ejes.map((e, i) => v[r][i] != null ? pt(i, v[r][i]).join(',') : null).filter(Boolean); return ps.length > 1 ? `<polygon points="${ps.join(' ')}" fill="${COL[r]}${ok ? '33' : '18'}" stroke="${COL[r]}" stroke-width="2.5"/>` : ''; };
+      const flojos = D.ejes.filter((e, i) => v[ronda][i] != null && v[ronda][i] < 2).map(e => e[0]);
+      box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p><p class="fw-p">${D.intro}</p>
+        <div class="mix-tabs dn-tabs" role="group">${D.rondas.map((r, i) => `<button type="button" data-r="${i}" class="${i === ronda ? 'on' : ''}" style="--dc:${COL[i]}">${r}</button>`).join('')}</div>
+        <svg viewBox="0 0 520 370" class="dn-svg">${anillos}${ejes}${poli(0)}${poli(1)}${zonas}</svg>
+        <p class="dn-ley">${D.niveles.map((n, i) => `<span>${i + 1} · ${n}</span>`).join('')}</p>
+        ${flojos.length ? `<p class="fw-p fw-mejora">${D.mejora(flojos.join(', '))}</p>` : ''}`;
+      box.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { ronda = +b.dataset.r; guardar('dianaR', ronda); sfx('laser'); pintar(); });
+      box.querySelectorAll('.dn-hit').forEach(c => { const f = () => { const s = leer('diana', [{}, {}]); s[ronda][c.dataset.i] = +c.dataset.lv; guardar('diana', s); sfx('coin'); pintar(); }; c.onclick = f; c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }; });
+      box.appendChild(borrarBtn(F, () => { guardar('diana', [{}, {}]); pintar(); }));
+    }
+    pintar();
+  }
+  /* Semáforo de repaso (actividad 4) */
+  function montarSemaforo(box) {
+    const F = FORM(), D = F.semaforo, COL = ['#ff4b4b', '#ffb347', '#3ddc84'];
+    function pintar() {
+      const v = leer('sem', {});
+      const cuenta = [0, 1, 2].map(k => D.items.filter((x, i) => v[i] === k).length);
+      const rojos = D.items.filter((x, i) => v[i] === 0).map(x => x[0]);
+      box.innerHTML = `<h4>${D.titulo}</h4><p class="fw-aviso">${F.aviso}</p><p class="fw-p">${D.intro}</p>
+        <ul class="sm-list">${D.items.map(([t, dia], i) => `<li><span class="sm-t">${t}<small>${D.dia} ${dia}</small></span><span class="sm-luces" role="radiogroup" aria-label="${t}">${D.luces.map((l, k) => `<button type="button" role="radio" aria-checked="${v[i] === k}" aria-label="${t} · ${l}" title="${l}" data-i="${i}" data-k="${k}" class="sm-luz${v[i] === k ? ' on' : ''}" style="--lc:${COL[k]}"></button>`).join('')}</span></li>`).join('')}</ul>
+        <p class="dn-ley">${D.luces.map((l, k) => `<span><i class="sm-dot" style="--lc:${COL[k]}"></i>${l}: <b>${cuenta[k]}</b></span>`).join('')}</p>
+        <p class="fw-p fw-mejora">${rojos.length ? D.repasa(rojos.join(', ')) : cuenta[2] === D.items.length ? D.listo : ''}</p>`;
+      box.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { const s = leer('sem', {}); s[b.dataset.i] = +b.dataset.k; guardar('sem', s); sfx(+b.dataset.k === 2 ? 'coin' : 'burbuja'); pintar(); });
+      box.appendChild(borrarBtn(F, () => { guardar('sem', {}); pintar(); }));
+    }
+    pintar();
+  }
+
   function init(root) {
     const M = { poligono: jPoligono, cuadrilateros: jCuadrilateros, triangulos: jTriangulos, angulos: jAngulos, estrellas: jEstrellas, redes: jRedes, mueveF: jMueveF, queTransf: jQueTransf, roseton: jRoseton, azulejo: jAzulejo };
     root.querySelectorAll('[data-d2]').forEach(b => M[b.dataset.d2] && M[b.dataset.d2](b));
+    const W = { fb: montarFb, escala: montarEscala, diana: montarDiana, semaforo: montarSemaforo };
+    root.querySelectorAll('[data-fw]').forEach(b => W[b.dataset.fw] && W[b.dataset.fw](b));
   }
 
   if (!document.getElementById('css-dt4n2')) {
@@ -819,6 +926,36 @@
 .d2-ret{display:grid;grid-template-columns:repeat(4,40px);grid-template-rows:repeat(4,40px);gap:1px;background:#5c5866;border:2px solid #5c5866;width:max-content}
 .d2-ret button{border:0;background:#f3efe6;cursor:pointer;padding:0}
 .d2-nota{font-size:14px;color:#c9c4d1}
+.fw{border:2px solid var(--fluor);background:#141218;padding:16px 18px;margin:16px 0;max-width:720px;--c:var(--fluor)}
+.fw h4{font-family:var(--marker);font-size:20px;color:var(--c);margin:0 0 6px}
+.fw-aviso{font-size:13px;opacity:.8;border-left:3px solid var(--fluor);padding-left:8px}
+.fw-p{font-size:14px}.fw-mejora{color:#ffb347;font-weight:600}
+.fw-t{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+.fw-t caption{text-align:start;font-weight:700;padding:6px 0;color:var(--c)}
+.fw-t th,.fw-t td{border:1px solid #3a3742;padding:6px;vertical-align:middle}
+.fw-t th{font-size:12px;font-weight:600;background:#1f1c25}
+.fw-t td:first-child{white-space:nowrap}.fw-t td small{display:block;opacity:.7;font-size:11px}
+.fw-t td:nth-child(n+3){text-align:center}
+.fw-t input{width:20px;height:20px;accent-color:var(--c);cursor:pointer}
+@media (max-width:600px){.fw-t{font-size:12px}.fw-t th,.fw-t td{padding:4px}}
+.fw-bar{display:flex;align-items:center;gap:10px;margin:6px 0 10px}.fw-bar i{flex:1;height:10px;border:1px solid #5c5866;display:block}.fw-bar b{display:block;height:100%;background:var(--c);width:0;transition:width .3s}
+.fw-borrar{font:inherit;font-size:12px;margin-top:6px;padding:6px 12px;border:2px solid #5c5866;background:#1f1c25;color:#f3efe6;cursor:pointer}
+.fw .mix-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.fw .mix-tabs button{font:inherit;font-size:14px;padding:6px 12px;border:2px solid #5c5866;background:#1f1c25;color:#f3efe6;cursor:pointer}
+.fw .mix-tabs button.on{border-color:var(--dc,var(--c));color:var(--dc,var(--c))}
+.dn-svg{width:100%;max-width:560px;display:block;margin:6px auto;direction:ltr}
+.dn-ring{fill:none;stroke:#3a3742;stroke-width:1.5}.dn-eje{stroke:#5c5866}
+.dn-l{font-family:var(--body);font-size:12px;fill:#f3efe6;font-weight:700}.dn-s{font-family:var(--body);font-size:10px;fill:#8a8592}
+.dn-hit{fill:#1f1c25;stroke:#8a8592;stroke-width:1.5;cursor:pointer}.dn-hit:hover,.dn-hit:focus{stroke:var(--dc);outline:none}.dn-hit.on{fill:var(--dc);stroke:var(--dc)}
+.dn-tabs{margin:8px 0}.dn-ley{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;opacity:.85;justify-content:center}
+.sm-list{list-style:none;margin:10px 0;padding:0}
+.act-list .fw .sm-list li,.sm-list li{display:flex!important;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border:0;border-bottom:1px solid #2c2934;margin:0;background:none;grid-template-columns:none}
+.sm-t{font-size:14px}.sm-t small{display:block;font-size:11px;opacity:.65}
+.sm-luces{display:flex;width:auto;gap:6px;background:#0d0c10;padding:5px 8px;border-radius:16px;border:1px solid #3a3742;flex-shrink:0}
+.sm-luz{width:22px;height:22px;border-radius:50%;border:2px solid var(--lc);background:transparent;opacity:.45;cursor:pointer;padding:0}
+.sm-luz.on{background:var(--lc);opacity:1;box-shadow:0 0 10px var(--lc)}
+.sm-luz:focus-visible{outline:2px solid #f3efe6;outline-offset:2px}
+.sm-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--lc);margin-inline-end:5px}
 `;
     document.head.appendChild(st);
   }
