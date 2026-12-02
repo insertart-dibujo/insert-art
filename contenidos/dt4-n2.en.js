@@ -3,6 +3,33 @@
   window.DT4N2 = window.DT4N2 || {};
   window.DT4N2.en = {
     t: {
+      'Centro O': 'Centre O',
+      'Radio: del centro a un vértice': 'Radius: from the centre to a vertex',
+      'Apotema: del centro al medio de un lado': 'Apothem: from the centre to the middle of a side',
+      'Lado': 'Side',
+      'Ángulo central = 360º ÷ n': 'Central angle = 360º ÷ n',
+      'Ángulo interior = 180º − central': 'Interior angle = 180º − central',
+      'Perímetro = lado × n': 'Perimeter = side × n',
+      'Área = perímetro × apotema ÷ 2': 'Area = perimeter × apothem ÷ 2',
+      'Elementos de un polígono regular: centro, radio, apotema, lado, ángulo central y ángulo interior': 'Elements of a regular polygon: centre, radius, apothem, side, central angle and interior angle',
+      'Ortogonal': 'Orthogonal',
+      'Diagonal': 'Diagonal',
+      'Triangular': 'Triangular',
+      'Radial': 'Radial',
+      'Redes ortogonal, diagonal, triangular y radial': 'Orthogonal, diagonal, triangular and radial grids',
+      'Razón k = 2,2: cada punto, 2,2 veces más lejos de O': 'Ratio k = 2.2: each point, 2.2 times further from O',
+      'Homotecia: el triángulo se amplía desde el centro O sin cambiar de forma': 'Homothety: the triangle is enlarged from centre O without changing its shape',
+      'Octógono regular conocido el lado': 'Regular octagon given the side',
+      'Dibuja el lado AB y traza su mediatriz.': 'Draw side AB and its perpendicular bisector.',
+      'Con centro en el punto medio M y radio MA, traza un arco que corte la mediatriz en P.': 'With centre at the midpoint M and radius MA, draw an arc that cuts the bisector at P.',
+      'Con centro en P y radio PA, traza un arco que corte la mediatriz en O: es el centro del octógono.': 'With centre P and radius PA, draw an arc that cuts the bisector at O: it is the centre of the octagon.',
+      'Traza la circunferencia de centro O que pasa por A y B. Lleva sobre ella la medida del lado AB con el compás.': 'Draw the circle with centre O through A and B. Step the length of side AB around it with the compass.',
+      'Une los ocho vértices: ya tienes el octógono con el lado exacto que querías.': 'Join the eight vertices: you have the octagon with exactly the side you wanted.',
+      'Producto de dos simetrías de ejes paralelos': 'Two line symmetries with parallel axes',
+      'Parte de la figura F y de dos ejes paralelos, e1 y e2.': 'Start from shape F and two parallel axes, e1 and e2.',
+      'Haz la simetría de F respecto a e1: sale F′, que está «del revés» (movimiento inverso).': 'Reflect F in e1: you get F′, which is “back to front” (an opposite movement).',
+      'Haz la simetría de F′ respecto a e2: sale F″, que vuelve a estar «del derecho».': 'Reflect F′ in e2: you get F″, which is the right way round again.',
+      'F″ es F trasladada: el vector mide el doble de la distancia entre los ejes. Dos simetrías de ejes paralelos equivalen a una traslación.': 'F″ is F translated: the vector is twice the distance between the axes. Two reflections in parallel axes equal a translation.',
       'Traslación': 'Translation', 'Giro': 'Rotation', 'Simetría axial': 'Line symmetry', 'Simetría central': 'Point symmetry',
       'Traslación, giro, simetría axial y simetría central': 'Translation, rotation, line symmetry and point symmetry',
       'Cuadrados': 'Squares', 'Triángulos': 'Triangles', 'Hexágonos': 'Hexagons', 'Octógonos y cuadrados': 'Octagons and squares',
@@ -51,7 +78,7 @@
       indice: 'Contents', tocAria: 'Theory contents', cuadernoLabel: 'In your TD Handbook:', misionK: 'MISSION',
       diasIntro: 'The theory is split into <b>five days</b>. Each day is read or explained in class in <b>15 minutes at most</b> and prepares you for an activity. The constructions are shown <b>step by step</b>: press ▶ and repeat them in your TD Handbook. The videos are for practising at home.',
       diaK: 'DAY', minutos: '15 min', prepara: 'Prepares you for', actK: 'Activity',
-      dias: ['The geometry of al-Andalus', 'Regular and star polygons', 'Modular grids', 'Geometric transformations', 'From tile to mural'],
+      dias: ['The geometry of al-Andalus', 'Polygons', 'Modules and grids', 'Geometric transformations', 'From tile to mural'],
       saberK: 'Basic knowledge', verMas: 'Watch more (at home)', abreYT: 'Opens on YouTube',
       subt: 'The videos are in Spanish. On YouTube you can turn on subtitles and auto-translate them into your language.',
       videosT: 'Videos for this unit', videosP: 'All the theory videos, in order of days. Watch them with your compass in hand and repeat each construction in your TD Handbook.'
@@ -81,33 +108,120 @@
         </ul>
         <p>The Dutch artist <b>M. C. Escher</b> visited the Alhambra in 1922 and 1936. There he copied the tilework into his sketchbook and found the idea that made him famous: <b>filling the plane with shapes that fit together with no gaps</b>.</p>
         ${h.cuaderno('stick in or draw a dado from the Alhambra and mark the star, the grid and what repeats on top of it in colour.')}`],
-      poligonos: ['Regular and star polygons', h => `
-        <p class="def">A <b>regular polygon</b> has all its sides and all its angles equal. It is built <b>inscribed</b> in a circle by dividing the circle into equal parts.</p>
-        <p class="def">A <b>star polygon</b> is made by joining the points on the circle <b>skipping</b> the same number of points each time. With 8 points, going 3 by 3, you get the eight-pointed star; with 12 points, 5 by 5, the twelve-pointed one.</p>
-        <p>Remember from unit 1: you can already build the triangle, the square, the pentagon and the hexagon. Now we add the polygons of the Alhambra:</p>
+      clasificacion: ['Classifying polygons', h => `
+        <p class="def">A <b>polygon</b> is a closed flat shape made of straight segments (the <b>sides</b>). The points where they meet are the <b>vertices</b>.</p>
+        <ul class="cards3">
+          <li><b>Regular or irregular</b><span><strong>Regular:</strong> all sides and all angles equal. <strong>Irregular:</strong> it does not have both at once.</span></li>
+          <li><b>Convex or concave</b><span><strong>Convex:</strong> all its interior angles are less than 180º. <strong>Concave:</strong> it has an angle of more than 180º, like a “dent”.</span></li>
+          <li><b>Inscribed or circumscribed</b><span><strong>Inscribed:</strong> its vertices lie on a circle. <strong>Circumscribed:</strong> its sides are tangent to a circle inside it.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="poligono"></div>
+        <h4>Triangles</h4>
+        <ul class="cards3 c2">
+          <li><b>By their sides</b><span><strong>Equilateral:</strong> three equal sides. <strong>Isosceles:</strong> two equal sides. <strong>Scalene:</strong> three different sides.</span></li>
+          <li><b>By their angles</b><span><strong>Acute:</strong> three acute angles. <strong>Right:</strong> one right angle. <strong>Obtuse:</strong> one obtuse angle.</span></li>
+        </ul>
+        <p class="ojo"><b>Careful:</b> the angles of a triangle always add up to 180º. So a triangle cannot have two right angles, and an equilateral triangle can only be acute.</p>
+        <div class="mix-game d2-game" data-d2="triangulos"></div>
+        <h4>Quadrilaterals</h4>
+        <ul class="cards3 c2">
+          <li><b>Parallelograms</b><span>Opposite sides parallel in pairs: <strong>square</strong> (equal sides and angles), <strong>rectangle</strong> (right angles), <strong>rhombus</strong> (equal sides) and <strong>rhomboid</strong> (neither).</span></li>
+          <li><b>Non-parallelograms</b><span><strong>Trapezium:</strong> only two parallel sides (right, isosceles or scalene). <strong>Trapezoid:</strong> no parallel sides.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="cuadrilateros"></div>
+        ${h.cuaderno('make a classification page: freehand sketches of the triangles (by sides and by angles) and of the quadrilaterals, each with its name.')}`],
+
+      elementos: ['Elements of a regular polygon', h => `
+        ${h.fig('elementos')}
+        <ul class="cual">
+          <li><b>Centre</b><span>The point at the same distance from all the vertices.</span></li>
+          <li><b>Radius</b><span>Segment from the centre to a vertex. It is the radius of the circumscribed circle.</span></li>
+          <li><b>Apothem</b><span>Segment from the centre to the midpoint of a side. It is perpendicular to that side.</span></li>
+          <li><b>Central angle</b><span>The angle between two consecutive radii: 360º ÷ number of sides.</span></li>
+          <li><b>Interior angle</b><span>The angle between two consecutive sides: 180º − central angle.</span></li>
+        </ul>
+        <p><b>Perimeter</b> = side × number of sides. <b>Area</b> = perimeter × apothem ÷ 2.</p>
+        <p class="tip"><b>For the Alhambra:</b> a regular polygon fills the plane on its own if its interior angle fits an exact number of times into 360º. Try it on the calculator.</p>
+        <div class="mix-game d2-game" data-d2="angulos"></div>`],
+
+      poligonos: ['Constructing regular polygons', h => `
+        <p>There are two ways to start: <b>inscribed</b> in a circle (you know the radius) or <b>given the side</b> (you know the length of one side). Remember from unit 1: you can already build the triangle, the square, the pentagon and the hexagon.</p>
         ${h.player('octogono')}
+        ${h.player('octogonoLado')}
+        ${h.player('dodecagono')}`],
+
+      estrellados: ['Star polygons', h => `
+        <p class="def">A <b>star polygon</b> is made by dividing a circle into equal parts and joining the points <b>skipping</b> the same number each time. That jump is called the <b>step</b>.</p>
+        <ul class="cual">
+          <li><b>Step</b><span>How many points you jump each time. With 8 points and step 3 you get the eight-pointed star of the Alhambra.</span></li>
+          <li><b>Core</b><span>The polygon left in the middle of the star, surrounded by the points.</span></li>
+          <li><b>Turns</b><span>How many times the line goes round the centre before it closes.</span></li>
+          <li><b>False star</b><span>If the number of points and the step share a common divisor, you do not get a one-line star but several overlapping polygons. Example: 6 points with step 2 give two triangles (hexagram).</span></li>
+        </ul>
         ${h.player('estrella8')}
-        ${h.player('dodecagono')}
-        ${h.player('estrella12')}`],
-      redes: ['Module, sub-module and grid', h => `
+        ${h.player('estrella12')}
+        <div class="mix-game d2-game" data-d2="estrellas"></div>`],
+
+      modulos: ['Module, sub-module and super-module', h => `
         <ul class="cual">
           <li><b>Module</b><span>The basic shape that repeats (in tilework, a star or a piece).</span></li>
           <li><b>Sub-module</b><span>The smaller parts a module is divided into.</span></li>
-          <li><b>Modular grid</b><span>The structure of lines that sets where each module goes: square, triangular or hexagonal.</span></li>
+          <li><b>Super-module</b><span>A group of modules that together form a bigger unit, which also repeats.</span></li>
         </ul>
+        <ul class="cards3 c2">
+          <li><b>Natural modules</b><span>They repeat in nature: honeycomb, scales, crystals.</span></li>
+          <li><b>Man-made modules</b><span>Made by people: bricks, tiles, paving stones.</span></li>
+          <li><b>Geometric modules</b><span>Geometric shapes: polygons, stars, Nasrid pieces.</span></li>
+          <li><b>Mathematical modules</b><span>Measurements that repeat in proportion, like Le Corbusier’s <strong>Modulor</strong>, based on the human body.</span></li>
+        </ul>`],
+
+      redes: ['Modular grids', h => `
+        <p class="def">A <b>modular grid</b> is the structure of lines that sets where each module goes.</p>
+        ${h.fig('redes4')}
+        <ul class="cual">
+          <li><b>Orthogonal</b><span>Horizontal and vertical lines that form squares.</span></li>
+          <li><b>Diagonal</b><span>A square grid turned 45º: it forms rhombuses.</span></li>
+          <li><b>Triangular and hexagonal</b><span>Lines at 60º that form equilateral triangles; joining six triangles gives hexagons.</span></li>
+          <li><b>Radial</b><span>Concentric circles and radii coming out of a centre, like in a rose window.</span></li>
+        </ul>
+        <p>A grid is <b>open</b> if it can keep growing in every direction, and <b>closed</b> if it ends inside an outline (for example, a rose window).</p>
         ${h.fig('teselas')}
         <p>There are only <b>three regular polygons</b> that fill the plane on their own with no gaps: the <b>triangle</b>, the <b>square</b> and the <b>hexagon</b>, because their angles add up to exactly 360º around each vertex. Combining several polygons gives <b>semi-regular</b> grids, like the octagon-and-square one, very common in dados.</p>
+        <div class="mix-game d2-game" data-d2="redes"></div>
         ${h.player('redCuadrada')}
         ${h.player('redTriangular')}`],
-      transformaciones: ['The four transformations', h => `
+
+      transformaciones: ['Geometric transformations', h => `
         ${h.fig('transf')}
         <ul class="cual">
-          <li><b>Translation</b><span>The shape slides in one direction by a set distance, without turning.</span></li>
-          <li><b>Rotation</b><span>The shape turns around a point (centre of rotation) by a set angle.</span></li>
-          <li><b>Line symmetry</b><span>The shape is reflected in a line, like in a mirror.</span></li>
-          <li><b>Point symmetry</b><span>The shape is reflected through a point. It is the same as a 180º rotation.</span></li>
+          <li><b>Translation</b><span>The shape moves along a <strong>vector</strong>, which has direction, sense and length. It does not turn.</span></li>
+          <li><b>Rotation</b><span>The shape turns around a <strong>centre of rotation</strong> by a set <strong>angle</strong>.</span></li>
+          <li><b>Line symmetry</b><span>The shape is reflected in a line, the <strong>axis</strong>, like in a mirror.</span></li>
+          <li><b>Point symmetry</b><span>The shape is reflected through a <strong>point</strong>. It is the same as a 180º rotation.</span></li>
         </ul>
-        <p>All four are <b>isometric</b>: the shape does not change its form or size, only its position. That is why the modules fit together.</p>`],
+        <p>All four are <b>isometric</b>: the shape does not change its form or size, only its position. That is why the modules fit together.</p>
+        <ul class="cards3 c2">
+          <li><b>Direct movements</b><span>The shape keeps its orientation: translation, rotation and point symmetry. An “F” still reads correctly.</span></li>
+          <li><b>Opposite movements</b><span>The shape ends up “back to front”, like in a mirror: line symmetry. The “F” appears reversed.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="mueveF"></div>
+        <div class="mix-game d2-game" data-d2="queTransf"></div>`],
+
+      producto: ['Combining transformations', h => `
+        <p>If you apply two line symmetries one after the other, the result is a <b>direct</b> movement:</p>
+        <ul class="cards3 c2">
+          <li><b>Parallel axes</b><span>They equal a <strong>translation</strong>. The vector is twice the distance between the axes.</span></li>
+          <li><b>Crossing axes</b><span>They equal a <strong>rotation</strong> centred where the axes cross, by twice the angle between them.</span></li>
+        </ul>
+        ${h.player('producto')}
+        <p>In an Alhambra rose window you can count its <b>lines of symmetry</b> and its <b>order of rotation</b> (how many times it matches itself in one full turn).</p>
+        <div class="mix-game d2-game" data-d2="roseton"></div>`],
+
+      homotecia: ['Homothety: enlarging and reducing', h => `
+        ${h.fig('homotecia')}
+        <p class="def">In a <b>homothety</b> the shape is enlarged or reduced from a <b>centre</b>. Each point moves away from or towards the centre according to a <b>ratio</b> (k). If k is greater than 1, it gets bigger; if it is between 0 and 1, it gets smaller.</p>
+        <p class="ojo"><b>It is not isometric:</b> the shape keeps its form and angles but <b>changes size</b>. So it is no use for fitting identical pieces in tilework, but it is useful for drawing the same design at another scale.</p>`],
+
       nazaries: ['The Nasrid trick: changing the shape without leaving gaps', h => `
         <p>The alarifes started from a polygon that fills the plane and <b>deformed</b> it: what they took away on one side they added on another. That way the piece still fits its neighbours.</p>
         ${h.player('hueso')}
@@ -128,8 +242,44 @@
           <li><b>Colour</b><span>Like real tilework: each area in a single colour, without going over the lines.</span></li>
           <li><b>Fit</b><span>Check that the grid continues at the edges: your tile has to “carry on” into the next one.</span></li>
           <li><b>Assemble</b><span>The whole class puts the mural together and it is displayed in the school.</span></li>
-        </ol>`]
+        </ol>
+        <div class="mix-game d2-game" data-d2="azulejo"></div>`]
     },
+    juegos: {
+      poligono: { titulo: 'Which polygon am I?', instr: 'Tap a shape and then the column where it goes.', cats: ['Regular and convex', 'Irregular and convex', 'Irregular and concave'],
+        items: [['Regular hexagon', 0], ['Regular pentagon', 0], ['Concave pentagon', 2], ['Irregular quadrilateral', 1], ['Rectangle', 1], ['Arrow (heptagon)', 2], ['Isosceles triangle', 1], ['Regular octagon', 0]],
+        ok: 'Well done!', ko: 'That is not its column. Look at the sides, the angles and whether it has a “dent”.', fin: 'All sorted! The rectangle has equal angles but not equal sides: that is why it is irregular.', reset: 'Again' },
+      cuadrilateros: { titulo: 'The quadrilateral tree', instr: 'Tap a quadrilateral and then its branch of the tree.', cats: ['Parallelograms', 'Trapeziums', 'Trapezoids'],
+        items: [['Square', 0], ['Rectangle', 0], ['Rhombus', 0], ['Rhomboid', 0], ['Isosceles trapezium', 1], ['Right trapezium', 1], ['Scalene trapezium', 1], ['Trapezoid', 2]],
+        ok: 'Well done!', ko: 'Count how many pairs of parallel sides it has.', fin: 'Tree complete! Two pairs of parallel sides: parallelogram. One: trapezium. None: trapezoid.', reset: 'Again' },
+      triangulos: { titulo: 'Triangle board', instr: 'Tap a square: combine the type by sides with the type by angles. Do they all exist?',
+        lados: ['Equilateral', 'Isosceles', 'Scalene'], angulos: ['Acute', 'Right', 'Obtuse'],
+        vacio: 'Choose a square on the board.', imposible: 'This triangle does not exist: an equilateral triangle has three 60º angles, so it cannot have a right or an obtuse angle.' },
+      angulos: { titulo: 'Angle calculator', instr: 'Move the slider to change the number of sides.', lados: 'Number of sides', central: 'Central angle (360º ÷ n)', interior: 'Interior angle (180º − central)', suma: 'Sum of the interior angles',
+        siTesela: k => `✔ It fills the plane on its own: ${k} fit around each vertex.`, noTesela: '✘ On its own it does not fill the plane: it would leave gaps or overlap.',
+        reto: 'Challenge: find the regular polygons that fill the plane on their own.', logrado: 'All three found!' },
+      estrellas: { titulo: 'Star factory', instr: 'Choose how many points the circle has and the step you join them with.', puntos: 'Points', paso: 'Step',
+        convexo: n => `With step 1 you get the convex polygon with ${n} sides, not a star.`, estrella: (n, p) => `✔ ${n}-pointed star with step ${p}: it is drawn in a single line.`,
+        falso: (g, k) => `False star: you get ${g} overlapping polygons with ${k} sides, because the number of points and the step share a common divisor.` },
+      redes: { titulo: 'Which grid is it?', instr: 'Tap a tilework and then the type of grid that organises it.', cats: ['Orthogonal', 'Diagonal', 'Triangular or hexagonal', 'Radial', 'Semi-regular'],
+        items: [['Square grid', 0], ['Rhombuses at 45º', 1], ['Triangles', 2], ['Honeycomb', 2], ['Rose window', 3], ['Octagons and squares', 4]],
+        ok: 'Well done!', ko: 'Look at the direction of the lines: horizontal and vertical, at 45º, at 60º or coming out of a centre?', fin: 'All the grids recognised!', reset: 'Again' },
+      mueveF: { titulo: 'Move the F', instr: 'Take the pink F to the dashed outline in as few moves as possible.', nivel: 'Level',
+        arriba: 'Translate up', abajo: 'Translate down', izquierda: 'Translate left', derecha: 'Translate right', girar: 'Rotate 90º', reflejar: 'Reflect',
+        movs: 'Moves', sentido: 'Orientation', directo: 'direct (reads correctly)', inverso: 'opposite (back to front)',
+        ok: (m, min) => m <= min ? `Perfect! ${m} moves, the minimum possible.` : `Done in ${m} moves! It can be done in ${min}.`,
+        siguiente: 'Next level', otraVez: 'Start again', reiniciar: 'Restart' },
+      queTransf: { titulo: 'Which transformation is it?', instr: 'The pink F is the original and the blue one is the transformed shape. Which transformation has been applied?',
+        ops: ['Translation', 'Rotation', 'Line symmetry', 'Point symmetry', 'Homothety'], puntos: (a, t) => `${a} of ${t}`,
+        ok: 'Correct!', ko: 'Not that one. Check whether the F changes size, is back to front or has turned.', siguiente: 'Next', otraVez: 'Start again' },
+      roseton: { titulo: 'Axes and turns of a rose window', instr: 'Count the lines of symmetry and the order of rotation of each shape.', ejes: 'Lines of symmetry', giro: 'Order of rotation', comprobar: 'Check',
+        puntos: (a, t) => `${a} of ${t}`, ok: 'Correct!', ko: (e, g) => `Not quite: it has ${e} lines of symmetry and order of rotation ${g}.`, siguiente: 'Next', otraVez: 'Start again',
+        nota: 'The order of rotation is how many times the shape matches itself in one full turn. Order 1 means it only matches when it reaches 360º.' },
+      azulejo: { titulo: 'Try out your tile', instr: 'Paint the squares of the module and see how the mural looks with each transformation.', colores: ['Blue', 'Green', 'Red', 'Black', 'Erase'],
+        modos: ['Translation', 'Rotation', 'Symmetry'], mural: 'Mural preview',
+        nota: 'It is only for trying out ideas before your sketches: nothing is saved. Your real design goes in your TD Handbook.' }
+    },
+
     mision: {
       titulo: 'An Alhambra wall at our school',
       reto: 'The dados of the Alhambra look like magic, but they are <b>geometry</b>: polygons, stars, grids and transformations drawn with ruler and compass. Your mission is to design and make <b>a cardboard tile</b> using that geometry. With the whole class’s tiles we will build <b>a group mural</b> to be displayed in the school.',
@@ -158,7 +308,8 @@
           pasos: [
             'Choose one of the Andalusian tileworks your teacher gives you.',
             'Place it: where it is, what period it is from and what technique was used (alicatado, cuerda seca or arista).',
-            'Make a <b>freehand sketch</b> of it and mark on top in colour: the <b>grid</b>, the <b>module</b> and the main <b>star or polygon</b>.',
+            'Make a <b>freehand sketch</b> of it and mark on top in colour: the <b>grid</b> (and say what type it is), the <b>module</b> and the main <b>star or polygon</b>.',
+            'Count how many <b>lines of symmetry</b> the main star has.',
             'Write which <b>transformation</b> repeats (translation, rotation or symmetry) and where you see it.',
             'Explain in two or three lines why geometry was so important for the alarifes.'
           ],
@@ -169,12 +320,13 @@
           cuaderno: true,
           obj: 'Build with instruments the constructions you need for your tile.',
           pasos: [
-            'Take <b>freehand</b> notes on the theory (in your own words, with sketches).',
+            'Take <b>freehand</b> notes on the theory (in your own words, with sketches), with a <b>classification</b> page: sketches of the triangles and quadrilaterals with their names.',
             ['Build with ruler, set squares and compass:', [
-              'the inscribed <b>octagon</b> and the <b>eight-pointed star</b>;',
+              'a <b>regular polygon</b> with its elements labelled (centre, radius, apothem, central and interior angles);',
+              'the inscribed <b>octagon</b>, the <b>octagon given the side</b> and the <b>eight-pointed star</b>;',
               'the inscribed <b>dodecagon</b> and the <b>twelve-pointed star</b>;',
               'a <b>square grid</b> and a <b>triangular grid</b>;',
-              'the <b>four transformations</b> of a simple shape;',
+              'the <b>four transformations</b> of a simple shape and <b>two reflections</b> in parallel axes;',
               'the Nasrid <b>bone</b> and <b>bow tie</b>.'
             ]],
             'Leave the <b>construction lines</b> visible and write the name of each construction.'
@@ -187,6 +339,7 @@
           obj: 'Design and make a tile with Nasrid geometry for the group mural.',
           pasos: [
             'In your TD Handbook, make <b>three freehand sketches</b> with different ideas.',
+            'Note on each sketch the <b>type of grid</b> and whether the transformations you use are <b>direct or opposite</b>.',
             'Choose one and decide its <b>grid</b> (square or triangular) and its <b>module</b>.',
             'Include at least <b>one polygon or star</b> and <b>one transformation</b> (translation, rotation or symmetry).',
             'Draw the design with instruments at <b>full size on the cardboard</b>, with the size your teacher gives.',
@@ -201,6 +354,7 @@
           pasos: [
             'Revise the <b>Theory</b> tab, including the step-by-step constructions.',
             'Bring a <b>ruler, set squares and compass</b>.',
+            'The exam includes the <b>classification of polygons</b> and the <b>elements of a regular polygon</b>.',
             'Answer the questions leaving the <b>construction lines visible</b>.'
           ],
           donde: 'In class. Your teacher will tell you the date.',
@@ -211,10 +365,10 @@
       cotejoT: 'Checklist: how are you doing?',
       cotejoP: 'Tick what you have done. Your ticks are only saved on this device. When your teacher asks, <b>take a screenshot of this list and upload it to the Classroom assignment</b> so you can get feedback.',
       grupos: [
-        ['Read a tilework', ['I have placed the tilework: place, period and technique.', 'I have made the sketch and marked the grid, the module and the star.', 'I have written which transformation repeats.']],
-        ['Construction workshop', ['I have taken freehand notes.', 'Octagon and eight-pointed star', 'Dodecagon and twelve-pointed star', 'Square grid and triangular grid', 'The four transformations', 'Nasrid bone and bow tie']],
-        ['My Nasrid tile', ['I have made three sketches.', 'My design has a grid, a polygon or star and a transformation.', 'I have built it on cardboard with instruments.', 'I have coloured it and the grid continues at the edges.', 'I have uploaded the photos to Classroom.']],
-        ['Exam', ['I have revised the constructions in the Theory tab.']]
+        ['Read a tilework', ['I have placed the tilework: place, period and technique.', 'I have made the sketch and marked the grid (with its type), the module and the star.', 'I have counted the lines of symmetry of the star.', 'I have written which transformation repeats.']],
+        ['Construction workshop', ['I have taken freehand notes.', 'Classification page: triangles and quadrilaterals', 'Regular polygon with its elements labelled', 'Inscribed octagon, octagon given the side and eight-pointed star', 'Dodecagon and twelve-pointed star', 'Square grid and triangular grid', 'The four transformations and two reflections in parallel axes', 'Nasrid bone and bow tie']],
+        ['My Nasrid tile', ['I have made three sketches with the grid type and the transformations noted.', 'My design has a grid, a polygon or star and a transformation.', 'I have built it on cardboard with instruments.', 'I have coloured it and the grid continues at the edges.', 'I have uploaded the photos to Classroom.']],
+        ['Exam', ['I have revised the classification of polygons and the elements of a regular polygon.', 'I have revised the constructions in the Theory tab.']]
       ],
       progreso: (n, t) => `${n} of ${t} done`, borrar: 'Clear my ticks', confirmar: 'Sure? Press again to clear.'
     },

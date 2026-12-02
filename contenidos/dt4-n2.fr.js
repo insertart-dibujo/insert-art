@@ -3,6 +3,33 @@
   window.DT4N2 = window.DT4N2 || {};
   window.DT4N2.fr = {
     t: {
+      'Centro O': 'Centre O',
+      'Radio: del centro a un vértice': 'Rayon : du centre à un sommet',
+      'Apotema: del centro al medio de un lado': 'Apothème : du centre au milieu d’un côté',
+      'Lado': 'Côté',
+      'Ángulo central = 360º ÷ n': 'Angle au centre = 360º ÷ n',
+      'Ángulo interior = 180º − central': 'Angle intérieur = 180º − angle au centre',
+      'Perímetro = lado × n': 'Périmètre = côté × n',
+      'Área = perímetro × apotema ÷ 2': 'Aire = périmètre × apothème ÷ 2',
+      'Elementos de un polígono regular: centro, radio, apotema, lado, ángulo central y ángulo interior': 'Éléments d’un polygone régulier : centre, rayon, apothème, côté, angle au centre et angle intérieur',
+      'Ortogonal': 'Orthogonal',
+      'Diagonal': 'Diagonal',
+      'Triangular': 'Triangulaire',
+      'Radial': 'Radial',
+      'Redes ortogonal, diagonal, triangular y radial': 'Réseaux orthogonal, diagonal, triangulaire et radial',
+      'Razón k = 2,2: cada punto, 2,2 veces más lejos de O': 'Rapport k = 2,2 : chaque point, 2,2 fois plus loin de O',
+      'Homotecia: el triángulo se amplía desde el centro O sin cambiar de forma': 'Homothétie : le triangle est agrandi depuis le centre O sans changer de forme',
+      'Octógono regular conocido el lado': 'Octogone régulier connaissant le côté',
+      'Dibuja el lado AB y traza su mediatriz.': 'Dessine le côté AB et trace sa médiatrice.',
+      'Con centro en el punto medio M y radio MA, traza un arco que corte la mediatriz en P.': 'Avec le centre au milieu M et le rayon MA, trace un arc qui coupe la médiatrice en P.',
+      'Con centro en P y radio PA, traza un arco que corte la mediatriz en O: es el centro del octógono.': 'Avec le centre en P et le rayon PA, trace un arc qui coupe la médiatrice en O : c’est le centre de l’octogone.',
+      'Traza la circunferencia de centro O que pasa por A y B. Lleva sobre ella la medida del lado AB con el compás.': 'Trace le cercle de centre O qui passe par A et B. Reporte dessus la longueur du côté AB au compas.',
+      'Une los ocho vértices: ya tienes el octógono con el lado exacto que querías.': 'Relie les huit sommets : tu as l’octogone avec exactement le côté voulu.',
+      'Producto de dos simetrías de ejes paralelos': 'Composée de deux symétries d’axes parallèles',
+      'Parte de la figura F y de dos ejes paralelos, e1 y e2.': 'Pars de la figure F et de deux axes parallèles, e1 et e2.',
+      'Haz la simetría de F respecto a e1: sale F′, que está «del revés» (movimiento inverso).': 'Fais la symétrie de F par rapport à e1 : on obtient F′, qui est « à l’envers » (déplacement indirect).',
+      'Haz la simetría de F′ respecto a e2: sale F″, que vuelve a estar «del derecho».': 'Fais la symétrie de F′ par rapport à e2 : on obtient F″, qui est de nouveau « à l’endroit ».',
+      'F″ es F trasladada: el vector mide el doble de la distancia entre los ejes. Dos simetrías de ejes paralelos equivalen a una traslación.': 'F″ est F translatée : le vecteur mesure le double de la distance entre les axes. Deux symétries d’axes parallèles équivalent à une translation.',
       'Traslación': 'Translation', 'Giro': 'Rotation', 'Simetría axial': 'Symétrie axiale', 'Simetría central': 'Symétrie centrale',
       'Traslación, giro, simetría axial y simetría central': 'Translation, rotation, symétrie axiale et symétrie centrale',
       'Cuadrados': 'Carrés', 'Triángulos': 'Triangles', 'Hexágonos': 'Hexagones', 'Octógonos y cuadrados': 'Octogones et carrés',
@@ -51,7 +78,7 @@
       indice: 'Sommaire', tocAria: 'Sommaire de la théorie', cuadernoLabel: 'Dans ton Manuel de DT :', misionK: 'MISSION',
       diasIntro: 'La théorie est répartie sur <b>cinq jours</b>. Chaque jour se lit ou s’explique en classe en <b>15 minutes maximum</b> et te prépare à une activité. Les constructions se voient <b>pas à pas</b> : appuie sur ▶ et refais-les dans ton Manuel de DT. Les vidéos servent à t’entraîner à la maison.',
       diaK: 'JOUR', minutos: '15 min', prepara: 'Te prépare à', actK: 'Activité',
-      dias: ['La géométrie d’al-Andalus', 'Polygones réguliers et étoilés', 'Réseaux modulaires', 'Transformations géométriques', 'Du carreau à la fresque'],
+      dias: ['La géométrie d’al-Andalus', 'Les polygones', 'Modules et réseaux', 'Transformations géométriques', 'Du carreau à la fresque'],
       saberK: 'Savoir de base', verMas: 'Pour aller plus loin (à la maison)', abreYT: 'S’ouvre sur YouTube',
       subt: 'Les vidéos sont en espagnol. Sur YouTube, tu peux activer les sous-titres et les traduire automatiquement dans ta langue.',
       videosT: 'Vidéos de l’unité', videosP: 'Toutes les vidéos de la théorie, classées par jour. Regarde-les compas en main et refais chaque construction dans ton Manuel de DT.'
@@ -81,33 +108,120 @@
         </ul>
         <p>L’artiste néerlandais <b>M. C. Escher</b> a visité l’Alhambra en 1922 et en 1936. Il y a copié les zelliges dans son carnet et a découvert l’idée qui l’a rendu célèbre : <b>remplir le plan avec des figures qui s’emboîtent sans laisser de vide</b>.</p>
         ${h.cuaderno('colle ou dessine un soubassement de l’Alhambra et marque dessus en couleur l’étoile, le réseau et ce qui se répète.')}`],
-      poligonos: ['Polygones réguliers et étoilés', h => `
-        <p class="def">Un <b>polygone régulier</b> a tous ses côtés et tous ses angles égaux. On le construit <b>inscrit</b> dans un cercle en divisant le cercle en parties égales.</p>
-        <p class="def">Un <b>polygone étoilé</b> s’obtient en reliant les points du cercle en <b>sautant</b> toujours le même nombre de points. Avec 8 points, de 3 en 3, on obtient l’étoile à huit branches ; avec 12 points, de 5 en 5, celle à douze.</p>
-        <p>Rappel de l’unité 1 : tu sais déjà construire le triangle, le carré, le pentagone et l’hexagone. Ajoutons maintenant les polygones de l’Alhambra :</p>
+      clasificacion: ['Classer les polygones', h => `
+        <p class="def">Un <b>polygone</b> est une figure plane fermée formée de segments (les <b>côtés</b>). Les points où ils se rejoignent sont les <b>sommets</b>.</p>
+        <ul class="cards3">
+          <li><b>Régulier ou irrégulier</b><span><strong>Régulier :</strong> tous les côtés et tous les angles égaux. <strong>Irrégulier :</strong> il ne remplit pas les deux conditions à la fois.</span></li>
+          <li><b>Convexe ou concave</b><span><strong>Convexe :</strong> tous ses angles intérieurs mesurent moins de 180º. <strong>Concave :</strong> il a un angle de plus de 180º, comme un « creux ».</span></li>
+          <li><b>Inscrit ou circonscrit</b><span><strong>Inscrit :</strong> ses sommets sont sur un cercle. <strong>Circonscrit :</strong> ses côtés sont tangents à un cercle situé à l’intérieur.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="poligono"></div>
+        <h4>Triangles</h4>
+        <ul class="cards3 c2">
+          <li><b>Selon les côtés</b><span><strong>Équilatéral :</strong> trois côtés égaux. <strong>Isocèle :</strong> deux côtés égaux. <strong>Scalène :</strong> trois côtés différents.</span></li>
+          <li><b>Selon les angles</b><span><strong>Acutangle :</strong> trois angles aigus. <strong>Rectangle :</strong> un angle droit. <strong>Obtusangle :</strong> un angle obtus.</span></li>
+        </ul>
+        <p class="ojo"><b>Attention :</b> les angles d’un triangle font toujours 180º au total. Un triangle ne peut donc pas avoir deux angles droits, et l’équilatéral ne peut être qu’acutangle.</p>
+        <div class="mix-game d2-game" data-d2="triangulos"></div>
+        <h4>Quadrilatères</h4>
+        <ul class="cards3 c2">
+          <li><b>Parallélogrammes</b><span>Côtés opposés parallèles deux à deux : <strong>carré</strong> (côtés et angles égaux), <strong>rectangle</strong> (angles droits), <strong>losange</strong> (côtés égaux) et <strong>parallélogramme quelconque</strong> (ni l’un ni l’autre).</span></li>
+          <li><b>Non parallélogrammes</b><span><strong>Trapèze :</strong> seulement deux côtés parallèles (rectangle, isocèle ou quelconque). <strong>Quadrilatère quelconque :</strong> aucun côté parallèle.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="cuadrilateros"></div>
+        ${h.cuaderno('fais une page de classement : croquis à main levée des triangles (selon les côtés et selon les angles) et des quadrilatères, chacun avec son nom.')}`],
+
+      elementos: ['Éléments du polygone régulier', h => `
+        ${h.fig('elementos')}
+        <ul class="cual">
+          <li><b>Centre</b><span>Le point situé à la même distance de tous les sommets.</span></li>
+          <li><b>Rayon</b><span>Segment du centre à un sommet. C’est le rayon du cercle circonscrit.</span></li>
+          <li><b>Apothème</b><span>Segment du centre au milieu d’un côté. Il est perpendiculaire à ce côté.</span></li>
+          <li><b>Angle au centre</b><span>Celui que forment deux rayons voisins : 360º ÷ nombre de côtés.</span></li>
+          <li><b>Angle intérieur</b><span>Celui que forment deux côtés voisins : 180º − angle au centre.</span></li>
+        </ul>
+        <p><b>Périmètre</b> = côté × nombre de côtés. <b>Aire</b> = périmètre × apothème ÷ 2.</p>
+        <p class="tip"><b>Pour l’Alhambra :</b> un polygone régulier pave le plan tout seul si son angle intérieur tient un nombre exact de fois dans 360º. Essaie avec la calculatrice.</p>
+        <div class="mix-game d2-game" data-d2="angulos"></div>`],
+
+      poligonos: ['Construire des polygones réguliers', h => `
+        <p>Il y a deux façons de commencer : <b>inscrit</b> dans un cercle (tu connais le rayon) ou <b>connaissant le côté</b> (tu connais la longueur d’un côté). Souviens-toi de l’unité 1 : tu sais déjà construire le triangle, le carré, le pentagone et l’hexagone.</p>
         ${h.player('octogono')}
+        ${h.player('octogonoLado')}
+        ${h.player('dodecagono')}`],
+
+      estrellados: ['Polygones étoilés', h => `
+        <p class="def">Un <b>polygone étoilé</b> s’obtient en divisant le cercle en parties égales et en reliant les points en <b>sautant</b> toujours le même nombre. Ce saut s’appelle le <b>pas</b>.</p>
+        <ul class="cual">
+          <li><b>Pas</b><span>De combien de points on saute. Avec 8 points et un pas de 3, on obtient l’étoile à huit branches de l’Alhambra.</span></li>
+          <li><b>Noyau</b><span>Le polygone qui reste au centre de l’étoile, entouré par les branches.</span></li>
+          <li><b>Tours</b><span>Le nombre de fois où le tracé fait le tour du centre avant de se fermer.</span></li>
+          <li><b>Faux étoilé</b><span>Si le nombre de points et le pas ont un diviseur commun, on n’obtient pas une étoile d’un seul trait, mais plusieurs polygones superposés. Exemple : 6 points avec un pas de 2 donnent deux triangles (hexagramme).</span></li>
+        </ul>
         ${h.player('estrella8')}
-        ${h.player('dodecagono')}
-        ${h.player('estrella12')}`],
-      redes: ['Module, sous-module et réseau', h => `
+        ${h.player('estrella12')}
+        <div class="mix-game d2-game" data-d2="estrellas"></div>`],
+
+      modulos: ['Module, sous-module et super-module', h => `
         <ul class="cual">
           <li><b>Module</b><span>La forme de base qui se répète (dans un zellige, une étoile ou une pièce).</span></li>
-          <li><b>Sous-module</b><span>Les parties plus petites dans lesquelles un module se divise.</span></li>
-          <li><b>Réseau modulaire</b><span>La structure de lignes qui organise la place de chaque module : carrée, triangulaire ou hexagonale.</span></li>
+          <li><b>Sous-module</b><span>Les parties plus petites qui divisent un module.</span></li>
+          <li><b>Super-module</b><span>Un groupe de modules qui, ensemble, forment une unité plus grande qui se répète aussi.</span></li>
         </ul>
+        <ul class="cards3 c2">
+          <li><b>Modules naturels</b><span>Ils se répètent dans la nature : rayon de miel, écailles, cristaux.</span></li>
+          <li><b>Modules construits</b><span>Fabriqués par l’être humain : briques, carreaux, dalles.</span></li>
+          <li><b>Modules géométriques</b><span>Des figures géométriques : polygones, étoiles, pièces nasrides.</span></li>
+          <li><b>Modules mathématiques</b><span>Des mesures qui se répètent en proportion, comme le <strong>Modulor</strong> de Le Corbusier, basé sur le corps humain.</span></li>
+        </ul>`],
+
+      redes: ['Réseaux modulaires', h => `
+        <p class="def">Un <b>réseau modulaire</b> est la structure de lignes qui indique où va chaque module.</p>
+        ${h.fig('redes4')}
+        <ul class="cual">
+          <li><b>Orthogonal</b><span>Lignes horizontales et verticales qui forment des carrés.</span></li>
+          <li><b>Diagonal</b><span>Un réseau carré tourné de 45º : il forme des losanges.</span></li>
+          <li><b>Triangulaire et hexagonal</b><span>Lignes à 60º qui forment des triangles équilatéraux ; en réunissant six triangles, on obtient des hexagones.</span></li>
+          <li><b>Radial</b><span>Cercles concentriques et rayons qui partent d’un centre, comme dans une rosace.</span></li>
+        </ul>
+        <p>Un réseau est <b>ouvert</b> s’il peut continuer à grandir dans toutes les directions, et <b>fermé</b> s’il s’arrête à l’intérieur d’un contour (par exemple, une rosace).</p>
         ${h.fig('teselas')}
-        <p>Il n’existe que <b>trois polygones réguliers</b> qui remplissent seuls le plan sans laisser de vide : le <b>triangle</b>, le <b>carré</b> et l’<b>hexagone</b>, car leurs angles font exactement 360º autour de chaque sommet. En combinant plusieurs polygones, on obtient des réseaux <b>semi-réguliers</b>, comme celui d’octogones et de carrés, très utilisé dans les soubassements.</p>
+        <p>Il n’y a que <b>trois polygones réguliers</b> qui pavent le plan seuls sans laisser de vides : le <b>triangle</b>, le <b>carré</b> et l’<b>hexagone</b>, car leurs angles font exactement 360º autour de chaque sommet. En combinant plusieurs polygones, on obtient les réseaux <b>semi-réguliers</b>, comme celui d’octogones et de carrés, très utilisé dans les soubassements.</p>
+        <div class="mix-game d2-game" data-d2="redes"></div>
         ${h.player('redCuadrada')}
         ${h.player('redTriangular')}`],
-      transformaciones: ['Les quatre transformations', h => `
+
+      transformaciones: ['Les transformations géométriques', h => `
         ${h.fig('transf')}
         <ul class="cual">
-          <li><b>Translation</b><span>La figure se déplace dans une direction et sur une distance, sans tourner.</span></li>
-          <li><b>Rotation</b><span>La figure tourne autour d’un point (centre de rotation) d’un angle donné.</span></li>
-          <li><b>Symétrie axiale</b><span>La figure se reflète par rapport à une droite, comme dans un miroir.</span></li>
-          <li><b>Symétrie centrale</b><span>La figure se reflète par rapport à un point. C’est la même chose qu’une rotation de 180º.</span></li>
+          <li><b>Translation</b><span>La figure se déplace selon un <strong>vecteur</strong>, qui a une direction, un sens et une longueur. Elle ne tourne pas.</span></li>
+          <li><b>Rotation</b><span>La figure tourne autour d’un <strong>centre de rotation</strong> d’un <strong>angle</strong> donné.</span></li>
+          <li><b>Symétrie axiale</b><span>La figure se reflète par rapport à une droite, l’<strong>axe</strong>, comme dans un miroir.</span></li>
+          <li><b>Symétrie centrale</b><span>La figure se reflète par rapport à un <strong>point</strong>. C’est la même chose qu’une rotation de 180º.</span></li>
         </ul>
-        <p>Les quatre sont des <b>isométries</b> : la figure ne change ni de forme ni de taille, seulement de position. C’est pour cela que les modules s’emboîtent.</p>`],
+        <p>Les quatre sont des <b>isométries</b> : la figure ne change ni de forme ni de taille, seulement de position. C’est pour cela que les modules s’emboîtent.</p>
+        <ul class="cards3 c2">
+          <li><b>Déplacements directs</b><span>La figure garde son sens : translation, rotation et symétrie centrale. Un « F » se lit toujours bien.</span></li>
+          <li><b>Déplacements indirects</b><span>La figure se retrouve « à l’envers », comme dans un miroir : la symétrie axiale. Le « F » apparaît inversé.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="mueveF"></div>
+        <div class="mix-game d2-game" data-d2="queTransf"></div>`],
+
+      producto: ['Combiner des transformations', h => `
+        <p>Si tu appliques deux symétries axiales à la suite, le résultat est un déplacement <b>direct</b> :</p>
+        <ul class="cards3 c2">
+          <li><b>Axes parallèles</b><span>Elles équivalent à une <strong>translation</strong>. Le vecteur mesure le double de la distance entre les axes.</span></li>
+          <li><b>Axes sécants</b><span>Elles équivalent à une <strong>rotation</strong> de centre le point d’intersection et d’angle le double de celui que forment les axes.</span></li>
+        </ul>
+        ${h.player('producto')}
+        <p>Dans une rosace de l’Alhambra, tu peux compter ses <b>axes de symétrie</b> et son <b>ordre de rotation</b> (combien de fois elle coïncide avec elle-même en un tour complet).</p>
+        <div class="mix-game d2-game" data-d2="roseton"></div>`],
+
+      homotecia: ['L’homothétie : agrandir et réduire', h => `
+        ${h.fig('homotecia')}
+        <p class="def">Dans une <b>homothétie</b>, la figure est agrandie ou réduite à partir d’un <b>centre</b>. Chaque point s’éloigne ou se rapproche du centre selon un <b>rapport</b> (k). Si k est plus grand que 1, elle s’agrandit ; s’il est entre 0 et 1, elle se réduit.</p>
+        <p class="ojo"><b>Ce n’est pas une isométrie :</b> la figure garde sa forme et ses angles, mais <b>change de taille</b>. Elle ne sert donc pas à emboîter des pièces identiques dans un zellige, mais elle sert à dessiner le même motif à une autre échelle.</p>`],
+
       nazaries: ['L’astuce nasride : déformer sans laisser de vide', h => `
         <p>Les alarifes partaient d’un polygone qui remplit le plan et le <b>déformaient</b> : ce qu’ils enlevaient d’un côté, ils l’ajoutaient de l’autre. Ainsi, la pièce s’emboîte toujours avec ses voisines.</p>
         ${h.player('hueso')}
@@ -128,8 +242,44 @@
           <li><b>Colorier</b><span>Comme un zellige : chaque zone d’une seule couleur, sans déborder.</span></li>
           <li><b>Emboîter</b><span>Vérifie que le réseau continue sur les bords : ton carreau doit « continuer » dans celui d’à côté.</span></li>
           <li><b>Assembler</b><span>Toute la classe monte la fresque, qui sera exposée dans l’établissement.</span></li>
-        </ol>`]
+        </ol>
+        <div class="mix-game d2-game" data-d2="azulejo"></div>`]
     },
+    juegos: {
+      poligono: { titulo: 'Quel polygone suis-je ?', instr: 'Appuie sur une figure, puis sur la colonne où elle va.', cats: ['Régulier et convexe', 'Irrégulier et convexe', 'Irrégulier et concave'],
+        items: [['Hexagone régulier', 0], ['Pentagone régulier', 0], ['Pentagone concave', 2], ['Quadrilatère irrégulier', 1], ['Rectangle', 1], ['Flèche (heptagone)', 2], ['Triangle isocèle', 1], ['Octogone régulier', 0]],
+        ok: 'Bravo !', ko: 'Ce n’est pas sa colonne. Regarde les côtés, les angles et s’il a un « creux ».', fin: 'Tout est classé ! Le rectangle a des angles égaux, mais pas des côtés égaux : c’est pour cela qu’il est irrégulier.', reset: 'Recommencer' },
+      cuadrilateros: { titulo: 'L’arbre des quadrilatères', instr: 'Appuie sur un quadrilatère, puis sur sa branche de l’arbre.', cats: ['Parallélogrammes', 'Trapèzes', 'Quadrilatères quelconques'],
+        items: [['Carré', 0], ['Rectangle', 0], ['Losange', 0], ['Parallélogramme quelconque', 0], ['Trapèze isocèle', 1], ['Trapèze rectangle', 1], ['Trapèze quelconque', 1], ['Quadrilatère quelconque', 2]],
+        ok: 'Bravo !', ko: 'Compte combien de paires de côtés parallèles il a.', fin: 'Arbre complet ! Deux paires de côtés parallèles : parallélogramme. Une : trapèze. Aucune : quadrilatère quelconque.', reset: 'Recommencer' },
+      triangulos: { titulo: 'Tableau des triangles', instr: 'Appuie sur une case : combine le type selon les côtés avec le type selon les angles. Existent-ils tous ?',
+        lados: ['Équilatéral', 'Isocèle', 'Scalène'], angulos: ['Acutangle', 'Rectangle', 'Obtusangle'],
+        vacio: 'Choisis une case du tableau.', imposible: 'Ce triangle n’existe pas : un équilatéral a ses trois angles de 60º, il ne peut donc avoir ni angle droit ni angle obtus.' },
+      angulos: { titulo: 'Calculatrice d’angles', instr: 'Déplace le curseur pour changer le nombre de côtés.', lados: 'Nombre de côtés', central: 'Angle au centre (360º ÷ n)', interior: 'Angle intérieur (180º − angle au centre)', suma: 'Somme des angles intérieurs',
+        siTesela: k => `✔ Il pave le plan tout seul : ${k} tiennent autour de chaque sommet.`, noTesela: '✘ Seul, il ne pave pas le plan : il laisserait des vides ou se chevaucherait.',
+        reto: 'Défi : trouve les polygones réguliers qui pavent le plan tout seuls.', logrado: 'Les trois sont trouvés !' },
+      estrellas: { titulo: 'Fabrique d’étoiles', instr: 'Choisis combien de points a le cercle et le pas avec lequel tu les relies.', puntos: 'Points', paso: 'Pas',
+        convexo: n => `Avec un pas de 1, on obtient le polygone convexe à ${n} côtés, pas une étoile.`, estrella: (n, p) => `✔ Étoile à ${n} branches avec un pas de ${p} : elle se dessine d’un seul trait.`,
+        falso: (g, k) => `Faux étoilé : on obtient ${g} polygones à ${k} côtés superposés, car le nombre de points et le pas ont un diviseur commun.` },
+      redes: { titulo: 'Quel réseau est-ce ?', instr: 'Appuie sur un zellige, puis sur le type de réseau qui l’organise.', cats: ['Orthogonal', 'Diagonal', 'Triangulaire ou hexagonal', 'Radial', 'Semi-régulier'],
+        items: [['Quadrillage', 0], ['Losanges à 45º', 1], ['Triangles', 2], ['Nid d’abeilles', 2], ['Rosace', 3], ['Octogones et carrés', 4]],
+        ok: 'Bravo !', ko: 'Regarde la direction des lignes : horizontales et verticales, à 45º, à 60º ou partant d’un centre ?', fin: 'Tous les réseaux sont reconnus !', reset: 'Recommencer' },
+      mueveF: { titulo: 'Déplace le F', instr: 'Amène le F rose jusqu’à la silhouette en pointillés avec le moins de mouvements possible.', nivel: 'Niveau',
+        arriba: 'Translation vers le haut', abajo: 'Translation vers le bas', izquierda: 'Translation vers la gauche', derecha: 'Translation vers la droite', girar: 'Rotation de 90º', reflejar: 'Symétrie',
+        movs: 'Mouvements', sentido: 'Sens', directo: 'direct (se lit bien)', inverso: 'indirect (à l’envers)',
+        ok: (m, min) => m <= min ? `Parfait ! ${m} mouvements, le minimum possible.` : `Réussi en ${m} mouvements ! On peut le faire en ${min}.`,
+        siguiente: 'Niveau suivant', otraVez: 'Recommencer', reiniciar: 'Réinitialiser' },
+      queTransf: { titulo: 'Quelle transformation est-ce ?', instr: 'Le F rose est l’original et le bleu, le transformé. Quelle transformation a été appliquée ?',
+        ops: ['Translation', 'Rotation', 'Symétrie axiale', 'Symétrie centrale', 'Homothétie'], puntos: (a, t) => `${a} sur ${t}`,
+        ok: 'Correct !', ko: 'Ce n’est pas celle-là. Regarde si le F change de taille, s’il est à l’envers ou s’il a tourné.', siguiente: 'Suivant', otraVez: 'Recommencer' },
+      roseton: { titulo: 'Axes et rotations d’une rosace', instr: 'Compte les axes de symétrie et l’ordre de rotation de chaque figure.', ejes: 'Axes de symétrie', giro: 'Ordre de rotation', comprobar: 'Vérifier',
+        puntos: (a, t) => `${a} sur ${t}`, ok: 'Correct !', ko: (e, g) => `Pas tout à fait : elle a ${e} axes de symétrie et un ordre de rotation de ${g}.`, siguiente: 'Suivant', otraVez: 'Recommencer',
+        nota: 'L’ordre de rotation, c’est combien de fois la figure coïncide avec elle-même en un tour complet. L’ordre 1 signifie qu’elle ne coïncide qu’en arrivant à 360º.' },
+      azulejo: { titulo: 'Essaie ton carreau', instr: 'Colorie les cases du module et regarde le mural selon la transformation.', colores: ['Bleu', 'Vert', 'Rouge', 'Noir', 'Effacer'],
+        modos: ['Translation', 'Rotation', 'Symétrie'], mural: 'Aperçu du mural',
+        nota: 'C’est seulement pour essayer des idées avant les esquisses : rien n’est enregistré. Ton vrai dessin va dans ton Manuel de DT.' }
+    },
+
     mision: {
       titulo: 'Un mur de l’Alhambra au lycée',
       reto: 'Les soubassements de l’Alhambra semblent magiques, mais c’est de la <b>géométrie</b> : polygones, étoiles, réseaux et transformations tracés à la règle et au compas. Ta mission est de concevoir et de fabriquer <b>un carreau en carton</b> avec cette géométrie. Avec les carreaux de toute la classe, nous monterons <b>une fresque collective</b> exposée dans l’établissement.',
@@ -158,7 +308,8 @@
           pasos: [
             'Choisis un zellige andalou parmi ceux que te donne ton professeur.',
             'Situe-le : où il se trouve, de quelle époque il est et quelle technique a été utilisée (alicatado, cuerda seca ou arista).',
-            'Fais un <b>croquis à main levée</b> et marque dessus en couleur : le <b>réseau</b>, le <b>module</b> et l’<b>étoile ou le polygone</b> principal.',
+            'Fais un <b>croquis à main levée</b> et marque dessus en couleur : le <b>réseau</b> (et dis de quel type il est), le <b>module</b> et l’<b>étoile ou le polygone</b> principal.',
+            'Compte combien d’<b>axes de symétrie</b> a l’étoile principale.',
             'Écris quelle <b>transformation</b> se répète (translation, rotation ou symétrie) et où tu la vois.',
             'Explique en deux ou trois lignes pourquoi la géométrie était si importante pour les alarifes.'
           ],
@@ -169,12 +320,13 @@
           cuaderno: true,
           obj: 'Construire aux instruments les tracés nécessaires pour ton carreau.',
           pasos: [
-            'Prends des notes <b>à main levée</b> sur la théorie (avec tes mots et des croquis).',
+            'Prends des notes <b>à main levée</b> sur la théorie (avec tes mots et des croquis), avec une page de <b>classement</b> : croquis des triangles et des quadrilatères avec leur nom.',
             ['Construis avec la règle, les équerres et le compas :', [
-              'l’<b>octogone</b> inscrit et l’<b>étoile à huit branches</b> ;',
+              'un <b>polygone régulier</b> avec ses éléments nommés (centre, rayon, apothème, angle au centre et angle intérieur) ;',
+              'l’<b>octogone</b> inscrit, l’<b>octogone connaissant le côté</b> et l’<b>étoile à huit branches</b> ;',
               'le <b>dodécagone</b> inscrit et l’<b>étoile à douze branches</b> ;',
               'un <b>réseau carré</b> et un <b>réseau triangulaire</b> ;',
-              'les <b>quatre transformations</b> d’une figure simple ;',
+              'les <b>quatre transformations</b> d’une figure simple et la <b>composée de deux symétries</b> d’axes parallèles ;',
               'l’<b>os</b> et le <b>nœud papillon</b> nasrides.'
             ]],
             'Laisse visibles les <b>tracés de construction</b> et écris le nom de chaque construction.'
@@ -187,6 +339,7 @@
           obj: 'Concevoir et fabriquer un carreau à la géométrie nasride pour la fresque collective.',
           pasos: [
             'Dans ton Manuel de DT, fais <b>trois esquisses</b> à main levée avec des idées différentes.',
+            'Note sur chaque esquisse le <b>type de réseau</b> et si les transformations utilisées sont <b>directes ou indirectes</b>.',
             'Choisis-en une et décide de son <b>réseau</b> (carré ou triangulaire) et de son <b>module</b>.',
             'Inclus au moins <b>un polygone ou une étoile</b> et <b>une transformation</b> (translation, rotation ou symétrie).',
             'Trace le dessin aux instruments <b>en taille réelle sur le carton</b>, à la mesure indiquée par ton professeur.',
@@ -201,6 +354,7 @@
           pasos: [
             'Révise l’onglet <b>Théorie</b>, y compris les constructions pas à pas.',
             'Apporte <b>règle, équerres et compas</b>.',
+            'L’examen comprend le <b>classement des polygones</b> et les <b>éléments du polygone régulier</b>.',
             'Réponds aux questions en laissant <b>visibles les tracés de construction</b>.'
           ],
           donde: 'En classe. Ton professeur te donnera la date.',
@@ -211,10 +365,10 @@
       cotejoT: 'Liste de contrôle : où en es-tu ?',
       cotejoP: 'Coche ce que tu as fait. Tes coches ne sont enregistrées que sur cet appareil. Quand ton professeur te le demande, <b>fais une capture d’écran de cette liste et dépose-la dans le devoir Classroom</b> : il pourra te faire un retour.',
       grupos: [
-        ['Lire un zellige', ['J’ai situé le zellige : lieu, époque et technique.', 'J’ai fait le croquis et marqué le réseau, le module et l’étoile.', 'J’ai écrit quelle transformation se répète.']],
-        ['Atelier de constructions', ['J’ai pris des notes à main levée.', 'Octogone et étoile à huit branches', 'Dodécagone et étoile à douze branches', 'Réseau carré et réseau triangulaire', 'Les quatre transformations', 'Os et nœud papillon nasrides']],
-        ['Mon carreau nasride', ['J’ai fait trois esquisses.', 'Mon dessin a un réseau, un polygone ou une étoile et une transformation.', 'Je l’ai construit sur le carton aux instruments.', 'Je l’ai colorié et le réseau continue sur les bords.', 'J’ai déposé les photos sur Classroom.']],
-        ['Examen', ['J’ai révisé les constructions de la Théorie.']]
+        ['Lire un zellige', ['J’ai situé le zellige : lieu, époque et technique.', 'J’ai fait le croquis et marqué le réseau (avec son type), le module et l’étoile.', 'J’ai compté les axes de symétrie de l’étoile.', 'J’ai écrit quelle transformation se répète.']],
+        ['Atelier de constructions', ['J’ai pris des notes à main levée.', 'Page de classement : triangles et quadrilatères', 'Polygone régulier avec ses éléments nommés', 'Octogone inscrit, octogone connaissant le côté et étoile à huit branches', 'Dodécagone et étoile à douze branches', 'Réseau carré et réseau triangulaire', 'Les quatre transformations et la composée de deux symétries', 'Os et nœud papillon nasrides']],
+        ['Mon carreau nasride', ['J’ai fait trois esquisses avec le type de réseau et les transformations notés.', 'Mon dessin a un réseau, un polygone ou une étoile et une transformation.', 'Je l’ai construit sur le carton aux instruments.', 'Je l’ai colorié et le réseau continue sur les bords.', 'J’ai déposé les photos sur Classroom.']],
+        ['Examen', ['J’ai révisé le classement des polygones et les éléments du polygone régulier.', 'J’ai révisé les constructions de la Théorie.']]
       ],
       progreso: (n, t) => `${n} sur ${t}`, borrar: 'Effacer mes coches', confirmar: 'Sûr ? Appuie encore pour effacer.'
     },

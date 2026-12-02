@@ -53,10 +53,79 @@
   }
 
   /* =============== CONSTRUCCIONES ANIMADAS =============== */
+  /* Elementos del polígono regular (heptágono) */
+  function figElementos(L) {
+    const O = P(230, 190), r = 140, n = 7, V = [...Array(n)].map((_, k) => G.polar(O, r, -90 + k * 360 / n));
+    const M = G.lerp(V[3], V[4], .5), a0 = -90 + 3 * 360 / n, a1 = -90 + 4 * 360 / n;
+    const inter = (k) => { const A = V[k]; let a0 = G.ang(A, V[(k + 1) % n]), a1 = G.ang(A, V[(k + n - 1) % n]); if ((((a1 - a0) % 360) + 360) % 360 > 180) [a0, a1] = [a1, a0]; return S.arc(A, 26, a0, a1, 'fg-z'); };
+    const lab = (x, y, s, c) => `<text class="fg-l" x="${x}" y="${y}" style="fill:${c}">${s}</text>`;
+    return svg([780, 360],
+      S.circ(O, r, 'fg-d') + S.poly(V, 'fg-m') +
+      `<path class="fg-k2" d="M${O.x} ${O.y}L${V[0].x} ${V[0].y}"/>` + `<path class="fg-geo" d="M${O.x} ${O.y}L${M.x} ${M.y}"/>` +
+      `<path class="fg-org" d="M${V[3].x} ${V[3].y}L${V[4].x} ${V[4].y}"/>` + S.arc(O, 34, a0, a1, 'fg-q') + inter(1) +
+      `<circle cx="${O.x}" cy="${O.y}" r="4" style="fill:#f3efe6"/>` +
+      lab(400, 60, '● ' + L('Centro O'), '#f3efe6') + lab(400, 92, '— ' + L('Radio: del centro a un vértice'), '#ff2d6f') +
+      lab(400, 124, '— ' + L('Apotema: del centro al medio de un lado'), '#5ad1ff') + lab(400, 156, '— ' + L('Lado'), '#ff5ad8') +
+      lab(400, 188, '◜ ' + L('Ángulo central = 360º ÷ n'), '#5ad1ff') + lab(400, 220, '◜ ' + L('Ángulo interior = 180º − central'), '#d6ff3a') +
+      lab(400, 268, L('Perímetro = lado × n'), '#f3efe6') + lab(400, 296, L('Área = perímetro × apotema ÷ 2'), '#f3efe6'),
+      L('Elementos de un polígono regular: centro, radio, apotema, lado, ángulo central y ángulo interior'));
+  }
+
+  /* Cuatro tipos de red */
+  function figRedes4(L) {
+    const w = 130, cel = (x0, f) => `<g transform="translate(${x0} 20)"><rect class="fg-a" x="0" y="0" width="${w}" height="${w}"/>${f}</g>`;
+    let orto = '', diag = '', tri = '', rad = '';
+    for (let k = 1; k < 5; k++) orto += `<path class="fg-geo" d="M${k * 26} 0V${w}M0 ${k * 26}H${w}"/>`;
+    for (let k = -4; k <= 4; k++) diag += `<path class="fg-geo" d="M${k * 32} 0L${k * 32 + w} ${w}M${k * 32 + w} 0L${k * 32} ${w}"/>`;
+    const h = 26 * Math.sqrt(3) / 2;
+    for (let k = 0; k <= 5; k++) tri += `<path class="fg-geo" d="M0 ${k * h * 1.0}H${w}"/>`;
+    for (let k = -6; k <= 8; k++) tri += `<path class="fg-geo" d="M${k * 26} 0L${k * 26 + w / Math.sqrt(3)} ${w}M${k * 26} 0L${k * 26 - w / Math.sqrt(3)} ${w}"/>`;
+    for (let k = 1; k <= 4; k++) rad += `<circle class="fg-geo" cx="65" cy="65" r="${k * 15}"/>`;
+    for (let k = 0; k < 12; k++) { const p = G.polar(P(65, 65), 65, k * 30); rad += `<path class="fg-geo" d="M65 65L${p.x.toFixed(1)} ${p.y.toFixed(1)}"/>`; }
+    const clip = id => `<clipPath id="${id}"><rect x="0" y="0" width="${w}" height="${w}"/></clipPath>`;
+    return svg([620, 190], `<defs>${clip('rd1')}${clip('rd2')}${clip('rd3')}</defs>` +
+      cel(10, orto) + cel(165, `<g clip-path="url(#rd1)">${diag}</g>`) + cel(320, `<g clip-path="url(#rd2)">${tri}</g>`) + cel(475, `<g clip-path="url(#rd3)">${rad}</g>`) +
+      T(75, 176, L('Ortogonal')) + T(230, 176, L('Diagonal')) + T(385, 176, L('Triangular')) + T(540, 176, L('Radial')),
+      L('Redes ortogonal, diagonal, triangular y radial'));
+  }
+
+  /* Homotecia de centro O y razón 2 */
+  function figHomotecia(L) {
+    const O = P(60, 170), A = [P(150, 150), P(200, 150), P(180, 110)], k = 2.2;
+    const B = A.map(p => P(O.x + (p.x - O.x) * k, O.y + (p.y - O.y) * k));
+    return svg([600, 225], A.map((p, i) => `<path class="fg-d" d="M${O.x} ${O.y}L${B[i].x} ${B[i].y}"/>`).join('') +
+      `<path class="fg-geo" d="M${pts(A)}Z"/><path class="fg-org" d="M${pts(B)}Z"/><circle cx="${O.x}" cy="${O.y}" r="4" style="fill:#f3efe6"/>` +
+      T(O.x - 6, O.y + 22, 'O', 'end') + T(170, 175, 'ABC') + T(400, 185, "A'B'C'") + T(590, 212, L('Razón k = 2,2: cada punto, 2,2 veces más lejos de O'), 'end'),
+      L('Homotecia: el triángulo se amplía desde el centro O sin cambiar de forma'));
+  }
+
+
   const players = {
+    octogonoLado(L) {
+      const A = P(250, 370), B = P(350, 370), M = P(300, 370), Pq = P(300, 320), O = P(300, 320 - 50 * Math.SQRT2), R = G.dist(O, A);
+      const a0 = G.ang(O, A), V = [...Array(8)].map((_, k) => G.polar(O, R, a0 - 45 * k));
+      return { title: L('Octógono regular conocido el lado'), vb: [600, 420], yt: 'https://www.youtube.com/watch?v=3RkZoOnqFP8', steps: [
+        { t: L('Dibuja el lado AB y traza su mediatriz.'), d: [S.seg(A, B, 'g-data'), S.pt(A, 'A', -22, 18), S.pt(B, 'B', 8, 18), S.line(M, P(300, 100), 0, 0, 'g-aux')] },
+        { t: L('Con centro en el punto medio M y radio MA, traza un arco que corte la mediatriz en P.'), d: [S.pt(M, 'M', 8, 18), S.arc(M, 50, 180, 360, 'g-arc'), S.pt(Pq, 'P', 10, 4)] },
+        { t: L('Con centro en P y radio PA, traza un arco que corte la mediatriz en O: es el centro del octógono.'), d: [S.mark(Pq, O, 16), S.seg(Pq, A, 'g-aux'), S.pt(O, 'O', 10, 4)] },
+        { t: L('Traza la circunferencia de centro O que pasa por A y B. Lleva sobre ella la medida del lado AB con el compás.'), d: [S.circ(O, R, 'g-aux'), ...V.slice(2).map((v, k) => S.mark(V[k + 1], v, 10))] },
+        { t: L('Une los ocho vértices: ya tienes el octógono con el lado exacto que querías.'), d: [S.poly(V, 'g-res')] }
+      ] };
+    },
+    producto(L) {
+      const F = [P(70, 130), P(130, 130), P(130, 150), P(92, 150), P(92, 175), P(120, 175), P(120, 195), P(92, 195), P(92, 250), P(70, 250)];
+      const e1 = 180, e2 = 300, ref = (pp, a) => pp.map(p => P(2 * a - p.x, p.y));
+      const F1 = ref(F, e1), F2 = ref(F1, e2);
+      return { title: L('Producto de dos simetrías de ejes paralelos'), vb: [600, 320], yt: 'https://www.youtube.com/watch?v=tsJyZbuKSVM', steps: [
+        { t: L('Parte de la figura F y de dos ejes paralelos, e1 y e2.'), d: [S.poly(F, 'g-data'), S.seg(P(e1, 90), P(e1, 290), 'g-aux'), S.seg(P(e2, 90), P(e2, 290), 'g-aux'), S.txt(P(e1, 80), 'e1', 'g-lbl'), S.txt(P(e2, 80), 'e2', 'g-lbl'), S.txt(P(100, 115), 'F', 'g-lbl')] },
+        { t: L('Haz la simetría de F respecto a e1: sale F′, que está «del revés» (movimiento inverso).'), d: [S.poly(F1, 'g-main'), S.txt(P(260, 115), 'F′', 'g-lbl')] },
+        { t: L('Haz la simetría de F′ respecto a e2: sale F″, que vuelve a estar «del derecho».'), d: [S.poly(F2, 'g-res'), S.txt(P(340, 115), 'F″', 'g-lbl')] },
+        { t: L('F″ es F trasladada: el vector mide el doble de la distancia entre los ejes. Dos simetrías de ejes paralelos equivalen a una traslación.'), d: [S.seg(P(70, 280), P(310, 280), 'g-res'), S.seg(P(300, 274), P(310, 280), 'g-res'), S.seg(P(300, 286), P(310, 280), 'g-res'), S.seg(P(e1, 300), P(e2, 300), 'g-aux'), S.txt(P(240, 315), 'd', 'g-lbl')] }
+      ] };
+    },
     octogono(L) {
       const O = P(300, 210), r = 160, V = [...Array(8)].map((_, k) => G.polar(O, r, k * 45 - 90));
-      return { title: L('Octógono regular inscrito en una circunferencia'), vb: [600, 420], yt: 'https://www.youtube.com/watch?v=f90-wnfz_Xs', steps: [
+      return { title: L('Octógono regular inscrito en una circunferencia'), vb: [600, 420], yt: 'https://www.youtube.com/watch?v=KFOcxVBIZwI', steps: [
         { t: L('Traza la circunferencia y dos diámetros perpendiculares. Sus extremos son los vértices 1, 3, 5 y 7.'), d: [S.circ(O, r, 'g-aux'), S.seg(V[0], V[4], 'g-aux'), S.seg(V[2], V[6], 'g-aux'), S.ra(O, P(1, 0), P(0, -1), 14), S.pt(V[0], '1', 8, -8), S.pt(V[2], '3', 10, 6), S.pt(V[4], '5', 8, 20), S.pt(V[6], '7', -22, 6)] },
         { t: L('Traza las bisectrices de los ángulos rectos (a 45º con la escuadra): cortan la circunferencia en los vértices 2, 4, 6 y 8.'), d: [S.seg(V[1], V[5], 'g-aux'), S.seg(V[3], V[7], 'g-aux'), S.pt(V[1], '2', 10, -4), S.pt(V[3], '4', 10, 16), S.pt(V[5], '6', -22, 16), S.pt(V[7], '8', -22, -4)] },
         { t: L('Une los ocho vértices en orden.'), d: [S.poly(V)] }
@@ -158,7 +227,7 @@
       indice: 'Índice', tocAria: 'Índice de la teoría', cuadernoLabel: 'En tu Manual de DT:', misionK: 'MISIÓN',
       diasIntro: 'La teoría está repartida en <b>cinco días</b>. Cada día se lee o se explica en clase en <b>15 minutos como máximo</b> y te prepara para una actividad. Las construcciones se ven <b>paso a paso</b>: pulsa ▶ y repítelas en tu Manual de DT. Los vídeos son para practicar en casa.',
       diaK: 'DÍA', minutos: '15 min', prepara: 'Te prepara para', actK: 'Actividad',
-      dias: ['La geometría de al-Ándalus', 'Polígonos regulares y estrellados', 'Redes modulares', 'Transformaciones geométricas', 'Del azulejo al mural'],
+      dias: ['La geometría de al-Ándalus', 'Los polígonos', 'Módulos y redes', 'Transformaciones geométricas', 'Del azulejo al mural'],
       saberK: 'Saber básico', verMas: 'Para ver más (en casa)', abreYT: 'Se abre en YouTube',
       subt: 'Los vídeos están en español. En YouTube puedes activar los subtítulos y traducirlos automáticamente a tu idioma.',
       videosT: 'Vídeos de la unidad', videosP: 'Todos los vídeos de la teoría, ordenados por días. Míralos con el compás en la mano y repite cada construcción en tu Manual de DT.'
@@ -191,35 +260,119 @@
         <p>El artista holandés <b>M. C. Escher</b> visitó la Alhambra en 1922 y en 1936. Allí copió los alicatados en su cuaderno y descubrió la idea que le hizo famoso: <b>llenar el plano con figuras que encajan sin dejar huecos</b>.</p>
         ${h.cuaderno('pega o dibuja un zócalo de la Alhambra y marca encima con color la estrella, la red y lo que se repite.')}`],
 
-      poligonos: ['Polígonos regulares y estrellados', h => `
-        <p class="def">Un <b>polígono regular</b> tiene todos sus lados y todos sus ángulos iguales. Se construye <b>inscrito</b> en una circunferencia dividiéndola en partes iguales.</p>
-        <p class="def">Un <b>polígono estrellado</b> se obtiene uniendo los puntos de la circunferencia <b>saltando</b> siempre el mismo número de puntos. Con 8 puntos, saltando de 3 en 3, sale la estrella de ocho; con 12 puntos, de 5 en 5, la de doce.</p>
-        <p>Recuerda de la unidad 1: ya sabes construir el triángulo, el cuadrado, el pentágono y el hexágono. Ahora añadimos los polígonos de la Alhambra:</p>
-        ${h.player('octogono')}
-        ${h.player('estrella8')}
-        ${h.player('dodecagono')}
-        ${h.player('estrella12')}`],
+      clasificacion: ['Clasificación de los polígonos', h => `
+        <p class="def">Un <b>polígono</b> es una figura plana cerrada formada por segmentos rectos (los <b>lados</b>). Los puntos donde se unen son los <b>vértices</b>.</p>
+        <ul class="cards3">
+          <li><b>Regular o irregular</b><span><strong>Regular:</strong> todos los lados y todos los ángulos iguales. <strong>Irregular:</strong> no cumple las dos cosas a la vez.</span></li>
+          <li><b>Convexo o cóncavo</b><span><strong>Convexo:</strong> todos sus ángulos interiores miden menos de 180º. <strong>Cóncavo:</strong> tiene algún ángulo de más de 180º, como una «entrada».</span></li>
+          <li><b>Inscrito o circunscrito</b><span><strong>Inscrito:</strong> sus vértices están sobre una circunferencia. <strong>Circunscrito:</strong> sus lados son tangentes a una circunferencia que queda dentro.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="poligono"></div>
+        <h4>Triángulos</h4>
+        <ul class="cards3 c2">
+          <li><b>Según sus lados</b><span><strong>Equilátero:</strong> tres lados iguales. <strong>Isósceles:</strong> dos lados iguales. <strong>Escaleno:</strong> tres lados distintos.</span></li>
+          <li><b>Según sus ángulos</b><span><strong>Acutángulo:</strong> tres ángulos agudos. <strong>Rectángulo:</strong> un ángulo recto. <strong>Obtusángulo:</strong> un ángulo obtuso.</span></li>
+        </ul>
+        <p class="ojo"><b>Ojo:</b> los ángulos de un triángulo suman siempre 180º. Por eso un triángulo no puede tener dos ángulos rectos, y el equilátero solo puede ser acutángulo.</p>
+        <div class="mix-game d2-game" data-d2="triangulos"></div>
+        <h4>Cuadriláteros</h4>
+        <ul class="cards3 c2">
+          <li><b>Paralelogramos</b><span>Lados opuestos paralelos dos a dos: <strong>cuadrado</strong> (lados y ángulos iguales), <strong>rectángulo</strong> (ángulos rectos), <strong>rombo</strong> (lados iguales) y <strong>romboide</strong> (ni lo uno ni lo otro).</span></li>
+          <li><b>No paralelogramos</b><span><strong>Trapecio:</strong> solo dos lados paralelos (rectángulo, isósceles o escaleno). <strong>Trapezoide:</strong> ningún lado paralelo.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="cuadrilateros"></div>
+        ${h.cuaderno('haz una página de clasificación: croquis a mano alzada de los triángulos (por lados y por ángulos) y de los cuadriláteros, cada uno con su nombre.')}`],
 
-      redes: ['Módulo, submódulo y red', h => `
+      elementos: ['Elementos del polígono regular', h => `
+        ${h.fig('elementos')}
+        <ul class="cual">
+          <li><b>Centro</b><span>El punto que está a la misma distancia de todos los vértices.</span></li>
+          <li><b>Radio</b><span>Segmento del centro a un vértice. Es el radio de la circunferencia circunscrita.</span></li>
+          <li><b>Apotema</b><span>Segmento del centro al punto medio de un lado. Es perpendicular a ese lado.</span></li>
+          <li><b>Ángulo central</b><span>El que forman dos radios seguidos: 360º ÷ número de lados.</span></li>
+          <li><b>Ángulo interior</b><span>El que forman dos lados seguidos: 180º − ángulo central.</span></li>
+        </ul>
+        <p><b>Perímetro</b> = lado × número de lados. <b>Área</b> = perímetro × apotema ÷ 2.</p>
+        <p class="tip"><b>Para la Alhambra:</b> un polígono regular llena el plano él solo si su ángulo interior cabe un número exacto de veces en 360º. Pruébalo en la calculadora.</p>
+        <div class="mix-game d2-game" data-d2="angulos"></div>`],
+
+      poligonos: ['Construir polígonos regulares', h => `
+        <p>Hay dos formas de empezar: <b>inscrito</b> en una circunferencia (conoces el radio) o <b>dado el lado</b> (conoces la medida de un lado). Recuerda de la unidad 1: ya sabes construir el triángulo, el cuadrado, el pentágono y el hexágono.</p>
+        ${h.player('octogono')}
+        ${h.player('octogonoLado')}
+        ${h.player('dodecagono')}`],
+
+      estrellados: ['Polígonos estrellados', h => `
+        <p class="def">Un <b>polígono estrellado</b> se obtiene dividiendo la circunferencia en partes iguales y uniendo los puntos <b>saltando</b> siempre el mismo número. Ese salto se llama <b>paso</b>.</p>
+        <ul class="cual">
+          <li><b>Paso</b><span>De cuántos en cuántos puntos se une. Con 8 puntos y paso 3 sale la estrella de ocho de la Alhambra.</span></li>
+          <li><b>Núcleo</b><span>El polígono que queda en el centro de la estrella, rodeado por las puntas.</span></li>
+          <li><b>Vueltas</b><span>Las veces que el trazo rodea el centro antes de cerrarse.</span></li>
+          <li><b>Falso estrellado</b><span>Si el número de puntos y el paso tienen un divisor común, no sale una estrella de un solo trazo, sino varios polígonos superpuestos. Ejemplo: 6 puntos con paso 2 dan dos triángulos (hexagrama).</span></li>
+        </ul>
+        ${h.player('estrella8')}
+        ${h.player('estrella12')}
+        <div class="mix-game d2-game" data-d2="estrellas"></div>`],
+
+      modulos: ['Módulo, submódulo y supermódulo', h => `
         <ul class="cual">
           <li><b>Módulo</b><span>La forma básica que se repite (en un alicatado, una estrella o una pieza).</span></li>
           <li><b>Submódulo</b><span>Las partes más pequeñas en que se divide un módulo.</span></li>
-          <li><b>Red modular</b><span>La estructura de líneas que ordena dónde va cada módulo: cuadrada, triangular o hexagonal.</span></li>
+          <li><b>Supermódulo</b><span>Un grupo de módulos que, juntos, forman una unidad mayor que también se repite.</span></li>
         </ul>
+        <ul class="cards3 c2">
+          <li><b>Módulos naturales</b><span>Se repiten en la naturaleza: el panal de las abejas, las escamas, los cristales.</span></li>
+          <li><b>Módulos construidos</b><span>Los hace el ser humano: ladrillos, azulejos, baldosas.</span></li>
+          <li><b>Módulos geométricos</b><span>Figuras geométricas: polígonos, estrellas, piezas nazaríes.</span></li>
+          <li><b>Módulos matemáticos</b><span>Medidas que se repiten en proporción, como el <strong>Modulor</strong> de Le Corbusier, basado en el cuerpo humano.</span></li>
+        </ul>`],
+
+      redes: ['Redes modulares', h => `
+        <p class="def">Una <b>red modular</b> es la estructura de líneas que ordena dónde va cada módulo.</p>
+        ${h.fig('redes4')}
+        <ul class="cual">
+          <li><b>Ortogonal</b><span>Líneas horizontales y verticales que forman cuadrados.</span></li>
+          <li><b>Diagonal</b><span>Una red cuadrada girada 45º: forma rombos.</span></li>
+          <li><b>Triangular y hexagonal</b><span>Líneas a 60º que forman triángulos equiláteros; uniendo seis triángulos salen hexágonos.</span></li>
+          <li><b>Radial</b><span>Circunferencias concéntricas y radios que salen de un centro, como en un rosetón.</span></li>
+        </ul>
+        <p>Una red es <b>abierta</b> si puede seguir creciendo en todas direcciones, y <b>cerrada</b> si termina dentro de un contorno (por ejemplo, un rosetón).</p>
         ${h.fig('teselas')}
         <p>Solo hay <b>tres polígonos regulares</b> que llenan el plano solos sin dejar huecos: el <b>triángulo</b>, el <b>cuadrado</b> y el <b>hexágono</b>, porque sus ángulos suman exactamente 360º alrededor de cada vértice. Si se combinan varios polígonos, aparecen las redes <b>semirregulares</b>, como la de octógonos y cuadrados, muy usada en los zócalos.</p>
+        <div class="mix-game d2-game" data-d2="redes"></div>
         ${h.player('redCuadrada')}
         ${h.player('redTriangular')}`],
 
-      transformaciones: ['Las cuatro transformaciones', h => `
+      transformaciones: ['Las transformaciones geométricas', h => `
         ${h.fig('transf')}
         <ul class="cual">
-          <li><b>Traslación</b><span>La figura se desplaza en una dirección y una distancia, sin girar.</span></li>
-          <li><b>Giro</b><span>La figura gira alrededor de un punto (centro de giro) un ángulo determinado.</span></li>
-          <li><b>Simetría axial</b><span>La figura se refleja respecto a una recta, como en un espejo.</span></li>
-          <li><b>Simetría central</b><span>La figura se refleja respecto a un punto. Es lo mismo que un giro de 180º.</span></li>
+          <li><b>Traslación</b><span>La figura se desplaza según un <strong>vector</strong>, que tiene dirección, sentido y longitud. No gira.</span></li>
+          <li><b>Giro</b><span>La figura gira alrededor de un <strong>centro de giro</strong> un <strong>ángulo</strong> determinado.</span></li>
+          <li><b>Simetría axial</b><span>La figura se refleja respecto a una recta, el <strong>eje</strong>, como en un espejo.</span></li>
+          <li><b>Simetría central</b><span>La figura se refleja respecto a un <strong>punto</strong>. Es lo mismo que un giro de 180º.</span></li>
         </ul>
-        <p>Las cuatro son <b>isométricas</b>: la figura no cambia de forma ni de tamaño, solo de posición. Por eso los módulos encajan.</p>`],
+        <p>Las cuatro son <b>isométricas</b>: la figura no cambia de forma ni de tamaño, solo de posición. Por eso los módulos encajan.</p>
+        <ul class="cards3 c2">
+          <li><b>Movimientos directos</b><span>La figura conserva su sentido: traslación, giro y simetría central. Una «F» sigue leyéndose bien.</span></li>
+          <li><b>Movimientos inversos</b><span>La figura queda «del revés», como en un espejo: la simetría axial. La «F» aparece invertida.</span></li>
+        </ul>
+        <div class="mix-game d2-game" data-d2="mueveF"></div>
+        <div class="mix-game d2-game" data-d2="queTransf"></div>`],
+
+      producto: ['Combinar transformaciones', h => `
+        <p>Si aplicas dos simetrías axiales seguidas, el resultado es un movimiento <b>directo</b>:</p>
+        <ul class="cards3 c2">
+          <li><b>Ejes paralelos</b><span>Equivalen a una <strong>traslación</strong>. El vector mide el doble de la distancia entre los ejes.</span></li>
+          <li><b>Ejes que se cortan</b><span>Equivalen a un <strong>giro</strong> con centro en el punto de corte y el doble del ángulo que forman los ejes.</span></li>
+        </ul>
+        ${h.player('producto')}
+        <p>En un rosetón de la Alhambra puedes contar sus <b>ejes de simetría</b> y su <b>orden de giro</b> (cuántas veces coincide consigo mismo al dar una vuelta completa).</p>
+        <div class="mix-game d2-game" data-d2="roseton"></div>`],
+
+      homotecia: ['La homotecia: ampliar y reducir', h => `
+        ${h.fig('homotecia')}
+        <p class="def">En una <b>homotecia</b> la figura se amplía o se reduce desde un <b>centro</b>. Cada punto se aleja o se acerca al centro según una <b>razón</b> (k). Si k es mayor que 1, se amplía; si está entre 0 y 1, se reduce.</p>
+        <p class="ojo"><b>No es isométrica:</b> la figura conserva la forma y los ángulos, pero <b>cambia de tamaño</b>. Por eso no sirve para encajar piezas iguales en un alicatado, pero sí para dibujar el mismo diseño a otra escala.</p>`],
 
       nazaries: ['El truco nazarí: deformar sin dejar huecos', h => `
         <p>Los alarifes partían de un polígono que llena el plano y lo <b>deformaban</b>: lo que quitaban por un lado lo añadían por otro. Así la pieza sigue encajando con sus vecinas.</p>
@@ -243,7 +396,43 @@
           <li><b>Colorear</b><span>Como en un alicatado: cada zona de un solo color y sin salirte.</span></li>
           <li><b>Encajar</b><span>Comprueba que la red continúa en los bordes: tu azulejo tiene que «seguir» en el de al lado.</span></li>
           <li><b>Montar</b><span>Entre toda la clase, el mural se monta y se expone en el centro.</span></li>
-        </ol>`]
+        </ol>
+        <div class="mix-game d2-game" data-d2="azulejo"></div>`]
+    },
+
+    juegos: {
+      poligono: { titulo: '¿Qué polígono soy?', instr: 'Pulsa una figura y después la columna donde va.', cats: ['Regular y convexo', 'Irregular y convexo', 'Irregular y cóncavo'],
+        items: [['Hexágono regular', 0], ['Pentágono regular', 0], ['Pentágono cóncavo', 2], ['Cuadrilátero irregular', 1], ['Rectángulo', 1], ['Flecha (heptágono)', 2], ['Triángulo isósceles', 1], ['Octógono regular', 0]],
+        ok: '¡Bien!', ko: 'Esa no es su columna. Fíjate en los lados, los ángulos y si tiene alguna «entrada».', fin: '¡Todas clasificadas! El rectángulo tiene los ángulos iguales, pero no los lados: por eso es irregular.', reset: 'Otra vez' },
+      cuadrilateros: { titulo: 'El árbol de los cuadriláteros', instr: 'Pulsa un cuadrilátero y después su rama del árbol.', cats: ['Paralelogramos', 'Trapecios', 'Trapezoides'],
+        items: [['Cuadrado', 0], ['Rectángulo', 0], ['Rombo', 0], ['Romboide', 0], ['Trapecio isósceles', 1], ['Trapecio rectángulo', 1], ['Trapecio escaleno', 1], ['Trapezoide', 2]],
+        ok: '¡Bien!', ko: 'Cuenta cuántas parejas de lados paralelos tiene.', fin: '¡Árbol completo! Dos parejas de lados paralelos: paralelogramo. Una: trapecio. Ninguna: trapezoide.', reset: 'Otra vez' },
+      triangulos: { titulo: 'Tablero de triángulos', instr: 'Pulsa una casilla: combina el tipo según los lados con el tipo según los ángulos. ¿Existen todos?',
+        lados: ['Equilátero', 'Isósceles', 'Escaleno'], angulos: ['Acutángulo', 'Rectángulo', 'Obtusángulo'],
+        vacio: 'Elige una casilla del tablero.', imposible: 'Este triángulo no existe: un equilátero tiene sus tres ángulos de 60º, así que no puede tener un ángulo recto ni uno obtuso.' },
+      angulos: { titulo: 'Calculadora de ángulos', instr: 'Mueve el control para cambiar el número de lados.', lados: 'Número de lados', central: 'Ángulo central (360º ÷ n)', interior: 'Ángulo interior (180º − central)', suma: 'Suma de los ángulos interiores',
+        siTesela: k => `✔ Llena el plano él solo: caben ${k} alrededor de cada vértice.`, noTesela: '✘ Solo, no llena el plano: dejaría huecos o se montaría.',
+        reto: 'Reto: encuentra los polígonos regulares que llenan el plano solos.', logrado: '¡Los tres encontrados!' },
+      estrellas: { titulo: 'Fábrica de estrellas', instr: 'Elige cuántos puntos tiene la circunferencia y el paso con que los unes.', puntos: 'Puntos', paso: 'Paso',
+        convexo: n => `Con paso 1 sale el polígono convexo de ${n} lados, no una estrella.`, estrella: (n, p) => `✔ Estrella de ${n} puntas con paso ${p}: se dibuja de un solo trazo.`,
+        falso: (g, k) => `Falso estrellado: salen ${g} polígonos de ${k} lados superpuestos, porque el número de puntos y el paso tienen un divisor común.` },
+      redes: { titulo: '¿Qué red es?', instr: 'Pulsa un alicatado y después el tipo de red que lo ordena.', cats: ['Ortogonal', 'Diagonal', 'Triangular o hexagonal', 'Radial', 'Semirregular'],
+        items: [['Cuadrícula', 0], ['Rombos a 45º', 1], ['Triángulos', 2], ['Panal', 2], ['Rosetón', 3], ['Octógonos y cuadrados', 4]],
+        ok: '¡Bien!', ko: 'Mira la dirección de las líneas: ¿horizontales y verticales, a 45º, a 60º o saliendo de un centro?', fin: '¡Todas las redes reconocidas!', reset: 'Otra vez' },
+      mueveF: { titulo: 'Mueve la F', instr: 'Lleva la F rosa hasta la silueta discontinua con el menor número de movimientos.', nivel: 'Nivel',
+        arriba: 'Trasladar arriba', abajo: 'Trasladar abajo', izquierda: 'Trasladar a la izquierda', derecha: 'Trasladar a la derecha', girar: 'Girar 90º', reflejar: 'Simetría',
+        movs: 'Movimientos', sentido: 'Sentido', directo: 'directo (se lee bien)', inverso: 'inverso (del revés)',
+        ok: (m, min) => m <= min ? `¡Perfecto! ${m} movimientos, el mínimo posible.` : `¡Conseguido en ${m} movimientos! Se puede hacer en ${min}.`,
+        siguiente: 'Siguiente nivel', otraVez: 'Volver a empezar', reiniciar: 'Reiniciar' },
+      queTransf: { titulo: '¿Qué transformación es?', instr: 'La F rosa es la original y la azul, la transformada. ¿Qué transformación se ha aplicado?',
+        ops: ['Traslación', 'Giro', 'Simetría axial', 'Simetría central', 'Homotecia'], puntos: (a, t) => `${a} de ${t}`,
+        ok: '¡Correcto!', ko: 'No es esa. Fíjate si la F cambia de tamaño, si está del revés o si ha girado.', siguiente: 'Siguiente', otraVez: 'Volver a empezar' },
+      roseton: { titulo: 'Ejes y giros de un rosetón', instr: 'Cuenta los ejes de simetría y el orden de giro de cada figura.', ejes: 'Ejes de simetría', giro: 'Orden de giro', comprobar: 'Comprobar',
+        puntos: (a, t) => `${a} de ${t}`, ok: '¡Correcto!', ko: (e, g) => `No del todo: tiene ${e} ejes de simetría y orden de giro ${g}.`, siguiente: 'Siguiente', otraVez: 'Volver a empezar',
+        nota: 'El orden de giro es cuántas veces coincide la figura consigo misma al dar una vuelta completa. Orden 1 significa que solo coincide al llegar a 360º.' },
+      azulejo: { titulo: 'Prueba tu azulejo', instr: 'Pinta las casillas del módulo y mira cómo queda el mural según la transformación.', colores: ['Azul', 'Verde', 'Rojo', 'Negro', 'Borrar'],
+        modos: ['Traslación', 'Giro', 'Simetría'], mural: 'Vista previa del mural',
+        nota: 'Es solo para probar ideas antes de los bocetos: no se guarda nada. Tu diseño de verdad va en el Manual de DT.' }
     },
 
     mision: {
@@ -275,7 +464,8 @@
           pasos: [
             'Elige un alicatado andaluz de los que te dé tu profesor.',
             'Sitúalo: dónde está, de qué época es y qué técnica se usó (alicatado, cuerda seca o arista).',
-            'Haz un <b>croquis a mano alzada</b> del alicatado y marca encima con color: la <b>red</b>, el <b>módulo</b> y la <b>estrella o polígono</b> principal.',
+            'Haz un <b>croquis a mano alzada</b> del alicatado y marca encima con color: la <b>red</b> (y di de qué tipo es), el <b>módulo</b> y la <b>estrella o polígono</b> principal.',
+            'Cuenta cuántos <b>ejes de simetría</b> tiene la estrella principal.',
             'Escribe qué <b>transformación</b> se repite (traslación, giro o simetría) y dónde la ves.',
             'Explica en dos o tres líneas por qué la geometría era tan importante para los alarifes.'
           ],
@@ -286,12 +476,13 @@
           cuaderno: true,
           obj: 'Construir con instrumentos los trazados que necesitas para tu azulejo.',
           pasos: [
-            'Toma <b>a mano alzada</b> los apuntes de la teoría (con tus palabras y croquis).',
+            'Toma <b>a mano alzada</b> los apuntes de la teoría (con tus palabras y croquis), con una página de <b>clasificación</b>: croquis de los triángulos y de los cuadriláteros con su nombre.',
             ['Construye con regla, escuadra, cartabón y compás:', [
-              'el <b>octógono</b> inscrito y la <b>estrella de ocho puntas</b>;',
+              'un <b>polígono regular</b> con sus elementos rotulados (centro, radio, apotema, ángulo central e interior);',
+              'el <b>octógono</b> inscrito, el <b>octógono dado el lado</b> y la <b>estrella de ocho puntas</b>;',
               'el <b>dodecágono</b> inscrito y la <b>estrella de doce puntas</b>;',
               'una <b>red cuadrada</b> y una <b>red triangular</b>;',
-              'las <b>cuatro transformaciones</b> de una figura sencilla;',
+              'las <b>cuatro transformaciones</b> de una figura sencilla y el <b>producto de dos simetrías</b> de ejes paralelos;',
               'el <b>hueso</b> y la <b>pajarita</b> nazaríes.'
             ]],
             'Deja visibles los <b>trazados auxiliares</b> y escribe el nombre de cada construcción.'
@@ -304,6 +495,7 @@
           obj: 'Diseñar y construir un azulejo con geometría nazarí para el mural colectivo.',
           pasos: [
             'En tu Manual de DT, haz <b>tres bocetos</b> a mano alzada con ideas distintas.',
+            'Anota en cada boceto el <b>tipo de red</b> y si las transformaciones que usas son <b>directas o inversas</b>.',
             'Elige uno y decide su <b>red</b> (cuadrada o triangular) y su <b>módulo</b>.',
             'Incluye al menos <b>un polígono o una estrella</b> y <b>una transformación</b> (traslación, giro o simetría).',
             'Construye el diseño con instrumentos a <b>tamaño final sobre el cartón</b>, con la medida que indique tu profesor.',
@@ -318,6 +510,7 @@
           pasos: [
             'Repasa la pestaña <b>Teoría</b>, incluidas las construcciones paso a paso.',
             'Lleva <b>regla, escuadra, cartabón y compás</b>.',
+            'El examen incluye la <b>clasificación de polígonos</b> y los <b>elementos del polígono regular</b>.',
             'Resuelve las preguntas dejando <b>visibles los trazados auxiliares</b>.'
           ],
           donde: 'En clase. La fecha te la dirá tu profesor.',
@@ -328,10 +521,10 @@
       cotejoT: 'Lista de cotejo: ¿cómo vas?',
       cotejoP: 'Marca lo que ya tienes hecho. Las marcas se guardan solo en este dispositivo. Cuando tu profesor te lo pida, <b>haz una captura de pantalla de esta lista y súbela a la tarea de Classroom</b>: así podrá darte retroalimentación.',
       grupos: [
-        ['Leer un alicatado', ['He situado el alicatado: lugar, época y técnica.', 'He hecho el croquis y he marcado la red, el módulo y la estrella.', 'He escrito qué transformación se repite.']],
-        ['Taller de construcciones', ['He tomado los apuntes a mano alzada.', 'Octógono y estrella de ocho', 'Dodecágono y estrella de doce', 'Red cuadrada y red triangular', 'Las cuatro transformaciones', 'Hueso y pajarita nazaríes']],
-        ['Mi azulejo nazarí', ['He hecho tres bocetos.', 'Mi diseño tiene red, polígono o estrella y una transformación.', 'Lo he construido en cartón con instrumentos.', 'Lo he coloreado y la red continúa en los bordes.', 'He subido las fotos a Classroom.']],
-        ['Examen', ['He repasado las construcciones de la Teoría.']]
+        ['Leer un alicatado', ['He situado el alicatado: lugar, época y técnica.', 'He hecho el croquis y he marcado la red (con su tipo), el módulo y la estrella.', 'He contado los ejes de simetría de la estrella.', 'He escrito qué transformación se repite.']],
+        ['Taller de construcciones', ['He tomado los apuntes a mano alzada.', 'Página de clasificación: triángulos y cuadriláteros', 'Polígono regular con sus elementos rotulados', 'Octógono inscrito, octógono dado el lado y estrella de ocho', 'Dodecágono y estrella de doce', 'Red cuadrada y red triangular', 'Las cuatro transformaciones y el producto de dos simetrías', 'Hueso y pajarita nazaríes']],
+        ['Mi azulejo nazarí', ['He hecho tres bocetos con el tipo de red y las transformaciones anotadas.', 'Mi diseño tiene red, polígono o estrella y una transformación.', 'Lo he construido en cartón con instrumentos.', 'Lo he coloreado y la red continúa en los bordes.', 'He subido las fotos a Classroom.']],
+        ['Examen', ['He repasado la clasificación de polígonos y los elementos del polígono regular.', 'He repasado las construcciones de la Teoría.']]
       ],
       progreso: (n, t) => `Llevas ${n} de ${t}`, borrar: 'Borrar mis marcas', confirmar: '¿Seguro? Pulsa otra vez para borrar.'
     },
@@ -369,30 +562,298 @@
     }
   };
 
+  /* =============== JUEGOS =============== */
+  const NS = 'DT4N2';
+  const lang = () => (window.I18N && window.I18N.lang) || 'es';
+  const J = k => { const tr = (window[NS] || {})[lang()]; return ((tr && tr.juegos) || ES.juegos)[k]; };
+  const sfx = n => { if (window.SFX && window.SFX[n]) window.SFX[n](); };
+  const mini = (inner, w = 90, vb = '0 0 100 100') => `<svg class="d2-svg" viewBox="${vb}" width="${w}" height="${w}" aria-hidden="true">${inner}</svg>`;
+  const polyPts = a => a.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+  const reg = (n, r = 40, cx = 50, cy = 52, rot = -90) => [...Array(n)].map((_, k) => [cx + r * Math.cos((rot + k * 360 / n) * Math.PI / 180), cy + r * Math.sin((rot + k * 360 / n) * Math.PI / 180)]);
+  const fpoly = (a, c = '#5ad1ff') => `<polygon points="${polyPts(a)}" fill="${c}33" stroke="${c}" stroke-width="3"/>`;
+  const mezclar = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  const estrella = (n, p, r = 40) => { const V = reg(n, r); const g = gcd(n, p), pasos = n / g; let d = ''; for (let s = 0; s < g; s++) { d += 'M'; for (let k = 0; k <= pasos; k++) { const v = V[(s + k * p) % n]; d += (k ? 'L' : '') + v[0].toFixed(1) + ' ' + v[1].toFixed(1); } } return d; };
+
+  /* Clasificar: escoges una tarjeta y después su columna */
+  function clasificar(box, D, dibujos) {
+    let sel = null; const hecho = {}; const orden = mezclar(D.items.map((_, i) => i));
+    function pintar(msg = '') {
+      const fin = Object.keys(hecho).length === D.items.length;
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-cards">${orden.filter(i => !hecho[i]).map(i => `<button type="button" class="d2-card${sel === i ? ' on' : ''}" data-i="${i}" aria-label="${D.items[i][0]}">${dibujos ? dibujos[i] : ''}<span>${dibujos ? '' : D.items[i][0]}</span></button>`).join('')}</div>
+        <div class="d2-cols" style="--n:${D.cats.length}">${D.cats.map((c, k) => `<button type="button" class="d2-col" data-c="${k}"><b>${c}</b>${orden.filter(i => hecho[i] && D.items[i][1] === k).map(i => `<span>${D.items[i][0]}</span>`).join('')}</button>`).join('')}</div>
+        <p class="mix-pt" aria-live="polite">${fin ? D.fin : msg}</p>${fin ? `<button type="button" class="mix-go" data-r>${D.reset}</button>` : ''}`;
+      box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { sel = +b.dataset.i; sfx('burbuja'); pintar(); });
+      box.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { if (sel == null) return; if (D.items[sel][1] === +b.dataset.c) { hecho[sel] = 1; sel = null; sfx('coin'); pintar(D.ok); } else { sfx('laser'); pintar(D.ko); } });
+      const r = box.querySelector('[data-r]'); if (r) r.onclick = () => { Object.keys(hecho).forEach(k => delete hecho[k]); pintar(); };
+    }
+    pintar();
+  }
+
+  /* 1 · ¿Qué polígono soy? */
+  function jPoligono(box) {
+    const D = J('poligono');
+    const conc = [[15, 20], [85, 20], [85, 85], [50, 55], [15, 85]];
+    const irrConv = [[20, 30], [80, 15], [90, 70], [35, 88]];
+    const flecha = [[10, 40], [60, 40], [60, 20], [92, 52], [60, 84], [60, 64], [10, 64]];
+    const dib = [fpoly(reg(6)), fpoly(reg(5)), fpoly(conc, '#ff5ad8'), fpoly(irrConv, '#d6ff3a'), fpoly([[10, 30], [90, 30], [90, 72], [10, 72]], '#d6ff3a'), fpoly(flecha, '#ff5ad8'), fpoly([[15, 80], [50, 15], [85, 80]], '#d6ff3a'), fpoly(reg(8))].map(x => mini(x, 72));
+    clasificar(box, D, dib);
+  }
+  /* 2 · El árbol de los cuadriláteros */
+  function jCuadrilateros(box) {
+    const D = J('cuadrilateros');
+    const q = [[[20, 20], [80, 20], [80, 80], [20, 80]], [[10, 30], [90, 30], [90, 70], [10, 70]], [[50, 10], [85, 50], [50, 90], [15, 50]], [[25, 25], [92, 25], [75, 75], [8, 75]],
+      [[30, 25], [70, 25], [90, 75], [10, 75]], [[20, 25], [65, 25], [90, 75], [20, 75]], [[35, 22], [60, 22], [92, 78], [8, 78]], [[20, 15], [85, 35], [70, 85], [10, 65]]];
+    clasificar(box, D, q.map(p => mini(fpoly(p, '#5ad1ff'), 72)));
+  }
+  /* 3 · Tablero de triángulos */
+  function jTriangulos(box) {
+    const D = J('triangulos');
+    const T3 = { '0-0': [[10, 85], [90, 85], [50, 15.7]], '1-0': [[25, 88], [75, 88], [50, 10]], '1-1': [[15, 88], [85, 88], [15, 18]], '1-2': [[5, 80], [95, 80], [50, 55]],
+      '2-0': [[10, 88], [90, 88], [62, 15]], '2-1': [[12, 88], [92, 88], [12, 35]], '2-2': [[5, 88], [70, 88], [92, 50]] };
+    let sel = null; const visto = new Set();
+    function pintar() {
+      const k = sel && T3[sel];
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-tab"><table><tr><th></th>${D.angulos.map(a => `<th>${a}</th>`).join('')}</tr>
+        ${D.lados.map((l, i) => `<tr><th>${l}</th>${D.angulos.map((a, j) => `<td><button type="button" class="d2-celda${sel === i + '-' + j ? ' on' : ''}" data-k="${i}-${j}">${!visto.has(i + '-' + j) ? '?' : T3[i + '-' + j] ? '△' : '✘'}</button></td>`).join('')}</tr>`).join('')}</table>
+        <div class="d2-res">${sel ? (k ? mini(fpoly(k, '#d6ff3a'), 130) + `<p>${D.lados[+sel[0]]} · ${D.angulos[+sel[2]]}</p>` : `<p class="d2-no">✘ ${D.imposible}</p>`) : `<p>${D.vacio}</p>`}</div></div>`;
+      box.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { sel = b.dataset.k; visto.add(sel); sfx(T3[sel] ? 'coin' : 'laser'); pintar(); });
+    }
+    pintar();
+  }
+  /* 4 · Calculadora de ángulos */
+  function jAngulos(box) {
+    const D = J('angulos'); let n = 6; const vistos = new Set();
+    function pintar() {
+      const cen = 360 / n, int = 180 - cen, suma = 180 * (n - 2), tesela = 360 % int < 1e-9 || Math.abs(360 / int - Math.round(360 / int)) < 1e-9;
+      if (tesela) vistos.add(n);
+      const r1 = x => Number.isInteger(x) ? x : x.toFixed(1).replace('.', ',');
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-calc"><div>${mini(fpoly(reg(n, 42)), 150)}</div><div>
+        <label class="d2-lab">${D.lados}: <b>${n}</b><input type="range" min="3" max="12" value="${n}" aria-label="${D.lados}"></label>
+        <p>${D.central}: <b>${r1(cen)}º</b></p><p>${D.interior}: <b>${r1(int)}º</b></p><p>${D.suma}: <b>${suma}º</b></p>
+        <p class="${tesela ? 'd2-si' : 'd2-no'}">${tesela ? D.siTesela(Math.round(360 / int)) : D.noTesela}</p></div></div>
+        <p class="mix-p">${D.reto} ${[3, 4, 6].map(v => `<span class="d2-badge${vistos.has(v) ? ' on' : ''}">${v}</span>`).join(' ')}${vistos.size === 3 ? ' · ' + D.logrado : ''}</p>`;
+      box.querySelector('input').oninput = e => { n = +e.target.value; if ([3, 4, 6].includes(n) && !vistos.has(n)) sfx('coin'); pintar(); box.querySelector('input').focus(); };
+    }
+    pintar();
+  }
+  /* 5 · Fábrica de estrellas */
+  function jEstrellas(box) {
+    const D = J('estrellas'); let n = 8, p = 3;
+    function pintar() {
+      p = Math.min(p, Math.floor((n - 1) / 2)) || 1;
+      const g = gcd(n, p);
+      const msg = p === 1 ? D.convexo(n) : g === 1 ? D.estrella(n, p) : D.falso(g, n / g);
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-calc"><div>${mini(`<circle cx="50" cy="52" r="40" fill="none" stroke="#5c5866" stroke-width="1"/><path d="${estrella(n, p)}" fill="none" stroke="${g === 1 ? '#d6ff3a' : '#ff5ad8'}" stroke-width="2.5" stroke-linejoin="round"/>`, 170)}</div><div>
+        <label class="d2-lab">${D.puntos}: <b>${n}</b><input type="range" data-n min="5" max="12" value="${n}" aria-label="${D.puntos}"></label>
+        <label class="d2-lab">${D.paso}: <b>${p}</b><input type="range" data-p min="1" max="${Math.floor((n - 1) / 2)}" value="${p}" aria-label="${D.paso}"></label>
+        <p class="${g === 1 && p > 1 ? 'd2-si' : 'd2-no'}">${msg}</p></div></div>`;
+      box.querySelector('[data-n]').oninput = e => { n = +e.target.value; pintar(); box.querySelector('[data-n]').focus(); };
+      box.querySelector('[data-p]').oninput = e => { p = +e.target.value; sfx('burbuja'); pintar(); box.querySelector('[data-p]').focus(); };
+    }
+    pintar();
+  }
+  /* 6 · ¿Qué red es? */
+  function jRedes(box) {
+    const D = J('redes');
+    const lin = d => `<path d="${d}" fill="none" stroke="#5ad1ff" stroke-width="2"/>`;
+    let o = '', di = '', tr = '', he = '', ra = '', oc = '';
+    for (let k = 0; k <= 100; k += 20) o += `M${k} 0V100M0 ${k}H100`;
+    for (let k = -100; k <= 100; k += 25) di += `M${k} 0L${k + 100} 100M${k + 100} 0L${k} 100`;
+    const h = 20 * Math.sqrt(3) / 2;
+    for (let y = 0; y <= 100; y += h) tr += `M0 ${y.toFixed(1)}H100`;
+    for (let k = -120; k <= 220; k += 20) tr += `M${k} 0L${(k + 100 / Math.sqrt(3)).toFixed(1)} 100M${k} 0L${(k - 100 / Math.sqrt(3)).toFixed(1)} 100`;
+    for (let f = 0; f < 6; f++) for (let c = 0; c < 5; c++) { const H = reg(6, 11, 10 + c * 19 + (f % 2) * 9.5, 5 + f * 16.5, -90); he += 'M' + H.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + 'Z'; }
+    for (let r = 12; r <= 48; r += 12) ra += `M${50 - r} 50a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 -${2 * r} 0`;
+    for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8; ra += `M50 50L${(50 + 50 * Math.cos(a)).toFixed(1)} ${(50 + 50 * Math.sin(a)).toFixed(1)}`; }
+    const s = 12, a = s / Math.SQRT2, m = s + 2 * a;
+    for (let f = 0; f < 4; f++) for (let c = 0; c < 4; c++) { const x = c * m - 5, y = f * m - 5; oc += `M${x + a} ${y}H${x + a + s}L${x + m} ${y + a}V${y + a + s}L${x + a + s} ${y + m}H${x + a}L${x} ${y + a + s}V${y + a}Z`; }
+    const dib = [o, di, tr, he, ra, oc].map((d, i) => mini(`<clipPath id="d2cl${i}"><rect width="100" height="100"/></clipPath><g clip-path="url(#d2cl${i})">${lin(d)}</g><rect width="100" height="100" fill="none" stroke="#5c5866"/>`, 80));
+    clasificar(box, D, dib);
+  }
+  /* 7 · Mueve la F */
+  const FPATH = 'M-12 -22H14V-12H-2V-4H10V6H-2V22H-12Z';
+  function jMueveF(box) {
+    const D = J('mueveF'), C = 40, N = 6;
+    const niveles = [{ x: 4, y: 1, a: 90, m: false }, { x: 1, y: 4, a: 0, m: true }, { x: 4, y: 4, a: 180, m: true }];
+    let nivel = 0, st, movs;
+    const reset = () => { st = { x: 1, y: 1, a: 0, m: false }; movs = 0; };
+    const minimo = t => { const ini = '0,false', fin = `${t.a},${t.m}`; const q = [[0, false, 0]], vis = new Set([ini]); while (q.length) { const [a, m, d] = q.shift(); if (`${a},${m}` === fin) return d + Math.abs(t.x - 1) + Math.abs(t.y - 1); for (const [na, nm] of [[(a + 90) % 360, m], [(360 - a) % 360, !m]]) { const k = `${na},${nm}`; if (!vis.has(k)) { vis.add(k); q.push([na, nm, d + 1]); } } } return 0; };
+    const fig = (s, cl) => `<path class="${cl}" d="${FPATH}" transform="translate(${s.x * C + C / 2} ${s.y * C + C / 2}) rotate(${s.a}) scale(${s.m ? -.75 : .75} .75)"/>`;
+    reset();
+    function pintar(msg = '') {
+      const t = niveles[nivel], ok = st.x === t.x && st.y === t.y && st.a === t.a && st.m === t.m;
+      let rej = ''; for (let k = 0; k <= N; k++) rej += `M${k * C} 0V${N * C}M0 ${k * C}H${N * C}`;
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b><span>${D.nivel} ${nivel + 1}/3</span></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-calc"><svg class="d2-svg d2-f" viewBox="0 0 240 240" role="img" aria-label="${D.titulo}"><path d="${rej}" stroke="#2c2934" fill="none"/>${fig(t, 'd2-meta')}${fig(st, 'd2-yo')}</svg>
+        <div><div class="d2-btns"><button type="button" data-m="up" aria-label="${D.arriba}">↑</button><button type="button" data-m="left" aria-label="${D.izquierda}">←</button><button type="button" data-m="right" aria-label="${D.derecha}">→</button><button type="button" data-m="down" aria-label="${D.abajo}">↓</button></div>
+        <div class="d2-btns"><button type="button" data-m="rot">⟳ ${D.girar}</button><button type="button" data-m="ref">⇋ ${D.reflejar}</button></div>
+        <p>${D.movs}: <b>${movs}</b> · ${D.sentido}: <b class="${st.m ? 'd2-no' : 'd2-si'}">${st.m ? D.inverso : D.directo}</b></p>
+        <p class="mix-pt" aria-live="polite">${ok ? D.ok(movs, minimo(t)) : msg}</p>
+        ${ok ? `<button type="button" class="mix-go" data-sig>${nivel < 2 ? D.siguiente : D.otraVez}</button>` : `<button type="button" class="mix-go" data-rs>${D.reiniciar}</button>`}</div></div>`;
+      box.querySelectorAll('[data-m]').forEach(b => b.onclick = () => {
+        if (ok) return; const m = b.dataset.m; movs++;
+        if (m === 'up') st.y = Math.max(0, st.y - 1); if (m === 'down') st.y = Math.min(N - 1, st.y + 1);
+        if (m === 'left') st.x = Math.max(0, st.x - 1); if (m === 'right') st.x = Math.min(N - 1, st.x + 1);
+        if (m === 'rot') st.a = (st.a + 90) % 360; if (m === 'ref') { st.a = (360 - st.a) % 360; st.m = !st.m; }
+        sfx(m === 'ref' || m === 'rot' ? 'laser' : 'burbuja'); pintar();
+      });
+      const sg = box.querySelector('[data-sig]'); if (sg) sg.onclick = () => { nivel = (nivel + 1) % 3; reset(); sfx('coin'); pintar(); };
+      const rs = box.querySelector('[data-rs]'); if (rs) rs.onclick = () => { reset(); pintar(); };
+    }
+    pintar();
+  }
+  /* 8 · ¿Qué transformación es? */
+  function jQueTransf(box) {
+    const D = J('queTransf');
+    const par = [
+      [`<path class="d2-yo" d="${FPATH}" transform="translate(40 60)"/><path class="d2-meta2" d="${FPATH}" transform="translate(120 60)"/><path d="M58 100H112" stroke="#d6ff3a" stroke-width="2"/>`, 0],
+      [`<path class="d2-yo" d="${FPATH}" transform="translate(55 60)"/><path class="d2-meta2" d="${FPATH}" transform="translate(115 60) rotate(90)"/><circle cx="85" cy="90" r="3" fill="#ff2d6f"/>`, 1],
+      [`<path class="d2-yo" d="${FPATH}" transform="translate(50 60)"/><path class="d2-meta2" d="${FPATH}" transform="translate(110 60) scale(-1 1)"/><path d="M80 25V100" stroke="#d6ff3a" stroke-dasharray="4 4"/>`, 2],
+      [`<path class="d2-yo" d="${FPATH}" transform="translate(50 45)"/><path class="d2-meta2" d="${FPATH}" transform="translate(110 85) rotate(180)"/><circle cx="80" cy="65" r="3" fill="#ff2d6f"/>`, 3],
+      [`<path class="d2-yo" d="${FPATH}" transform="translate(45 70) scale(.6)"/><path class="d2-meta2" d="${FPATH}" transform="translate(80 58) scale(1.3)"/><circle cx="15" cy="80" r="3" fill="#ff2d6f"/><path d="M15 80L80 58" stroke="#5c5866" stroke-dasharray="3 3"/>`, 4],
+      [`<path class="d2-yo" d="${FPATH}" transform="translate(40 40)"/><path class="d2-meta2" d="${FPATH}" transform="translate(120 85)"/><path d="M52 62L130 107" stroke="#d6ff3a" stroke-width="2"/>`, 0]
+    ];
+    const orden = mezclar(par.map((_, i) => i)); let i = 0, aciertos = 0, resp = null;
+    function pintar() {
+      const [dib, sol] = par[orden[i]];
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b><span>${D.puntos(aciertos, i + (resp != null ? 1 : 0))}</span></div><p class="mix-p">${D.instr}</p>
+        <svg class="d2-svg" viewBox="0 0 170 120" width="260" role="img" aria-label="${D.titulo}">${dib}</svg>
+        <div class="d2-btns">${D.ops.map((o, k) => `<button type="button" data-k="${k}" class="${resp != null && k === sol ? 'ok' : ''}${resp === k && k !== sol ? ' ko' : ''}" ${resp != null ? 'disabled' : ''}>${o}</button>`).join('')}</div>
+        <p class="mix-pt" aria-live="polite">${resp == null ? '' : resp === sol ? D.ok : D.ko}</p>
+        ${resp != null ? `<button type="button" class="mix-go" data-n>${i < par.length - 1 ? D.siguiente : D.otraVez}</button>` : ''}`;
+      box.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { resp = +b.dataset.k; if (resp === sol) { aciertos++; sfx('coin'); } else sfx('laser'); pintar(); });
+      const s = box.querySelector('[data-n]'); if (s) s.onclick = () => { if (i < par.length - 1) i++; else { i = 0; aciertos = 0; } resp = null; pintar(); };
+    }
+    pintar();
+  }
+  /* 9 · Ejes y giros de un rosetón */
+  function jRoseton(box) {
+    const D = J('roseton');
+    const molino = [0, 1, 2, 3].map(k => `<polygon points="50,52 50,14 70,30" transform="rotate(${k * 90} 50 52)" fill="#ff5ad833" stroke="#ff5ad8" stroke-width="2.5"/>`).join('');
+    const flecha = `<polygon points="50,12 80,45 62,45 62,88 38,88 38,45 20,45" fill="#5ad1ff33" stroke="#5ad1ff" stroke-width="2.5"/>`;
+    const items = [[`<path d="${estrella(8, 3)}" fill="none" stroke="#d6ff3a" stroke-width="2.5"/>`, 8, 8], [`<path d="${estrella(12, 5)}" fill="none" stroke="#d6ff3a" stroke-width="2"/>`, 12, 12],
+      [`<path d="${estrella(5, 2)}" fill="none" stroke="#ff2d6f" stroke-width="2.5"/>`, 5, 5], [molino, 0, 4], [fpoly(reg(3)), 3, 3], [flecha, 1, 1]];
+    let i = 0, ejes = null, giro = null, comp = false, aciertos = 0;
+    function pintar() {
+      const [d, e, g] = items[i], ok = comp && ejes === e && giro === g;
+      const nums = (v, sel, k) => [0, 1, 2, 3, 4, 5, 6, 8, 12].map(x => `<button type="button" data-${k}="${x}" class="${sel === x ? 'on' : ''}" ${comp ? 'disabled' : ''}>${x}</button>`).join('');
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b><span>${D.puntos(aciertos, items.length)}</span></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-calc"><div>${mini(d, 150)}</div><div>
+        <p class="mix-p"><b>${D.ejes}</b></p><div class="d2-btns d2-num">${nums(0, ejes, 'e')}</div>
+        <p class="mix-p"><b>${D.giro}</b></p><div class="d2-btns d2-num">${nums(0, giro, 'g')}</div>
+        ${comp ? `<p class="mix-pt ${ok ? 'd2-si' : 'd2-no'}">${ok ? D.ok : D.ko(e, g)}</p><button type="button" class="mix-go" data-n>${i < items.length - 1 ? D.siguiente : D.otraVez}</button>` : `<button type="button" class="mix-go" data-c ${ejes == null || giro == null ? 'disabled' : ''}>${D.comprobar}</button>`}</div></div>
+        <p class="mix-p d2-nota">${D.nota}</p>`;
+      box.querySelectorAll('[data-e]').forEach(b => b.onclick = () => { ejes = +b.dataset.e; pintar(); });
+      box.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { giro = +b.dataset.g; pintar(); });
+      const c = box.querySelector('[data-c]'); if (c) c.onclick = () => { comp = true; if (ejes === e && giro === g) { aciertos++; sfx('coin'); } else sfx('laser'); pintar(); };
+      const n = box.querySelector('[data-n]'); if (n) n.onclick = () => { if (i < items.length - 1) i++; else { i = 0; aciertos = 0; } ejes = giro = null; comp = false; pintar(); };
+    }
+    pintar();
+  }
+  /* 10 · Prueba tu azulejo (no guarda nada) */
+  function jAzulejo(box) {
+    const D = J('azulejo'), COL = ['#5ad1ff', '#d6ff3a', '#ff2d6f', '#111111', null];
+    const cel = Array(16).fill(null); cel[0] = '#ff2d6f'; cel[1] = '#ff2d6f'; cel[4] = '#ff2d6f'; cel[5] = '#5ad1ff'; cel[10] = '#d6ff3a'; cel[15] = '#111111';
+    let c = 0, modo = 0;
+    const tile = () => '<rect width="40" height="40" fill="#f3efe6"/>' + cel.map((v, k) => v ? `<rect x="${(k % 4) * 10}" y="${Math.floor(k / 4) * 10}" width="10" height="10" fill="${v}"/>` : '').join('') + '<rect width="40" height="40" fill="none" stroke="#2c2934" stroke-width=".6"/>';
+    const tf = (i, j) => { if (modo === 0) return ''; if (modo === 1) return `rotate(${[[0, 90], [270, 180]][j % 2][i % 2]} 20 20)`; return `translate(${i % 2 ? 40 : 0} ${j % 2 ? 40 : 0}) scale(${i % 2 ? -1 : 1} ${j % 2 ? -1 : 1})`; };
+    function pintar() {
+      let mural = ''; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) mural += `<g transform="translate(${i * 40} ${j * 40})"><g transform="${tf(i, j)}">${tile()}</g></g>`;
+      box.innerHTML = `<div class="mix-head"><b>${D.titulo}</b></div><p class="mix-p">${D.instr}</p>
+        <div class="d2-btns">${D.colores.map((n, k) => `<button type="button" data-c="${k}" class="${c === k ? 'on' : ''}">${COL[k] ? `<i style="background:${COL[k]}"></i>` : ''}${n}</button>`).join('')}</div>
+        <div class="d2-calc"><div class="d2-ret">${cel.map((v, k) => `<button type="button" data-i="${k}" aria-label="${Math.floor(k / 4) + 1}·${k % 4 + 1}" style="${v ? 'background:' + v : ''}"></button>`).join('')}</div>
+        <div><div class="d2-btns">${D.modos.map((m, k) => `<button type="button" data-m="${k}" class="${modo === k ? 'on' : ''}">${m}</button>`).join('')}</div>
+        <svg class="d2-svg" viewBox="0 0 160 160" width="230" role="img" aria-label="${D.mural}">${mural}</svg></div></div>
+        <p class="mix-p d2-nota">${D.nota}</p>`;
+      box.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { c = +b.dataset.c; pintar(); });
+      box.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { modo = +b.dataset.m; sfx('laser'); pintar(); });
+      box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { cel[+b.dataset.i] = COL[c]; sfx('burbuja'); pintar(); });
+    }
+    pintar();
+  }
+
+  function init(root) {
+    const M = { poligono: jPoligono, cuadrilateros: jCuadrilateros, triangulos: jTriangulos, angulos: jAngulos, estrellas: jEstrellas, redes: jRedes, mueveF: jMueveF, queTransf: jQueTransf, roseton: jRoseton, azulejo: jAzulejo };
+    root.querySelectorAll('[data-d2]').forEach(b => M[b.dataset.d2] && M[b.dataset.d2](b));
+  }
+
+  if (!document.getElementById('css-dt4n2')) {
+    const st = document.createElement('style'); st.id = 'css-dt4n2';
+    st.textContent = `
+.d2-game{border:2px solid var(--fluor);background:#141218;padding:16px 18px;margin:16px 0;max-width:720px}
+.d2-game svg{direction:ltr}
+.d2-game .mix-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.d2-game .mix-head>b{font-family:var(--marker);font-size:22px;color:var(--fluor)}
+.d2-game .mix-p{margin:8px 0}.d2-game .mix-pt{min-height:1.4em;font-weight:700;margin:8px 0}
+.d2-game .mix-go{font:inherit;font-size:14px;padding:6px 14px;border:2px solid var(--fluor);background:#1f1c25;color:var(--fluor);cursor:pointer}
+.d2-game .mix-go:disabled{opacity:.4;cursor:default}
+.d2-game h4{margin:0}
+.d2-cards{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.d2-card{font:inherit;font-size:14px;padding:4px;border:2px solid #5c5866;background:#1f1c25;color:#f3efe6;cursor:pointer;display:flex;flex-direction:column;align-items:center;min-width:80px}
+.d2-card.on{border-color:var(--fluor)}
+.d2-cols{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:8px}
+@media (max-width:640px){.d2-cols{grid-template-columns:1fr 1fr}}
+.d2-col{font:inherit;text-align:start;min-height:90px;padding:10px;border:2px dashed #5c5866;background:#17151c;color:#f3efe6;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.d2-col b{color:var(--fluor);font-size:15px}.d2-col span{font-size:13px;border-left:3px solid #3ddc84;padding-left:6px}
+.d2-tab{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:14px;align-items:center}
+@media (max-width:640px){.d2-tab{grid-template-columns:1fr}}
+.d2-tab table{border-collapse:collapse;font-size:14px}.d2-tab th{padding:4px 6px;text-align:start;color:#c9c4d1;font-weight:600}
+.d2-celda{font:inherit;font-size:20px;width:56px;height:44px;border:2px solid #5c5866;background:#1f1c25;color:#f3efe6;cursor:pointer}.d2-celda.on{border-color:var(--fluor);color:var(--fluor)}
+.d2-res{text-align:center}.d2-si{color:#3ddc84;font-weight:700}.d2-no{color:#ff7a7a;font-weight:700}
+.d2-calc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin:8px 0}
+@media (max-width:640px){.d2-calc{grid-template-columns:1fr}}
+.d2-lab{display:block;margin:6px 0}.d2-lab input{display:block;width:100%;max-width:260px;accent-color:var(--fluor)}
+.d2-badge{display:inline-block;padding:2px 8px;border:2px solid #5c5866}.d2-badge.on{border-color:#3ddc84;color:#3ddc84}
+.d2-btns{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.d2-btns button{font:inherit;font-size:14px;padding:6px 12px;border:2px solid #5c5866;background:#1f1c25;color:#f3efe6;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.d2-btns button.on{border-color:var(--fluor);color:var(--fluor)}.d2-btns button.ok{border-color:#3ddc84;color:#3ddc84}.d2-btns button.ko{border-color:#ff7a7a;color:#ff7a7a}
+.d2-btns button i{width:14px;height:14px;display:inline-block;border:1px solid #f3efe6}
+.d2-num button{min-width:40px;justify-content:center}
+.d2-f{width:280px;max-width:100%;background:#17151c}
+.d2-yo{fill:#ff5ad855;stroke:#ff5ad8;stroke-width:2}.d2-meta{fill:none;stroke:#d6ff3a;stroke-width:2;stroke-dasharray:4 3}.d2-meta2{fill:#5ad1ff44;stroke:#5ad1ff;stroke-width:2}
+.d2-ret{display:grid;grid-template-columns:repeat(4,40px);grid-template-rows:repeat(4,40px);gap:1px;background:#5c5866;border:2px solid #5c5866;width:max-content}
+.d2-ret button{border:0;background:#f3efe6;cursor:pointer;padding:0}
+.d2-nota{font-size:14px;color:#c9c4d1}
+`;
+    document.head.appendChild(st);
+  }
+
   NIVEL.crear({
     id: 'dt4-n2', ns: 'DT4N2', color: 'var(--fluor)', ES,
     DIAS: [
       [['historia', 'alicatado', 'patrimonio'], [0]],
-      [['poligonos'], [1]],
-      [['redes'], [1, 2]],
-      [['transformaciones', 'nazaries'], [1, 2]],
+      [['clasificacion', 'elementos', 'poligonos', 'estrellados'], [1]],
+      [['modulos', 'redes'], [1, 2]],
+      [['transformaciones', 'producto', 'homotecia', 'nazaries'], [1, 2]],
       [['precision', 'mural'], [2, 3]]
     ],
     SABER: {
       historia: ['DBT.4.A.3'], alicatado: ['DBT.4.A.3', 'DBT.4.A.4'], patrimonio: ['DBT.4.A.4'],
-      poligonos: ['DBT.4.B.1'], redes: ['DBT.4.B.1'],
-      transformaciones: ['DBT.4.B.3'], nazaries: ['DBT.4.B.3', 'DBT.4.A.4'],
+      clasificacion: ['DBT.4.B.1'], elementos: ['DBT.4.B.1'], poligonos: ['DBT.4.B.1'], estrellados: ['DBT.4.B.1'],
+      modulos: ['DBT.4.B.1'], redes: ['DBT.4.B.1'],
+      transformaciones: ['DBT.4.B.3'], producto: ['DBT.4.B.3'], homotecia: ['DBT.4.B.3'], nazaries: ['DBT.4.B.3', 'DBT.4.A.4'],
       precision: ['DBT.4.A.5'], mural: ['DBT.4.A.5', 'DBT.4.B.1']
     },
     VIDEOS: {
       alicatado: [['Trazado paso a paso de un alicatado de la Alhambra', 'p_tWM-FNa1I', '4 min', 'Editorial Almizate']],
       patrimonio: [['La geometría de la Alhambra (Rafael Pérez Gómez)', 'MYULZH12lQM', '5 min', 'Alhambra de Granada'], ['Los secretos matemáticos de la Alhambra', 'd0VGhwtITO4', '8 min', 'Xataka']],
-      redes: [['Redes modulares: trazado', '9t0BymZifc4', '7 min', 'Carmen López Rey']],
+      clasificacion: [['Triángulos: definición, propiedades y clasificación', 'y3fEdmCucxo', '5 min', 'Arturo Geometría']],
+      poligonos: [['Octógono regular inscrito en una circunferencia', 'KFOcxVBIZwI', '2 min', 'Arturo Geometría'], ['Octógono regular dado su lado', '3RkZoOnqFP8', '4 min', 'Arturo Geometría'], ['Hexágono regular dado su lado', 'WuwIBpnrKxI', '4 min', 'Arturo Geometría'], ['Método general (aproximado) para inscribir cualquier polígono', '-ENj8DCvYiU', '4 min', 'Arturo Geometría']],
+      estrellados: [['Polígonos estrellados', 'yTEnf4401No', '9 min', 'Arturo Geometría']],
+      redes: [['Redes modulares: trazado', '9t0BymZifc4', '7 min', 'Carmen López Rey'], ['Red modular de cuadrados: cómo diseñar un módulo que encaje', 'RA1EqKTJn7U', '4 min', 'vitoplastica']],
+      transformaciones: [['Traslación de una figura', '8FFpJR0HEMY', '4 min', 'Arturo Geometría'], ['Giro de una figura', 'NummIe4XG2U', '', 'Arturo Geometría'], ['Simetría axial', 'tsJyZbuKSVM', '5 min', 'Arturo Geometría'], ['Simetría central', 'I_PiiN7OmJc', '5 min', 'Arturo Geometría']],
+      homotecia: [['Homotecia: definición y propiedades', '_gipdotzMnc', '3 min', 'Arturo Geometría']],
       nazaries: [['La pajarita nazarí paso a paso', '4BGqQ3dMY0s', '6 min', 'Dibujo Técnico paso a paso']],
       mural: [['Trazado de un alicatado del Museo de la Alhambra', 'rcVf5QL9gj0', '2 min', 'Con Regla y Compás']]
     },
     ACT_IL: [['IL 1.2.1', 'IL 1.2.2', 'IL 2.1.1'], ['IL 2.2.1', 'IL 2.2.2', 'IL 2.2.3', 'IL 2.3.1'], ['IL 2.1.2', 'IL 2.2.4', 'IL 2.3.2'], ['IL 1.2.3', 'IL 2.2.5', 'IL 2.3.3']],
-    figs: { transf: figTransf, teselas: figTeselas },
-    players
+    figs: { transf: figTransf, teselas: figTeselas, elementos: figElementos, redes4: figRedes4, homotecia: figHomotecia },
+    players,
+    init
   });
 })();
