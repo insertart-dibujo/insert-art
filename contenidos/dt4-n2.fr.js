@@ -109,80 +109,85 @@
         <p>L’artiste néerlandais <b>M. C. Escher</b> a visité l’Alhambra en 1922 et en 1936. Il y a copié les zelliges dans son carnet et a découvert l’idée qui l’a rendu célèbre : <b>remplir le plan avec des figures qui s’emboîtent sans laisser de vide</b>.</p>
         ${h.cuaderno('colle ou dessine un soubassement de l’Alhambra et marque dessus en couleur l’étoile, le réseau et ce qui se répète.')}`],
       clasificacion: ['Classer les polygones', h => `
-        <p class="def">Un <b>polygone</b> est une figure plane fermée formée de segments (les <b>côtés</b>). Les points où ils se rejoignent sont les <b>sommets</b>.</p>
+        <p class="def">Quand une série de droites du même plan se coupent deux à deux, elles forment une <b>ligne polygonale</b>. Un <b>polygone</b> est la portion du plan délimitée par une ligne polygonale fermée. Ses éléments sont les <b>côtés</b> et les <b>sommets</b>, et il a un <b>périmètre</b> et une <b>aire</b>.</p>
         <ul class="cards3">
-          <li><b>Régulier ou irrégulier</b><span><strong>Régulier :</strong> tous les côtés et tous les angles égaux. <strong>Irrégulier :</strong> il ne remplit pas les deux conditions à la fois.</span></li>
-          <li><b>Convexe ou concave</b><span><strong>Convexe :</strong> tous ses angles intérieurs mesurent moins de 180º. <strong>Concave :</strong> il a un angle de plus de 180º, comme un « creux ».</span></li>
-          <li><b>Inscrit ou circonscrit</b><span><strong>Inscrit :</strong> ses sommets sont sur un cercle. <strong>Circonscrit :</strong> ses côtés sont tangents à un cercle situé à l’intérieur.</span></li>
+          <li><b>Selon la régularité</b><span><strong>Réguliers :</strong> côtés et angles égaux. <strong>Semi-réguliers :</strong> équilatéraux (côtés égaux) ou équiangles (angles égaux). <strong>Irréguliers :</strong> côtés et angles différents.</span></li>
+          <li><b>Selon la relation avec le cercle</b><span><strong>Inscrits :</strong> leurs sommets sont sur le cercle. <strong>Circonscrits :</strong> leurs côtés sont tangents au cercle.</span></li>
+          <li><b>Selon la concavité ou la convexité</b><span><strong>Convexes :</strong> en prolongeant leurs côtés, ils ne coupent pas le polygone. <strong>Concaves :</strong> en prolongeant un côté, il le coupe. Il existe aussi des polygones croisés et étoilés.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="poligono"></div>
         <h4>Triangles</h4>
+        <p>Un <b>triangle</b> est un polygone à trois côtés. Ses angles intérieurs font 180º au total, son périmètre est a + b + c et son aire, base × hauteur ÷ 2.</p>
         <ul class="cards3 c2">
           <li><b>Selon les côtés</b><span><strong>Équilatéral :</strong> trois côtés égaux. <strong>Isocèle :</strong> deux côtés égaux. <strong>Scalène :</strong> trois côtés différents.</span></li>
-          <li><b>Selon les angles</b><span><strong>Acutangle :</strong> trois angles aigus. <strong>Rectangle :</strong> un angle droit. <strong>Obtusangle :</strong> un angle obtus.</span></li>
+          <li><b>Selon les angles</b><span><strong>Rectangle :</strong> un angle de 90º. <strong>Acutangle :</strong> trois angles aigus. <strong>Obtusangle :</strong> un angle de plus de 90º.</span></li>
         </ul>
-        <p class="ojo"><b>Attention :</b> les angles d’un triangle font toujours 180º au total. Un triangle ne peut donc pas avoir deux angles droits, et l’équilatéral ne peut être qu’acutangle.</p>
+        <p class="ojo"><b>Attention :</b> comme les angles font 180º, un triangle ne peut pas avoir deux angles droits, et l’équilatéral ne peut être qu’acutangle.</p>
         <div class="mix-game d2-game" data-d2="triangulos"></div>
         <h4>Quadrilatères</h4>
+        <p>Un <b>quadrilatère</b> est un polygone à quatre côtés. Ses sommets se nomment avec des majuscules dans le sens inverse des aiguilles d’une montre et ses angles intérieurs font 360º. La <b>diagonale</b> est le segment qui relie deux sommets non consécutifs et divise le quadrilatère en deux triangles.</p>
         <ul class="cards3 c2">
-          <li><b>Parallélogrammes</b><span>Côtés opposés parallèles deux à deux : <strong>carré</strong> (côtés et angles égaux), <strong>rectangle</strong> (angles droits), <strong>losange</strong> (côtés égaux) et <strong>parallélogramme quelconque</strong> (ni l’un ni l’autre).</span></li>
-          <li><b>Non parallélogrammes</b><span><strong>Trapèze :</strong> seulement deux côtés parallèles (rectangle, isocèle ou quelconque). <strong>Quadrilatère quelconque :</strong> aucun côté parallèle.</span></li>
+          <li><b>Parallélogrammes</b><span>Côtés parallèles deux à deux : <strong>carré</strong>, <strong>rectangle</strong>, <strong>losange</strong> et <strong>parallélogramme quelconque</strong>.</span></li>
+          <li><b>Non parallélogrammes</b><span>Leurs côtés ne sont pas parallèles deux à deux. <strong>Trapèzes</strong> (deux côtés parallèles) : rectangle, isocèle et quelconque. <strong>Quadrilatères quelconques</strong> (aucun côté parallèle) : rectangle, cerf-volant et quelconque.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="cuadrilateros"></div>
         ${h.cuaderno('fais une page de classement : croquis à main levée des triangles (selon les côtés et selon les angles) et des quadrilatères, chacun avec son nom.')}`],
 
       elementos: ['Éléments du polygone régulier', h => `
+        <p class="def">Un <b>polygone régulier</b> est celui qui a tous ses côtés égaux et tous ses angles égaux. En plus des sommets, des côtés et des diagonales, il a ces éléments :</p>
         ${h.fig('elementos')}
         <ul class="cual">
-          <li><b>Centre</b><span>Le point situé à la même distance de tous les sommets.</span></li>
-          <li><b>Rayon</b><span>Segment du centre à un sommet. C’est le rayon du cercle circonscrit.</span></li>
-          <li><b>Apothème</b><span>Segment du centre au milieu d’un côté. Il est perpendiculaire à ce côté.</span></li>
-          <li><b>Angle au centre</b><span>Celui que forment deux rayons voisins : 360º ÷ nombre de côtés.</span></li>
-          <li><b>Angle intérieur</b><span>Celui que forment deux côtés voisins : 180º − angle au centre.</span></li>
+          <li><b>Cercles</b><span>Le cercle <strong>circonscrit</strong> passe par tous les sommets ; le cercle <strong>inscrit</strong> est tangent à tous les côtés.</span></li>
+          <li><b>Centre</b><span>Centre commun des deux cercles.</span></li>
+          <li><b>Rayon</b><span>Segment du centre à un sommet.</span></li>
+          <li><b>Apothème</b><span>Segment du centre au milieu d’un côté. C’est le rayon du cercle inscrit.</span></li>
+          <li><b>Angle au centre</b><span>Angle entre deux rayons ; il vaut 360º / nombre de côtés.</span></li>
+          <li><b>Angle intérieur</b><span>Angle entre deux côtés consécutifs ; il est supplémentaire de l’angle au centre.</span></li>
+          <li><b>Angle extérieur</b><span>Angle adjacent à l’angle intérieur quand on prolonge un côté ; il est égal à l’angle au centre.</span></li>
+          <li><b>Coefficient C/R</b><span>Quotient du côté par le rayon : supérieur à 1 avec moins de 6 côtés, égal à 1 pour l’hexagone et inférieur à 1 avec plus de 6.</span></li>
         </ul>
-        <p><b>Périmètre</b> = côté × nombre de côtés. <b>Aire</b> = périmètre × apothème ÷ 2.</p>
+        <p><b>Périmètre</b> = longueur du côté × nombre de côtés. <b>Aire</b> = périmètre × apothème / 2. <b>Angle intérieur</b> : α = 180º · (n − 2) / n.</p>
         <p class="tip"><b>Pour l’Alhambra :</b> un polygone régulier pave le plan tout seul si son angle intérieur tient un nombre exact de fois dans 360º. Essaie avec la calculatrice.</p>
         <div class="mix-game d2-game" data-d2="angulos"></div>`],
 
       poligonos: ['Construire des polygones réguliers', h => `
-        <p>Il y a deux façons de commencer : <b>inscrit</b> dans un cercle (tu connais le rayon) ou <b>connaissant le côté</b> (tu connais la longueur d’un côté). Souviens-toi de l’unité 1 : tu sais déjà construire le triangle, le carré, le pentagone et l’hexagone.</p>
+        <p>Un polygone régulier peut se construire <b>connaissant le rayon</b> (inscrit dans le cercle), <b>connaissant le côté</b> ou connaissant d’autres données. Souviens-toi de l’unité 1 : tu sais déjà construire le triangle, le carré, le pentagone et l’hexagone.</p>
         ${h.player('octogono')}
         ${h.player('octogonoLado')}
         ${h.player('dodecagono')}`],
 
       estrellados: ['Polygones étoilés', h => `
-        <p class="def">Un <b>polygone étoilé</b> s’obtient en divisant le cercle en parties égales et en reliant les points en <b>sautant</b> toujours le même nombre. Ce saut s’appelle le <b>pas</b>.</p>
+        <p class="def">Les <b>polygones étoilés</b> sont des polygones réguliers en forme d’étoile, obtenus en reliant de deux en deux, de trois en trois… les sommets d’un polygone régulier convexe. On commence par un sommet quelconque et on ferme en revenant à l’origine.</p>
         <ul class="cual">
-          <li><b>Pas</b><span>De combien de points on saute. Avec 8 points et un pas de 3, on obtient l’étoile à huit branches de l’Alhambra.</span></li>
-          <li><b>Noyau</b><span>Le polygone qui reste au centre de l’étoile, entouré par les branches.</span></li>
-          <li><b>Tours</b><span>Le nombre de fois où le tracé fait le tour du centre avant de se fermer.</span></li>
-          <li><b>Faux étoilé</b><span>Si le nombre de points et le pas ont un diviseur commun, on n’obtient pas une étoile d’un seul trait, mais plusieurs polygones superposés. Exemple : 6 points avec un pas de 2 donnent deux triangles (hexagramme).</span></li>
+          <li><b>Pas</b><span>Nombre de divisions du cercle que couvre un côté du polygone étoilé.</span></li>
+          <li><b>Genre</b><span>Nombre de cordes du cercle qui forment le polygone étoilé.</span></li>
+          <li><b>Espèce</b><span>Nombre de tours nécessaires pour fermer le polygone.</span></li>
+          <li><b>Noyau</b><span>Polygone qui apparaît à l’intérieur du polygone étoilé.</span></li>
+          <li><b>Nœud</b><span>Nom donné aux sommets du polygone étoilé.</span></li>
         </ul>
+        <p>L’étoile à huit branches de l’Alhambra relie 8 points de trois en trois : elle est du 8e genre et de la 3e espèce.</p>
+        <p class="ojo"><b>Attention :</b> si un polygone se ferme avant de revenir à l’origine, ce n’est pas un polygone étoilé, mais plusieurs polygones réguliers. Par exemple, 6 points reliés de deux en deux donnent deux triangles.</p>
         ${h.player('estrella8')}
         ${h.player('estrella12')}
         <div class="mix-game d2-game" data-d2="estrellas"></div>`],
 
       modulos: ['Module, sous-module et super-module', h => `
-        <ul class="cual">
-          <li><b>Module</b><span>La forme de base qui se répète (dans un zellige, une étoile ou une pièce).</span></li>
-          <li><b>Sous-module</b><span>Les parties plus petites qui divisent un module.</span></li>
-          <li><b>Super-module</b><span>Un groupe de modules qui, ensemble, forment une unité plus grande qui se répète aussi.</span></li>
-        </ul>
+        <p class="def">Le <b>module</b> est une unité de mesure qui sert de référence pour organiser et relier les différentes parties d’une forme ou d’une composition. Il peut se décomposer en <b>sous-modules</b> ou s’intégrer dans des <b>super-modules</b>.</p>
         <ul class="cards3 c2">
-          <li><b>Modules naturels</b><span>Ils se répètent dans la nature : rayon de miel, écailles, cristaux.</span></li>
-          <li><b>Modules construits</b><span>Fabriqués par l’être humain : briques, carreaux, dalles.</span></li>
-          <li><b>Modules géométriques</b><span>Des figures géométriques : polygones, étoiles, pièces nasrides.</span></li>
-          <li><b>Modules mathématiques</b><span>Des mesures qui se répètent en proportion, comme le <strong>Modulor</strong> de Le Corbusier, basé sur le corps humain.</span></li>
+          <li><b>Module naturel</b><span>Tiré d’un élément de l’objet représenté lui-même (la tête en anatomie, la feuille en botanique).</span></li>
+          <li><b>Module constructif</b><span>Dérivé de la technique de construction ou du matériau (la brique, le carreau, le bloc).</span></li>
+          <li><b>Module géométrique</b><span>Basé sur des figures géométriques simples, comme le triangle, le carré ou l’hexagone, qui servent d’unité génératrice.</span></li>
+          <li><b>Module mathématique</b><span>Résultat d’une proportion numérique ou d’une relation arithmétique, comme le nombre d’or ou le <strong>Modulor</strong> de Le Corbusier.</span></li>
         </ul>`],
 
-      redes: ['Réseaux modulaires', h => `
-        <p class="def">Un <b>réseau modulaire</b> est la structure de lignes qui indique où va chaque module.</p>
+      redes: ['Structures et réseaux modulaires', h => `
+        <p class="def">Une <b>structure</b> est la disposition générale des éléments d’une image. Un <b>réseau</b> est un cas particulier de structure régulière : il divise le plan en polygones (triangles, carrés, hexagones…) qui créent des champs où l’on place des motifs répétés, appelés <b>modules</b>.</p>
         ${h.fig('redes4')}
         <ul class="cual">
-          <li><b>Orthogonal</b><span>Lignes horizontales et verticales qui forment des carrés.</span></li>
-          <li><b>Diagonal</b><span>Un réseau carré tourné de 45º : il forme des losanges.</span></li>
-          <li><b>Triangulaire et hexagonal</b><span>Lignes à 60º qui forment des triangles équilatéraux ; en réunissant six triangles, on obtient des hexagones.</span></li>
-          <li><b>Radial</b><span>Cercles concentriques et rayons qui partent d’un centre, comme dans une rosace.</span></li>
+          <li><b>Orthogonaux</b><span>Formés de lignes horizontales et verticales qui créent un quadrillage régulier.</span></li>
+          <li><b>Diagonaux</b><span>Basés sur des axes obliques qui apportent dynamisme et tension visuelle.</span></li>
+          <li><b>Triangulaires ou hexagonaux</b><span>Dérivés de polygones réguliers ; ils permettent une organisation compacte et stable.</span></li>
+          <li><b>Radiaux</b><span>Organisés à partir d’un point central ; ils distribuent les éléments de façon concentrique ou en spirale.</span></li>
         </ul>
         <p>Un réseau est <b>ouvert</b> s’il peut continuer à grandir dans toutes les directions, et <b>fermé</b> s’il s’arrête à l’intérieur d’un contour (par exemple, une rosace).</p>
         ${h.fig('teselas')}
@@ -192,35 +197,40 @@
         ${h.player('redTriangular')}`],
 
       transformaciones: ['Les transformations géométriques', h => `
+        <p class="def">Une <b>transformation géométrique</b> est une loi qui établit une correspondance entre les éléments de deux formes géométriques. Les <b>transformations isométriques ou déplacements</b> conservent la forme et la taille de la figure d’origine, même si sa position et/ou son orientation peuvent changer. C’est pour cela que les modules s’emboîtent.</p>
         ${h.fig('transf')}
         <ul class="cual">
-          <li><b>Translation</b><span>La figure se déplace selon un <strong>vecteur</strong>, qui a une direction, un sens et une longueur. Elle ne tourne pas.</span></li>
-          <li><b>Rotation</b><span>La figure tourne autour d’un <strong>centre de rotation</strong> d’un <strong>angle</strong> donné.</span></li>
-          <li><b>Symétrie axiale</b><span>La figure se reflète par rapport à une droite, l’<strong>axe</strong>, comme dans un miroir.</span></li>
-          <li><b>Symétrie centrale</b><span>La figure se reflète par rapport à un <strong>point</strong>. C’est la même chose qu’une rotation de 180º.</span></li>
+          <li><b>Translation</b><span>Déplacement rectiligne selon un <strong>vecteur</strong> qui indique sa direction, son sens et sa longueur. Elle conserve l’orientation.</span></li>
+          <li><b>Rotation</b><span>Déplacement selon une trajectoire circulaire autour d’un point fixe appelé <strong>centre</strong>, avec une <strong>amplitude</strong> et un sens donnés. Elle change l’orientation.</span></li>
+          <li><b>Symétrie centrale</b><span>C’est une rotation de 180º.</span></li>
+          <li><b>Symétrie axiale</b><span>À chaque point P correspond un point P′ aligné avec lui, sur une perpendiculaire à l’<strong>axe</strong> et à la même distance de celui-ci.</span></li>
         </ul>
-        <p>Les quatre sont des <b>isométries</b> : la figure ne change ni de forme ni de taille, seulement de position. C’est pour cela que les modules s’emboîtent.</p>
         <ul class="cards3 c2">
-          <li><b>Déplacements directs</b><span>La figure garde son sens : translation, rotation et symétrie centrale. Un « F » se lit toujours bien.</span></li>
-          <li><b>Déplacements indirects</b><span>La figure se retrouve « à l’envers », comme dans un miroir : la symétrie axiale. Le « F » apparaît inversé.</span></li>
+          <li><b>Directs</b><span>Ils conservent le sens de lecture des points : translation, rotation et symétrie centrale. Un « F » se lit toujours bien.</span></li>
+          <li><b>Indirects</b><span>Ils inversent le sens de lecture après la transformation : la symétrie axiale. Le « F » apparaît inversé.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="mueveF"></div>
         <div class="mix-game d2-game" data-d2="queTransf"></div>`],
 
-      producto: ['Combiner des transformations', h => `
-        <p>Si tu appliques deux symétries axiales à la suite, le résultat est un déplacement <b>direct</b> :</p>
-        <ul class="cards3 c2">
-          <li><b>Axes parallèles</b><span>Elles équivalent à une <strong>translation</strong>. Le vecteur mesure le double de la distance entre les axes.</span></li>
-          <li><b>Axes sécants</b><span>Elles équivalent à une <strong>rotation</strong> de centre le point d’intersection et d’angle le double de celui que forment les axes.</span></li>
+      producto: ['Composée de déplacements', h => `
+        <p>Si tu appliques deux déplacements à la suite, le résultat est un autre déplacement :</p>
+        <ul class="cards3">
+          <li><b>Deux symétries axiales d’axes parallèles</b><span>Elles équivalent à une <strong>translation</strong>. Le vecteur mesure le double de la distance entre les axes.</span></li>
+          <li><b>Deux symétries axiales d’axes sécants</b><span>Elles équivalent à une <strong>rotation</strong> de centre le point d’intersection et d’angle le double de celui que forment les axes.</span></li>
+          <li><b>Deux symétries centrales</b><span>Elles équivalent à une <strong>translation</strong>. Le vecteur mesure le double de la distance entre les centres.</span></li>
         </ul>
         ${h.player('producto')}
         <p>Dans une rosace de l’Alhambra, tu peux compter ses <b>axes de symétrie</b> et son <b>ordre de rotation</b> (combien de fois elle coïncide avec elle-même en un tour complet).</p>
         <div class="mix-game d2-game" data-d2="roseton"></div>`],
 
       homotecia: ['L’homothétie : agrandir et réduire', h => `
+        <p class="def">Les <b>transformations isomorphes</b> conservent la forme de la figure (ses angles) mais pas sa taille : les nouvelles mesures sont proportionnelles. L’<b>homothétie de centre O et de rapport K</b> fait correspondre à tout point P un point homologue P′, aligné avec P et O, tel que OP′/OP = K.</p>
         ${h.fig('homotecia')}
-        <p class="def">Dans une <b>homothétie</b>, la figure est agrandie ou réduite à partir d’un <b>centre</b>. Chaque point s’éloigne ou se rapproche du centre selon un <b>rapport</b> (k). Si k est plus grand que 1, elle s’agrandit ; s’il est entre 0 et 1, elle se réduit.</p>
-        <p class="ojo"><b>Ce n’est pas une isométrie :</b> la figure garde sa forme et ses angles, mais <b>change de taille</b>. Elle ne sert donc pas à emboîter des pièces identiques dans un zellige, mais elle sert à dessiner le même motif à une autre échelle.</p>`],
+        <ul class="cards3 c2">
+          <li><b>Selon le signe de K</b><span><strong>K positif :</strong> homothétie directe (P′ du même côté de O). <strong>K négatif :</strong> homothétie inverse (du côté opposé).</span></li>
+          <li><b>Selon la taille</b><span><strong>|K| &lt; 1 :</strong> réduction. <strong>|K| &gt; 1 :</strong> agrandissement. <strong>K = 1 :</strong> identité. <strong>K = −1 :</strong> symétrie centrale.</span></li>
+        </ul>
+        <p class="ojo"><b>Ce n’est pas un déplacement :</b> elle change la taille. Elle ne sert donc pas à emboîter des pièces identiques dans un zellige, mais elle sert à dessiner le même motif à une autre échelle.</p>`],
 
       nazaries: ['L’astuce nasride : déformer sans laisser de vide', h => `
         <p>Les alarifes partaient d’un polygone qui remplit le plan et le <b>déformaient</b> : ce qu’ils enlevaient d’un côté, ils l’ajoutaient de l’autre. Ainsi, la pièce s’emboîte toujours avec ses voisines.</p>
@@ -275,9 +285,9 @@
         repasa: t => `Révise d’abord : ${t}.`, listo: 'Tout est vert ! Tu es prêt pour l’examen.' }
     },
     juegos: {
-      poligono: { titulo: 'Quel polygone suis-je ?', instr: 'Appuie sur une figure, puis sur la colonne où elle va.', cats: ['Régulier et convexe', 'Irrégulier et convexe', 'Irrégulier et concave'],
-        items: [['Hexagone régulier', 0], ['Pentagone régulier', 0], ['Pentagone concave', 2], ['Quadrilatère irrégulier', 1], ['Rectangle', 1], ['Flèche (heptagone)', 2], ['Triangle isocèle', 1], ['Octogone régulier', 0]],
-        ok: 'Bravo !', ko: 'Ce n’est pas sa colonne. Regarde les côtés, les angles et s’il a un « creux ».', fin: 'Tout est classé ! Le rectangle a des angles égaux, mais pas des côtés égaux : c’est pour cela qu’il est irrégulier.', reset: 'Recommencer' },
+      poligono: { titulo: 'Quel polygone suis-je ?', instr: 'Appuie sur une figure, puis sur la colonne où elle va.', cats: ['Régulier', 'Semi-régulier', 'Irrégulier convexe', 'Irrégulier concave'],
+        items: [['Hexagone régulier', 0], ['Pentagone régulier', 0], ['Pentagone concave', 3], ['Quadrilatère irrégulier', 2], ['Rectangle', 1], ['Flèche (heptagone)', 3], ['Triangle isocèle', 2], ['Octogone régulier', 0], ['Losange', 1]],
+        ok: 'Bravo !', ko: 'Ce n’est pas sa colonne. Regarde si ses côtés sont égaux, si ses angles sont égaux et si un côté prolongé coupe le polygone.', fin: 'Tout est classé ! Le rectangle (angles égaux) et le losange (côtés égaux) sont semi-réguliers.', reset: 'Recommencer' },
       cuadrilateros: { titulo: 'L’arbre des quadrilatères', instr: 'Appuie sur un quadrilatère, puis sur sa branche de l’arbre.', cats: ['Parallélogrammes', 'Trapèzes', 'Quadrilatères quelconques'],
         items: [['Carré', 0], ['Rectangle', 0], ['Losange', 0], ['Parallélogramme quelconque', 0], ['Trapèze isocèle', 1], ['Trapèze rectangle', 1], ['Trapèze quelconque', 1], ['Quadrilatère quelconque', 2]],
         ok: 'Bravo !', ko: 'Compte combien de paires de côtés parallèles il a.', fin: 'Arbre complet ! Deux paires de côtés parallèles : parallélogramme. Une : trapèze. Aucune : quadrilatère quelconque.', reset: 'Recommencer' },
@@ -288,8 +298,8 @@
         siTesela: k => `✔ Il pave le plan tout seul : ${k} tiennent autour de chaque sommet.`, noTesela: '✘ Seul, il ne pave pas le plan : il laisserait des vides ou se chevaucherait.',
         reto: 'Défi : trouve les polygones réguliers qui pavent le plan tout seuls.', logrado: 'Les trois sont trouvés !' },
       estrellas: { titulo: 'Fabrique d’étoiles', instr: 'Choisis combien de points a le cercle et le pas avec lequel tu les relies.', puntos: 'Points', paso: 'Pas',
-        convexo: n => `Avec un pas de 1, on obtient le polygone convexe à ${n} côtés, pas une étoile.`, estrella: (n, p) => `✔ Étoile à ${n} branches avec un pas de ${p} : elle se dessine d’un seul trait.`,
-        falso: (g, k) => `Faux étoilé : on obtient ${g} polygones à ${k} côtés superposés, car le nombre de points et le pas ont un diviseur commun.` },
+        convexo: n => `Avec un pas de 1, on obtient le polygone régulier convexe à ${n} côtés.`, estrella: (n, p) => `✔ Polygone étoilé du ${n}e genre et de la ${p}e espèce : il se ferme en revenant à l’origine.`,
+        falso: (g, k) => `Ce n’est pas un polygone étoilé : il se ferme avant de revenir à l’origine et on obtient ${g} polygones réguliers à ${k} côtés.` },
       redes: { titulo: 'Quel réseau est-ce ?', instr: 'Appuie sur un zellige, puis sur le type de réseau qui l’organise.', cats: ['Orthogonal', 'Diagonal', 'Triangulaire ou hexagonal', 'Radial', 'Semi-régulier'],
         items: [['Quadrillage', 0], ['Losanges à 45º', 1], ['Triangles', 2], ['Nid d’abeilles', 2], ['Rosace', 3], ['Octogones et carrés', 4]],
         ok: 'Bravo !', ko: 'Regarde la direction des lignes : horizontales et verticales, à 45º, à 60º ou partant d’un centre ?', fin: 'Tous les réseaux sont reconnus !', reset: 'Recommencer' },

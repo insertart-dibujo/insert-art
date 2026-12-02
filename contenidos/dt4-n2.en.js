@@ -109,80 +109,85 @@
         <p>The Dutch artist <b>M. C. Escher</b> visited the Alhambra in 1922 and 1936. There he copied the tilework into his sketchbook and found the idea that made him famous: <b>filling the plane with shapes that fit together with no gaps</b>.</p>
         ${h.cuaderno('stick in or draw a dado from the Alhambra and mark the star, the grid and what repeats on top of it in colour.')}`],
       clasificacion: ['Classifying polygons', h => `
-        <p class="def">A <b>polygon</b> is a closed flat shape made of straight segments (the <b>sides</b>). The points where they meet are the <b>vertices</b>.</p>
+        <p class="def">When a series of straight lines in the same plane cut each other two by two, they form a <b>polygonal line</b>. A <b>polygon</b> is the part of the plane enclosed by a closed polygonal line. Its elements are the <b>sides</b> and the <b>vertices</b>, and it has a <b>perimeter</b> and an <b>area</b>.</p>
         <ul class="cards3">
-          <li><b>Regular or irregular</b><span><strong>Regular:</strong> all sides and all angles equal. <strong>Irregular:</strong> it does not have both at once.</span></li>
-          <li><b>Convex or concave</b><span><strong>Convex:</strong> all its interior angles are less than 180º. <strong>Concave:</strong> it has an angle of more than 180º, like a “dent”.</span></li>
-          <li><b>Inscribed or circumscribed</b><span><strong>Inscribed:</strong> its vertices lie on a circle. <strong>Circumscribed:</strong> its sides are tangent to a circle inside it.</span></li>
+          <li><b>By regularity</b><span><strong>Regular:</strong> equal sides and angles. <strong>Semi-regular:</strong> equilateral (equal sides) or equiangular (equal angles). <strong>Irregular:</strong> different sides and angles.</span></li>
+          <li><b>By relation to the circle</b><span><strong>Inscribed:</strong> its vertices lie on the circle. <strong>Circumscribed:</strong> its sides are tangent to the circle.</span></li>
+          <li><b>By concavity or convexity</b><span><strong>Convex:</strong> when you extend its sides, they do not cut the polygon. <strong>Concave:</strong> when you extend a side, it does cut it. There are also crossed and star polygons.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="poligono"></div>
         <h4>Triangles</h4>
+        <p>A <b>triangle</b> is a polygon with three sides. Its interior angles add up to 180º, its perimeter is a + b + c and its area is base × height ÷ 2.</p>
         <ul class="cards3 c2">
           <li><b>By their sides</b><span><strong>Equilateral:</strong> three equal sides. <strong>Isosceles:</strong> two equal sides. <strong>Scalene:</strong> three different sides.</span></li>
-          <li><b>By their angles</b><span><strong>Acute:</strong> three acute angles. <strong>Right:</strong> one right angle. <strong>Obtuse:</strong> one obtuse angle.</span></li>
+          <li><b>By their angles</b><span><strong>Right:</strong> one 90º angle. <strong>Acute:</strong> three acute angles. <strong>Obtuse:</strong> one angle of more than 90º.</span></li>
         </ul>
-        <p class="ojo"><b>Careful:</b> the angles of a triangle always add up to 180º. So a triangle cannot have two right angles, and an equilateral triangle can only be acute.</p>
+        <p class="ojo"><b>Careful:</b> since the angles add up to 180º, a triangle cannot have two right angles, and an equilateral triangle can only be acute.</p>
         <div class="mix-game d2-game" data-d2="triangulos"></div>
         <h4>Quadrilaterals</h4>
+        <p>A <b>quadrilateral</b> is a polygon with four sides. Its vertices are named with capital letters anticlockwise and its interior angles add up to 360º. The <b>diagonal</b> is the segment that joins two non-consecutive vertices and divides the quadrilateral into two triangles.</p>
         <ul class="cards3 c2">
-          <li><b>Parallelograms</b><span>Opposite sides parallel in pairs: <strong>square</strong> (equal sides and angles), <strong>rectangle</strong> (right angles), <strong>rhombus</strong> (equal sides) and <strong>rhomboid</strong> (neither).</span></li>
-          <li><b>Non-parallelograms</b><span><strong>Trapezium:</strong> only two parallel sides (right, isosceles or scalene). <strong>Trapezoid:</strong> no parallel sides.</span></li>
+          <li><b>Parallelograms</b><span>Sides parallel in pairs: <strong>square</strong>, <strong>rectangle</strong>, <strong>rhombus</strong> and <strong>rhomboid</strong>.</span></li>
+          <li><b>Non-parallelograms</b><span>Their sides are not parallel in pairs. <strong>Trapeziums</strong> (two parallel sides): right, isosceles and scalene. <strong>Trapezoids</strong> (no parallel sides): right, kite-shaped and scalene.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="cuadrilateros"></div>
         ${h.cuaderno('make a classification page: freehand sketches of the triangles (by sides and by angles) and of the quadrilaterals, each with its name.')}`],
 
       elementos: ['Elements of a regular polygon', h => `
+        <p class="def">A <b>regular polygon</b> is one that has all its sides equal and all its angles equal. As well as vertices, sides and diagonals, it has these elements:</p>
         ${h.fig('elementos')}
         <ul class="cual">
-          <li><b>Centre</b><span>The point at the same distance from all the vertices.</span></li>
-          <li><b>Radius</b><span>Segment from the centre to a vertex. It is the radius of the circumscribed circle.</span></li>
-          <li><b>Apothem</b><span>Segment from the centre to the midpoint of a side. It is perpendicular to that side.</span></li>
-          <li><b>Central angle</b><span>The angle between two consecutive radii: 360º ÷ number of sides.</span></li>
-          <li><b>Interior angle</b><span>The angle between two consecutive sides: 180º − central angle.</span></li>
+          <li><b>Circles</b><span>The <strong>circumscribed</strong> circle passes through all the vertices; the <strong>inscribed</strong> circle is tangent to all the sides.</span></li>
+          <li><b>Centre</b><span>Common centre of the two circles.</span></li>
+          <li><b>Radius</b><span>Segment from the centre to a vertex.</span></li>
+          <li><b>Apothem</b><span>Segment from the centre to the midpoint of a side. It is the radius of the inscribed circle.</span></li>
+          <li><b>Central angle</b><span>Angle between two radii; its value is 360º / number of sides.</span></li>
+          <li><b>Interior angle</b><span>Angle between two consecutive sides; it is supplementary to the central angle.</span></li>
+          <li><b>Exterior angle</b><span>Angle adjacent to the interior angle when a side is extended; it equals the central angle.</span></li>
+          <li><b>S/R ratio</b><span>Side divided by radius: greater than 1 with fewer than 6 sides, equal to 1 in the hexagon and less than 1 with more than 6.</span></li>
         </ul>
-        <p><b>Perimeter</b> = side × number of sides. <b>Area</b> = perimeter × apothem ÷ 2.</p>
+        <p><b>Perimeter</b> = side length × number of sides. <b>Area</b> = perimeter × apothem / 2. <b>Interior angle</b>: α = 180º · (n − 2) / n.</p>
         <p class="tip"><b>For the Alhambra:</b> a regular polygon fills the plane on its own if its interior angle fits an exact number of times into 360º. Try it on the calculator.</p>
         <div class="mix-game d2-game" data-d2="angulos"></div>`],
 
       poligonos: ['Constructing regular polygons', h => `
-        <p>There are two ways to start: <b>inscribed</b> in a circle (you know the radius) or <b>given the side</b> (you know the length of one side). Remember from unit 1: you can already build the triangle, the square, the pentagon and the hexagon.</p>
+        <p>A regular polygon can be constructed <b>given the radius</b> (inscribed in the circle), <b>given the side</b> or given other data. Remember from unit 1: you can already build the triangle, the square, the pentagon and the hexagon.</p>
         ${h.player('octogono')}
         ${h.player('octogonoLado')}
         ${h.player('dodecagono')}`],
 
       estrellados: ['Star polygons', h => `
-        <p class="def">A <b>star polygon</b> is made by dividing a circle into equal parts and joining the points <b>skipping</b> the same number each time. That jump is called the <b>step</b>.</p>
+        <p class="def"><b>Star polygons</b> are star-shaped regular polygons, made by joining the vertices of a convex regular polygon two by two, three by three… You start at any vertex and close when you reach the starting point again.</p>
         <ul class="cual">
-          <li><b>Step</b><span>How many points you jump each time. With 8 points and step 3 you get the eight-pointed star of the Alhambra.</span></li>
-          <li><b>Core</b><span>The polygon left in the middle of the star, surrounded by the points.</span></li>
-          <li><b>Turns</b><span>How many times the line goes round the centre before it closes.</span></li>
-          <li><b>False star</b><span>If the number of points and the step share a common divisor, you do not get a one-line star but several overlapping polygons. Example: 6 points with step 2 give two triangles (hexagram).</span></li>
+          <li><b>Step</b><span>Number of divisions of the circle covered by one side of the star polygon.</span></li>
+          <li><b>Genus</b><span>Number of chords of the circle that form the star polygon.</span></li>
+          <li><b>Species</b><span>Number of turns needed to close the polygon.</span></li>
+          <li><b>Core</b><span>Polygon that appears inside the star polygon.</span></li>
+          <li><b>Node</b><span>Name given to the vertices of the star polygon.</span></li>
         </ul>
+        <p>The Alhambra eight-pointed star joins 8 points three by three: it is of genus 8 and species 3.</p>
+        <p class="ojo"><b>Careful:</b> if a polygon closes before you get back to the start, it is not a star polygon but several regular polygons. For example, 6 points joined two by two give two triangles.</p>
         ${h.player('estrella8')}
         ${h.player('estrella12')}
         <div class="mix-game d2-game" data-d2="estrellas"></div>`],
 
       modulos: ['Module, sub-module and super-module', h => `
-        <ul class="cual">
-          <li><b>Module</b><span>The basic shape that repeats (in tilework, a star or a piece).</span></li>
-          <li><b>Sub-module</b><span>The smaller parts a module is divided into.</span></li>
-          <li><b>Super-module</b><span>A group of modules that together form a bigger unit, which also repeats.</span></li>
-        </ul>
+        <p class="def">The <b>module</b> is a unit of measurement used as a reference to organise and relate the different parts of a shape or a composition. It can be broken down into <b>sub-modules</b> or grouped into <b>super-modules</b>.</p>
         <ul class="cards3 c2">
-          <li><b>Natural modules</b><span>They repeat in nature: honeycomb, scales, crystals.</span></li>
-          <li><b>Man-made modules</b><span>Made by people: bricks, tiles, paving stones.</span></li>
-          <li><b>Geometric modules</b><span>Geometric shapes: polygons, stars, Nasrid pieces.</span></li>
-          <li><b>Mathematical modules</b><span>Measurements that repeat in proportion, like Le Corbusier’s <strong>Modulor</strong>, based on the human body.</span></li>
+          <li><b>Natural module</b><span>Taken from an element of the object itself (the head in anatomy, the leaf in botany).</span></li>
+          <li><b>Constructive module</b><span>Derived from the building technique or the material (the brick, the tile, the block).</span></li>
+          <li><b>Geometric module</b><span>Based on simple geometric figures, such as the triangle, the square or the hexagon, which act as a generating unit.</span></li>
+          <li><b>Mathematical module</b><span>The result of a numerical proportion or an arithmetic relation, like the golden ratio or Le Corbusier’s <strong>Modulor</strong>.</span></li>
         </ul>`],
 
-      redes: ['Modular grids', h => `
-        <p class="def">A <b>modular grid</b> is the structure of lines that sets where each module goes.</p>
+      redes: ['Structures and modular grids', h => `
+        <p class="def">A <b>structure</b> is the general arrangement of the components of an image. A <b>grid</b> is a particular kind of regular structure: it divides the plane into polygons (triangles, squares, hexagons…) that create fields where repeated motifs, called <b>modules</b>, are placed.</p>
         ${h.fig('redes4')}
         <ul class="cual">
-          <li><b>Orthogonal</b><span>Horizontal and vertical lines that form squares.</span></li>
-          <li><b>Diagonal</b><span>A square grid turned 45º: it forms rhombuses.</span></li>
-          <li><b>Triangular and hexagonal</b><span>Lines at 60º that form equilateral triangles; joining six triangles gives hexagons.</span></li>
-          <li><b>Radial</b><span>Concentric circles and radii coming out of a centre, like in a rose window.</span></li>
+          <li><b>Orthogonal</b><span>Made of horizontal and vertical lines that create a regular grid.</span></li>
+          <li><b>Diagonal</b><span>Based on oblique axes that add dynamism and visual tension.</span></li>
+          <li><b>Triangular or hexagonal</b><span>Derived from regular polygons; they allow a compact and stable arrangement.</span></li>
+          <li><b>Radial</b><span>Organised from a central point; they spread the elements concentrically or in a spiral.</span></li>
         </ul>
         <p>A grid is <b>open</b> if it can keep growing in every direction, and <b>closed</b> if it ends inside an outline (for example, a rose window).</p>
         ${h.fig('teselas')}
@@ -192,35 +197,40 @@
         ${h.player('redTriangular')}`],
 
       transformaciones: ['Geometric transformations', h => `
+        <p class="def">A <b>geometric transformation</b> is a rule that sets up a correspondence between the elements of two geometric shapes. <b>Isometric transformations or movements</b> keep the shape and size of the original figure, although its position and/or orientation may change. That is why the modules fit together.</p>
         ${h.fig('transf')}
         <ul class="cual">
-          <li><b>Translation</b><span>The shape moves along a <strong>vector</strong>, which has direction, sense and length. It does not turn.</span></li>
-          <li><b>Rotation</b><span>The shape turns around a <strong>centre of rotation</strong> by a set <strong>angle</strong>.</span></li>
-          <li><b>Line symmetry</b><span>The shape is reflected in a line, the <strong>axis</strong>, like in a mirror.</span></li>
-          <li><b>Point symmetry</b><span>The shape is reflected through a <strong>point</strong>. It is the same as a 180º rotation.</span></li>
+          <li><b>Translation</b><span>A straight-line movement along a <strong>vector</strong> that gives its direction, sense and magnitude. It keeps the orientation.</span></li>
+          <li><b>Rotation</b><span>A movement along a circular path around a fixed point called the <strong>centre</strong>, with a given <strong>amplitude</strong> and sense. It changes the orientation.</span></li>
+          <li><b>Point symmetry</b><span>It is a 180º rotation.</span></li>
+          <li><b>Line symmetry</b><span>Each point P corresponds to a point P′ aligned with it, on a perpendicular to the <strong>axis</strong> and at the same distance from it.</span></li>
         </ul>
-        <p>All four are <b>isometric</b>: the shape does not change its form or size, only its position. That is why the modules fit together.</p>
         <ul class="cards3 c2">
-          <li><b>Direct movements</b><span>The shape keeps its orientation: translation, rotation and point symmetry. An “F” still reads correctly.</span></li>
-          <li><b>Opposite movements</b><span>The shape ends up “back to front”, like in a mirror: line symmetry. The “F” appears reversed.</span></li>
+          <li><b>Direct movements</b><span>They keep the reading order of the points: translation, rotation and point symmetry. An “F” still reads correctly.</span></li>
+          <li><b>Opposite movements</b><span>They reverse the reading order after the transformation: line symmetry. The “F” appears reversed.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="mueveF"></div>
         <div class="mix-game d2-game" data-d2="queTransf"></div>`],
 
-      producto: ['Combining transformations', h => `
-        <p>If you apply two line symmetries one after the other, the result is a <b>direct</b> movement:</p>
-        <ul class="cards3 c2">
-          <li><b>Parallel axes</b><span>They equal a <strong>translation</strong>. The vector is twice the distance between the axes.</span></li>
-          <li><b>Crossing axes</b><span>They equal a <strong>rotation</strong> centred where the axes cross, by twice the angle between them.</span></li>
+      producto: ['Combining movements', h => `
+        <p>If you apply two movements one after the other, the result is another movement:</p>
+        <ul class="cards3">
+          <li><b>Two line symmetries with parallel axes</b><span>They equal a <strong>translation</strong>. The vector is twice the distance between the axes.</span></li>
+          <li><b>Two line symmetries with crossing axes</b><span>They equal a <strong>rotation</strong> centred where the axes cross, by twice the angle between them.</span></li>
+          <li><b>Two point symmetries</b><span>They equal a <strong>translation</strong>. The vector is twice the distance between the centres.</span></li>
         </ul>
         ${h.player('producto')}
         <p>In an Alhambra rose window you can count its <b>lines of symmetry</b> and its <b>order of rotation</b> (how many times it matches itself in one full turn).</p>
         <div class="mix-game d2-game" data-d2="roseton"></div>`],
 
       homotecia: ['Homothety: enlarging and reducing', h => `
+        <p class="def"><b>Isomorphic transformations</b> keep the shape of the figure (its angles) but not its size: the new measurements are proportional. The <b>homothety with centre O and ratio K</b> matches every point P with a corresponding point P′, aligned with P and O, such that OP′/OP = K.</p>
         ${h.fig('homotecia')}
-        <p class="def">In a <b>homothety</b> the shape is enlarged or reduced from a <b>centre</b>. Each point moves away from or towards the centre according to a <b>ratio</b> (k). If k is greater than 1, it gets bigger; if it is between 0 and 1, it gets smaller.</p>
-        <p class="ojo"><b>It is not isometric:</b> the shape keeps its form and angles but <b>changes size</b>. So it is no use for fitting identical pieces in tilework, but it is useful for drawing the same design at another scale.</p>`],
+        <ul class="cards3 c2">
+          <li><b>By the sign of K</b><span><strong>Positive K:</strong> direct homothety (P′ on the same side of O). <strong>Negative K:</strong> inverse homothety (on the opposite side).</span></li>
+          <li><b>By size</b><span><strong>|K| &lt; 1:</strong> reduction. <strong>|K| &gt; 1:</strong> enlargement. <strong>K = 1:</strong> identity. <strong>K = −1:</strong> point symmetry.</span></li>
+        </ul>
+        <p class="ojo"><b>It is not a movement:</b> it changes the size. So it is no use for fitting identical pieces in tilework, but it is useful for drawing the same design at another scale.</p>`],
 
       nazaries: ['The Nasrid trick: changing the shape without leaving gaps', h => `
         <p>The alarifes started from a polygon that fills the plane and <b>deformed</b> it: what they took away on one side they added on another. That way the piece still fits its neighbours.</p>
@@ -275,9 +285,9 @@
         repasa: t => `Revise first: ${t}.`, listo: 'All green! You are ready for the exam.' }
     },
     juegos: {
-      poligono: { titulo: 'Which polygon am I?', instr: 'Tap a shape and then the column where it goes.', cats: ['Regular and convex', 'Irregular and convex', 'Irregular and concave'],
-        items: [['Regular hexagon', 0], ['Regular pentagon', 0], ['Concave pentagon', 2], ['Irregular quadrilateral', 1], ['Rectangle', 1], ['Arrow (heptagon)', 2], ['Isosceles triangle', 1], ['Regular octagon', 0]],
-        ok: 'Well done!', ko: 'That is not its column. Look at the sides, the angles and whether it has a “dent”.', fin: 'All sorted! The rectangle has equal angles but not equal sides: that is why it is irregular.', reset: 'Again' },
+      poligono: { titulo: 'Which polygon am I?', instr: 'Tap a shape and then the column where it goes.', cats: ['Regular', 'Semi-regular', 'Irregular convex', 'Irregular concave'],
+        items: [['Regular hexagon', 0], ['Regular pentagon', 0], ['Concave pentagon', 3], ['Irregular quadrilateral', 2], ['Rectangle', 1], ['Arrow (heptagon)', 3], ['Isosceles triangle', 2], ['Regular octagon', 0], ['Rhombus', 1]],
+        ok: 'Well done!', ko: 'Not in that column. Check whether its sides are equal, its angles are equal and whether extending a side cuts the polygon.', fin: 'All sorted! The rectangle (equal angles) and the rhombus (equal sides) are semi-regular.', reset: 'Again' },
       cuadrilateros: { titulo: 'The quadrilateral tree', instr: 'Tap a quadrilateral and then its branch of the tree.', cats: ['Parallelograms', 'Trapeziums', 'Trapezoids'],
         items: [['Square', 0], ['Rectangle', 0], ['Rhombus', 0], ['Rhomboid', 0], ['Isosceles trapezium', 1], ['Right trapezium', 1], ['Scalene trapezium', 1], ['Trapezoid', 2]],
         ok: 'Well done!', ko: 'Count how many pairs of parallel sides it has.', fin: 'Tree complete! Two pairs of parallel sides: parallelogram. One: trapezium. None: trapezoid.', reset: 'Again' },
@@ -288,8 +298,8 @@
         siTesela: k => `✔ It fills the plane on its own: ${k} fit around each vertex.`, noTesela: '✘ On its own it does not fill the plane: it would leave gaps or overlap.',
         reto: 'Challenge: find the regular polygons that fill the plane on their own.', logrado: 'All three found!' },
       estrellas: { titulo: 'Star factory', instr: 'Choose how many points the circle has and the step you join them with.', puntos: 'Points', paso: 'Step',
-        convexo: n => `With step 1 you get the convex polygon with ${n} sides, not a star.`, estrella: (n, p) => `✔ ${n}-pointed star with step ${p}: it is drawn in a single line.`,
-        falso: (g, k) => `False star: you get ${g} overlapping polygons with ${k} sides, because the number of points and the step share a common divisor.` },
+        convexo: n => `With step 1 you get the convex regular polygon with ${n} sides.`, estrella: (n, p) => `✔ Star polygon of genus ${n} and species ${p}: it closes when it gets back to the start.`,
+        falso: (g, k) => `It is not a star polygon: it closes before getting back to the start, giving ${g} regular polygons with ${k} sides.` },
       redes: { titulo: 'Which grid is it?', instr: 'Tap a tilework and then the type of grid that organises it.', cats: ['Orthogonal', 'Diagonal', 'Triangular or hexagonal', 'Radial', 'Semi-regular'],
         items: [['Square grid', 0], ['Rhombuses at 45º', 1], ['Triangles', 2], ['Honeycomb', 2], ['Rose window', 3], ['Octagons and squares', 4]],
         ok: 'Well done!', ko: 'Look at the direction of the lines: horizontal and vertical, at 45º, at 60º or coming out of a centre?', fin: 'All the grids recognised!', reset: 'Again' },

@@ -261,80 +261,85 @@
         ${h.cuaderno('pega o dibuja un zócalo de la Alhambra y marca encima con color la estrella, la red y lo que se repite.')}`],
 
       clasificacion: ['Clasificación de los polígonos', h => `
-        <p class="def">Un <b>polígono</b> es una figura plana cerrada formada por segmentos rectos (los <b>lados</b>). Los puntos donde se unen son los <b>vértices</b>.</p>
+        <p class="def">Cuando una serie de rectas del mismo plano se cortan dos a dos se forma una <b>línea poligonal</b>. Un <b>polígono</b> es la porción del plano delimitada por una línea poligonal cerrada. Sus elementos son los <b>lados</b> y los <b>vértices</b>, y tiene <b>perímetro</b> y <b>área</b>.</p>
         <ul class="cards3">
-          <li><b>Regular o irregular</b><span><strong>Regular:</strong> todos los lados y todos los ángulos iguales. <strong>Irregular:</strong> no cumple las dos cosas a la vez.</span></li>
-          <li><b>Convexo o cóncavo</b><span><strong>Convexo:</strong> todos sus ángulos interiores miden menos de 180º. <strong>Cóncavo:</strong> tiene algún ángulo de más de 180º, como una «entrada».</span></li>
-          <li><b>Inscrito o circunscrito</b><span><strong>Inscrito:</strong> sus vértices están sobre una circunferencia. <strong>Circunscrito:</strong> sus lados son tangentes a una circunferencia que queda dentro.</span></li>
+          <li><b>Según su regularidad</b><span><strong>Regulares:</strong> lados y ángulos iguales. <strong>Semirregulares:</strong> equiláteros (lados iguales) o equiángulos (ángulos iguales). <strong>Irregulares:</strong> lados y ángulos distintos.</span></li>
+          <li><b>Según su relación con la circunferencia</b><span><strong>Inscritos:</strong> sus vértices están sobre la circunferencia. <strong>Circunscritos:</strong> sus lados son tangentes a la circunferencia.</span></li>
+          <li><b>Según su concavidad o convexidad</b><span><strong>Convexos:</strong> al prolongar sus lados, no cortan al polígono. <strong>Cóncavos:</strong> al prolongar algún lado, sí lo corta. También hay polígonos cruzados y estrellados.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="poligono"></div>
         <h4>Triángulos</h4>
+        <p>Un <b>triángulo</b> es un polígono de tres lados. Sus ángulos interiores suman 180º, su perímetro es a + b + c y su área, base × altura ÷ 2.</p>
         <ul class="cards3 c2">
           <li><b>Según sus lados</b><span><strong>Equilátero:</strong> tres lados iguales. <strong>Isósceles:</strong> dos lados iguales. <strong>Escaleno:</strong> tres lados distintos.</span></li>
-          <li><b>Según sus ángulos</b><span><strong>Acutángulo:</strong> tres ángulos agudos. <strong>Rectángulo:</strong> un ángulo recto. <strong>Obtusángulo:</strong> un ángulo obtuso.</span></li>
+          <li><b>Según sus ángulos</b><span><strong>Rectángulo:</strong> un ángulo de 90º. <strong>Acutángulo:</strong> tres ángulos agudos. <strong>Obtusángulo:</strong> un ángulo de más de 90º.</span></li>
         </ul>
-        <p class="ojo"><b>Ojo:</b> los ángulos de un triángulo suman siempre 180º. Por eso un triángulo no puede tener dos ángulos rectos, y el equilátero solo puede ser acutángulo.</p>
+        <p class="ojo"><b>Ojo:</b> como los ángulos suman 180º, un triángulo no puede tener dos ángulos rectos, y el equilátero solo puede ser acutángulo.</p>
         <div class="mix-game d2-game" data-d2="triangulos"></div>
         <h4>Cuadriláteros</h4>
+        <p>Un <b>cuadrilátero</b> es un polígono de cuatro lados. Sus vértices se nombran con letras mayúsculas en sentido antihorario y sus ángulos interiores suman 360º. La <b>diagonal</b> es el segmento que une dos vértices no consecutivos y divide el cuadrilátero en dos triángulos.</p>
         <ul class="cards3 c2">
-          <li><b>Paralelogramos</b><span>Lados opuestos paralelos dos a dos: <strong>cuadrado</strong> (lados y ángulos iguales), <strong>rectángulo</strong> (ángulos rectos), <strong>rombo</strong> (lados iguales) y <strong>romboide</strong> (ni lo uno ni lo otro).</span></li>
-          <li><b>No paralelogramos</b><span><strong>Trapecio:</strong> solo dos lados paralelos (rectángulo, isósceles o escaleno). <strong>Trapezoide:</strong> ningún lado paralelo.</span></li>
+          <li><b>Paralelogramos</b><span>Lados paralelos dos a dos: <strong>cuadrado</strong>, <strong>rectángulo</strong>, <strong>rombo</strong> y <strong>romboide</strong>.</span></li>
+          <li><b>No paralelogramos</b><span>Sus lados no son paralelos dos a dos. <strong>Trapecios</strong> (dos lados paralelos): rectángulo, isósceles y escaleno. <strong>Trapezoides</strong> (ningún lado paralelo): rectángulo, bisósceles y escaleno.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="cuadrilateros"></div>
         ${h.cuaderno('haz una página de clasificación: croquis a mano alzada de los triángulos (por lados y por ángulos) y de los cuadriláteros, cada uno con su nombre.')}`],
 
       elementos: ['Elementos del polígono regular', h => `
+        <p class="def">Un <b>polígono regular</b> es aquel que tiene todos sus lados iguales y todos sus ángulos iguales. Además de vértices, lados y diagonales, tiene estos elementos:</p>
         ${h.fig('elementos')}
         <ul class="cual">
-          <li><b>Centro</b><span>El punto que está a la misma distancia de todos los vértices.</span></li>
-          <li><b>Radio</b><span>Segmento del centro a un vértice. Es el radio de la circunferencia circunscrita.</span></li>
-          <li><b>Apotema</b><span>Segmento del centro al punto medio de un lado. Es perpendicular a ese lado.</span></li>
-          <li><b>Ángulo central</b><span>El que forman dos radios seguidos: 360º ÷ número de lados.</span></li>
-          <li><b>Ángulo interior</b><span>El que forman dos lados seguidos: 180º − ángulo central.</span></li>
+          <li><b>Circunferencias</b><span>La <strong>circunscrita</strong> pasa por todos los vértices; la <strong>inscrita</strong> es tangente a todos los lados.</span></li>
+          <li><b>Centro</b><span>Centro común de las dos circunferencias.</span></li>
+          <li><b>Radio</b><span>Segmento del centro a un vértice.</span></li>
+          <li><b>Apotema</b><span>Segmento del centro al punto medio de un lado. Es el radio de la circunferencia inscrita.</span></li>
+          <li><b>Ángulo central</b><span>Ángulo entre dos radios; su valor es 360º / nº de lados.</span></li>
+          <li><b>Ángulo interior</b><span>Ángulo entre dos lados consecutivos; es el suplementario del central.</span></li>
+          <li><b>Ángulo exterior</b><span>Ángulo adyacente al interior al prolongar un lado; es igual al central.</span></li>
+          <li><b>Coeficiente L/R</b><span>Cociente del lado entre el radio: mayor que 1 si tiene menos de 6 lados, igual a 1 en el hexágono y menor que 1 si tiene más de 6.</span></li>
         </ul>
-        <p><b>Perímetro</b> = lado × número de lados. <b>Área</b> = perímetro × apotema ÷ 2.</p>
+        <p><b>Perímetro</b> = longitud del lado × número de lados. <b>Área</b> = perímetro × apotema / 2. <b>Ángulo interior</b>: α = 180º · (n − 2) / n.</p>
         <p class="tip"><b>Para la Alhambra:</b> un polígono regular llena el plano él solo si su ángulo interior cabe un número exacto de veces en 360º. Pruébalo en la calculadora.</p>
         <div class="mix-game d2-game" data-d2="angulos"></div>`],
 
       poligonos: ['Construir polígonos regulares', h => `
-        <p>Hay dos formas de empezar: <b>inscrito</b> en una circunferencia (conoces el radio) o <b>dado el lado</b> (conoces la medida de un lado). Recuerda de la unidad 1: ya sabes construir el triángulo, el cuadrado, el pentágono y el hexágono.</p>
+        <p>Un polígono regular se puede construir <b>conocido el radio</b> (inscrito en la circunferencia), <b>conocido el lado</b> o conocidos otros datos. Recuerda de la unidad 1: ya sabes construir el triángulo, el cuadrado, el pentágono y el hexágono.</p>
         ${h.player('octogono')}
         ${h.player('octogonoLado')}
         ${h.player('dodecagono')}`],
 
       estrellados: ['Polígonos estrellados', h => `
-        <p class="def">Un <b>polígono estrellado</b> se obtiene dividiendo la circunferencia en partes iguales y uniendo los puntos <b>saltando</b> siempre el mismo número. Ese salto se llama <b>paso</b>.</p>
+        <p class="def">Los <b>polígonos estrellados</b> son polígonos regulares con forma de estrella, obtenidos al unir de dos en dos, de tres en tres… los vértices de un polígono regular convexo. Se empieza por un vértice cualquiera y se cierra al llegar de nuevo al origen.</p>
         <ul class="cual">
-          <li><b>Paso</b><span>De cuántos en cuántos puntos se une. Con 8 puntos y paso 3 sale la estrella de ocho de la Alhambra.</span></li>
-          <li><b>Núcleo</b><span>El polígono que queda en el centro de la estrella, rodeado por las puntas.</span></li>
-          <li><b>Vueltas</b><span>Las veces que el trazo rodea el centro antes de cerrarse.</span></li>
-          <li><b>Falso estrellado</b><span>Si el número de puntos y el paso tienen un divisor común, no sale una estrella de un solo trazo, sino varios polígonos superpuestos. Ejemplo: 6 puntos con paso 2 dan dos triángulos (hexagrama).</span></li>
+          <li><b>Paso</b><span>Número de divisiones de la circunferencia que abarca un lado del polígono estrellado.</span></li>
+          <li><b>Género</b><span>Número de cuerdas de la circunferencia que forman el polígono estrellado.</span></li>
+          <li><b>Especie</b><span>Número de vueltas necesarias para cerrar el polígono.</span></li>
+          <li><b>Núcleo</b><span>Polígono que surge dentro del polígono estrellado.</span></li>
+          <li><b>Nodo</b><span>Nombre con el que se conocen los vértices del polígono estrellado.</span></li>
         </ul>
+        <p>La estrella de ocho de la Alhambra une 8 puntos de 3 en 3: es de 8º género y 3ª especie.</p>
+        <p class="ojo"><b>Ojo:</b> si se cierra un polígono antes de volver al origen, no es un polígono estrellado, sino varios polígonos regulares. Por ejemplo, 6 puntos unidos de 2 en 2 dan dos triángulos.</p>
         ${h.player('estrella8')}
         ${h.player('estrella12')}
         <div class="mix-game d2-game" data-d2="estrellas"></div>`],
 
       modulos: ['Módulo, submódulo y supermódulo', h => `
-        <ul class="cual">
-          <li><b>Módulo</b><span>La forma básica que se repite (en un alicatado, una estrella o una pieza).</span></li>
-          <li><b>Submódulo</b><span>Las partes más pequeñas en que se divide un módulo.</span></li>
-          <li><b>Supermódulo</b><span>Un grupo de módulos que, juntos, forman una unidad mayor que también se repite.</span></li>
-        </ul>
+        <p class="def">El <b>módulo</b> es una unidad de medida que sirve de referencia para organizar y relacionar las diferentes partes de una forma o de una composición. Puede descomponerse en <b>submódulos</b> o integrarse en <b>supermódulos</b>.</p>
         <ul class="cards3 c2">
-          <li><b>Módulos naturales</b><span>Se repiten en la naturaleza: el panal de las abejas, las escamas, los cristales.</span></li>
-          <li><b>Módulos construidos</b><span>Los hace el ser humano: ladrillos, azulejos, baldosas.</span></li>
-          <li><b>Módulos geométricos</b><span>Figuras geométricas: polígonos, estrellas, piezas nazaríes.</span></li>
-          <li><b>Módulos matemáticos</b><span>Medidas que se repiten en proporción, como el <strong>Modulor</strong> de Le Corbusier, basado en el cuerpo humano.</span></li>
+          <li><b>Módulo natural</b><span>Extraído de un elemento del propio objeto representado (la cabeza en la anatomía, la hoja en la botánica).</span></li>
+          <li><b>Módulo constructivo</b><span>Derivado de la técnica de construcción o de la materialidad (el ladrillo, la baldosa, el bloque).</span></li>
+          <li><b>Módulo geométrico</b><span>Basado en figuras geométricas simples, como el triángulo, el cuadrado o el hexágono, que sirven como unidad generadora.</span></li>
+          <li><b>Módulo matemático</b><span>Resultado de una proporción numérica o una relación aritmética, como la proporción áurea o el <strong>Modulor</strong> de Le Corbusier.</span></li>
         </ul>`],
 
-      redes: ['Redes modulares', h => `
-        <p class="def">Una <b>red modular</b> es la estructura de líneas que ordena dónde va cada módulo.</p>
+      redes: ['Estructuras y redes modulares', h => `
+        <p class="def">Una <b>estructura</b> es la disposición general de los componentes de una imagen. Una <b>red</b> es un caso particular de estructura regular: consiste en la división del plano mediante polígonos (triángulos, cuadrados, hexágonos…) que generan campos sobre los cuales se insertan motivos repetidos, llamados <b>módulos</b>.</p>
         ${h.fig('redes4')}
         <ul class="cual">
-          <li><b>Ortogonal</b><span>Líneas horizontales y verticales que forman cuadrados.</span></li>
-          <li><b>Diagonal</b><span>Una red cuadrada girada 45º: forma rombos.</span></li>
-          <li><b>Triangular y hexagonal</b><span>Líneas a 60º que forman triángulos equiláteros; uniendo seis triángulos salen hexágonos.</span></li>
-          <li><b>Radial</b><span>Circunferencias concéntricas y radios que salen de un centro, como en un rosetón.</span></li>
+          <li><b>Ortogonales</b><span>Formadas por líneas horizontales y verticales que crean una retícula regular.</span></li>
+          <li><b>Diagonales</b><span>Basadas en ejes oblicuos que aportan dinamismo y tensión visual.</span></li>
+          <li><b>Triangulares o hexagonales</b><span>Derivadas de polígonos regulares; permiten una organización compacta y estable.</span></li>
+          <li><b>Radiales</b><span>Organizadas a partir de un punto central; distribuyen los elementos de manera concéntrica o en espiral.</span></li>
         </ul>
         <p>Una red es <b>abierta</b> si puede seguir creciendo en todas direcciones, y <b>cerrada</b> si termina dentro de un contorno (por ejemplo, un rosetón).</p>
         ${h.fig('teselas')}
@@ -344,35 +349,40 @@
         ${h.player('redTriangular')}`],
 
       transformaciones: ['Las transformaciones geométricas', h => `
+        <p class="def">Una <b>transformación geométrica</b> es una ley que establece una correspondencia entre los elementos de dos formas geométricas. Las <b>transformaciones isométricas o movimientos</b> conservan la forma y el tamaño de la figura original, aunque puedan variar su posición y/u orientación. Por eso los módulos encajan.</p>
         ${h.fig('transf')}
         <ul class="cual">
-          <li><b>Traslación</b><span>La figura se desplaza según un <strong>vector</strong>, que tiene dirección, sentido y longitud. No gira.</span></li>
-          <li><b>Giro</b><span>La figura gira alrededor de un <strong>centro de giro</strong> un <strong>ángulo</strong> determinado.</span></li>
-          <li><b>Simetría axial</b><span>La figura se refleja respecto a una recta, el <strong>eje</strong>, como en un espejo.</span></li>
-          <li><b>Simetría central</b><span>La figura se refleja respecto a un <strong>punto</strong>. Es lo mismo que un giro de 180º.</span></li>
+          <li><b>Traslación</b><span>Movimiento de desplazamiento rectilíneo según un <strong>vector</strong> que indica su dirección, sentido y magnitud. Mantiene la orientación.</span></li>
+          <li><b>Giro</b><span>Movimiento de trayectoria circular que se realiza alrededor de un punto fijo llamado <strong>centro</strong>, con una determinada <strong>amplitud</strong> y sentido. Varía la orientación.</span></li>
+          <li><b>Simetría central</b><span>Es un giro de 180º.</span></li>
+          <li><b>Simetría axial</b><span>A cada punto P le corresponde un punto P′ alineado con él, sobre una perpendicular al <strong>eje</strong> y a la misma distancia de este.</span></li>
         </ul>
-        <p>Las cuatro son <b>isométricas</b>: la figura no cambia de forma ni de tamaño, solo de posición. Por eso los módulos encajan.</p>
         <ul class="cards3 c2">
-          <li><b>Movimientos directos</b><span>La figura conserva su sentido: traslación, giro y simetría central. Una «F» sigue leyéndose bien.</span></li>
-          <li><b>Movimientos inversos</b><span>La figura queda «del revés», como en un espejo: la simetría axial. La «F» aparece invertida.</span></li>
+          <li><b>Directos o acordes</b><span>Mantienen el sentido de lectura de sus puntos: traslación, giro y simetría central. Una «F» sigue leyéndose bien.</span></li>
+          <li><b>Inversos o discordes</b><span>Invierten el sentido de lectura tras la transformación: la simetría axial. La «F» aparece invertida.</span></li>
         </ul>
         <div class="mix-game d2-game" data-d2="mueveF"></div>
         <div class="mix-game d2-game" data-d2="queTransf"></div>`],
 
-      producto: ['Combinar transformaciones', h => `
-        <p>Si aplicas dos simetrías axiales seguidas, el resultado es un movimiento <b>directo</b>:</p>
-        <ul class="cards3 c2">
-          <li><b>Ejes paralelos</b><span>Equivalen a una <strong>traslación</strong>. El vector mide el doble de la distancia entre los ejes.</span></li>
-          <li><b>Ejes que se cortan</b><span>Equivalen a un <strong>giro</strong> con centro en el punto de corte y el doble del ángulo que forman los ejes.</span></li>
+      producto: ['Producto de movimientos', h => `
+        <p>Si aplicas dos movimientos seguidos, el resultado es otro movimiento:</p>
+        <ul class="cards3">
+          <li><b>Dos simetrías axiales de ejes paralelos</b><span>Equivalen a una <strong>traslación</strong>. El vector mide el doble de la distancia entre los ejes.</span></li>
+          <li><b>Dos simetrías axiales de ejes que se cortan</b><span>Equivalen a un <strong>giro</strong> con centro en el punto de corte y el doble del ángulo que forman los ejes.</span></li>
+          <li><b>Dos simetrías centrales</b><span>Equivalen a una <strong>traslación</strong>. El vector mide el doble de la distancia entre los centros.</span></li>
         </ul>
         ${h.player('producto')}
         <p>En un rosetón de la Alhambra puedes contar sus <b>ejes de simetría</b> y su <b>orden de giro</b> (cuántas veces coincide consigo mismo al dar una vuelta completa).</p>
         <div class="mix-game d2-game" data-d2="roseton"></div>`],
 
       homotecia: ['La homotecia: ampliar y reducir', h => `
+        <p class="def">Las <b>transformaciones isomórficas</b> conservan la forma de la figura (sus ángulos), pero no el tamaño: las nuevas medidas son proporcionales. La <b>homotecia de centro O y razón K</b> hace corresponder a todo punto P un punto homólogo P′, alineado con P y con O, tal que OP′/OP = K.</p>
         ${h.fig('homotecia')}
-        <p class="def">En una <b>homotecia</b> la figura se amplía o se reduce desde un <b>centro</b>. Cada punto se aleja o se acerca al centro según una <b>razón</b> (k). Si k es mayor que 1, se amplía; si está entre 0 y 1, se reduce.</p>
-        <p class="ojo"><b>No es isométrica:</b> la figura conserva la forma y los ángulos, pero <b>cambia de tamaño</b>. Por eso no sirve para encajar piezas iguales en un alicatado, pero sí para dibujar el mismo diseño a otra escala.</p>`],
+        <ul class="cards3 c2">
+          <li><b>Según el signo de K</b><span><strong>K positiva:</strong> homotecia directa (P′ al mismo lado de O). <strong>K negativa:</strong> homotecia inversa (al lado contrario).</span></li>
+          <li><b>Según el tamaño</b><span><strong>|K| &lt; 1:</strong> reducción. <strong>|K| &gt; 1:</strong> ampliación. <strong>K = 1:</strong> identidad. <strong>K = −1:</strong> simetría central.</span></li>
+        </ul>
+        <p class="ojo"><b>No es un movimiento:</b> cambia el tamaño. Por eso no sirve para encajar piezas iguales en un alicatado, pero sí para dibujar el mismo diseño a otra escala.</p>`],
 
       nazaries: ['El truco nazarí: deformar sin dejar huecos', h => `
         <p>Los alarifes partían de un polígono que llena el plano y lo <b>deformaban</b>: lo que quitaban por un lado lo añadían por otro. Así la pieza sigue encajando con sus vecinas.</p>
@@ -430,9 +440,9 @@
         repasa: t => `Repasa primero: ${t}.`, listo: '¡Todo en verde! Estás listo para el examen.' }
     },
     juegos: {
-      poligono: { titulo: '¿Qué polígono soy?', instr: 'Pulsa una figura y después la columna donde va.', cats: ['Regular y convexo', 'Irregular y convexo', 'Irregular y cóncavo'],
-        items: [['Hexágono regular', 0], ['Pentágono regular', 0], ['Pentágono cóncavo', 2], ['Cuadrilátero irregular', 1], ['Rectángulo', 1], ['Flecha (heptágono)', 2], ['Triángulo isósceles', 1], ['Octógono regular', 0]],
-        ok: '¡Bien!', ko: 'Esa no es su columna. Fíjate en los lados, los ángulos y si tiene alguna «entrada».', fin: '¡Todas clasificadas! El rectángulo tiene los ángulos iguales, pero no los lados: por eso es irregular.', reset: 'Otra vez' },
+      poligono: { titulo: '¿Qué polígono soy?', instr: 'Pulsa una figura y después la columna donde va.', cats: ['Regular', 'Semirregular', 'Irregular convexo', 'Irregular cóncavo'],
+        items: [['Hexágono regular', 0], ['Pentágono regular', 0], ['Pentágono cóncavo', 3], ['Cuadrilátero irregular', 2], ['Rectángulo', 1], ['Flecha (heptágono)', 3], ['Triángulo isósceles', 2], ['Octógono regular', 0], ['Rombo', 1]],
+        ok: '¡Bien!', ko: 'Esa no es su columna. Fíjate en si tiene los lados iguales, los ángulos iguales y si al prolongar un lado corta al polígono.', fin: '¡Todos clasificados! El rectángulo (ángulos iguales) y el rombo (lados iguales) son semirregulares.', reset: 'Otra vez' },
       cuadrilateros: { titulo: 'El árbol de los cuadriláteros', instr: 'Pulsa un cuadrilátero y después su rama del árbol.', cats: ['Paralelogramos', 'Trapecios', 'Trapezoides'],
         items: [['Cuadrado', 0], ['Rectángulo', 0], ['Rombo', 0], ['Romboide', 0], ['Trapecio isósceles', 1], ['Trapecio rectángulo', 1], ['Trapecio escaleno', 1], ['Trapezoide', 2]],
         ok: '¡Bien!', ko: 'Cuenta cuántas parejas de lados paralelos tiene.', fin: '¡Árbol completo! Dos parejas de lados paralelos: paralelogramo. Una: trapecio. Ninguna: trapezoide.', reset: 'Otra vez' },
@@ -443,8 +453,8 @@
         siTesela: k => `✔ Llena el plano él solo: caben ${k} alrededor de cada vértice.`, noTesela: '✘ Solo, no llena el plano: dejaría huecos o se montaría.',
         reto: 'Reto: encuentra los polígonos regulares que llenan el plano solos.', logrado: '¡Los tres encontrados!' },
       estrellas: { titulo: 'Fábrica de estrellas', instr: 'Elige cuántos puntos tiene la circunferencia y el paso con que los unes.', puntos: 'Puntos', paso: 'Paso',
-        convexo: n => `Con paso 1 sale el polígono convexo de ${n} lados, no una estrella.`, estrella: (n, p) => `✔ Estrella de ${n} puntas con paso ${p}: se dibuja de un solo trazo.`,
-        falso: (g, k) => `Falso estrellado: salen ${g} polígonos de ${k} lados superpuestos, porque el número de puntos y el paso tienen un divisor común.` },
+        convexo: n => `Con paso 1 sale el polígono regular convexo de ${n} lados.`, estrella: (n, p) => `✔ Polígono estrellado de ${n}º género y ${p}ª especie: se cierra al volver al origen.`,
+        falso: (g, k) => `No es un polígono estrellado: se cierra antes de volver al origen y salen ${g} polígonos regulares de ${k} lados.` },
       redes: { titulo: '¿Qué red es?', instr: 'Pulsa un alicatado y después el tipo de red que lo ordena.', cats: ['Ortogonal', 'Diagonal', 'Triangular o hexagonal', 'Radial', 'Semirregular'],
         items: [['Cuadrícula', 0], ['Rombos a 45º', 1], ['Triángulos', 2], ['Panal', 2], ['Rosetón', 3], ['Octógonos y cuadrados', 4]],
         ok: '¡Bien!', ko: 'Mira la dirección de las líneas: ¿horizontales y verticales, a 45º, a 60º o saliendo de un centro?', fin: '¡Todas las redes reconocidas!', reset: 'Otra vez' },
@@ -626,7 +636,7 @@
     const conc = [[15, 20], [85, 20], [85, 85], [50, 55], [15, 85]];
     const irrConv = [[20, 30], [80, 15], [90, 70], [35, 88]];
     const flecha = [[10, 40], [60, 40], [60, 20], [92, 52], [60, 84], [60, 64], [10, 64]];
-    const dib = [fpoly(reg(6)), fpoly(reg(5)), fpoly(conc, '#ff5ad8'), fpoly(irrConv, '#d6ff3a'), fpoly([[10, 30], [90, 30], [90, 72], [10, 72]], '#d6ff3a'), fpoly(flecha, '#ff5ad8'), fpoly([[15, 80], [50, 15], [85, 80]], '#d6ff3a'), fpoly(reg(8))].map(x => mini(x, 72));
+    const dib = [fpoly(reg(6)), fpoly(reg(5)), fpoly(conc, '#ff5ad8'), fpoly(irrConv, '#d6ff3a'), fpoly([[10, 30], [90, 30], [90, 72], [10, 72]], '#d6ff3a'), fpoly(flecha, '#ff5ad8'), fpoly([[15, 80], [50, 15], [85, 80]], '#d6ff3a'), fpoly(reg(8)), fpoly([[50, 8], [80, 52], [50, 96], [20, 52]], '#d6ff3a')].map(x => mini(x, 72));
     clasificar(box, D, dib);
   }
   /* 2 · El árbol de los cuadriláteros */
