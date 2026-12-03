@@ -17,6 +17,33 @@
     </svg>`;
   }
 
+  /* Obras citadas en la teoría: imágenes de dominio público y enlaces a obras con derechos */
+  const OBRAS = [
+    ['durero-rinoceronte', 'Durero', 'Rinoceronte', '1515', 'Xilografía', 'National Gallery of Art, Washington', 'https://www.nga.gov/artworks/47903-rhinoceros'],
+    ['mantegna-dioses-marinos', 'Mantegna', 'Batalla de los dioses marinos (mitad izquierda)', 'antes de 1481', 'Grabado a buril', 'National Gallery of Art, Washington', 'https://www.nga.gov/artworks/11594-battle-sea-gods-left-half'],
+    ['rembrandt-tres-cruces', 'Rembrandt', 'Las tres cruces (detalle)', '1653', 'Punta seca', 'Rijksmuseum, Ámsterdam', 'https://www.rijksmuseum.nl/en/collection/RP-P-OB-616'],
+    ['piranesi-puente-levadizo', 'Piranesi', 'El puente levadizo, lámina VII de las Cárceles', '1761', 'Aguafuerte', 'National Gallery of Art, Washington', 'https://www.nga.gov/artworks/9788-drawbridge'],
+    ['goya-capricho-43', 'Goya', 'El sueño de la razón produce monstruos (Caprichos, 43)', '1799', 'Aguafuerte y aguatinta', 'The Metropolitan Museum of Art, Nueva York', 'https://www.metmuseum.org/art/collection/search/338473'],
+    ['toulouse-lautrec-la-goulue', 'Toulouse-Lautrec', 'Moulin Rouge: La Goulue', '1891', 'Litografía a color', 'Art Institute of Chicago', 'https://www.artic.edu/artworks/82287/moulin-rouge-la-goulue']
+  ];
+  const ENLACES_OBRAS = [
+    ['Picasso', 'Mujer con sombrero de pompones y blusa estampada', '1962', 'Linóleo a plancha perdida', 'The Metropolitan Museum of Art', 'https://www.metmuseum.org/art/collection/search/360174'],
+    ['Picasso', 'Busto de Jacqueline con el pelo suelto', '1962', 'Linóleo', 'Museu Picasso de Barcelona', 'https://museupicassobcn.cat/index.php/en/collection/artwork/bust-jacqueline-soft-hair'],
+    ['Picasso', 'Busto de mujer con sombrero', '1962', 'Linóleo', 'Museo de Bellas Artes de Budapest', 'https://mfab.hu/artworks/23125'],
+    ['Matisse', 'Teeny', '1938', 'Linóleo', 'Nelson-Atkins Museum of Art', 'https://art.nelson-atkins.org/objects/1448/teeny'],
+    ['Matisse', 'Mujer con el pulgar en los labios', '1938', 'Linóleo', 'MoMA, Nueva York', 'https://www.moma.org/collection/works/72506'],
+    ['Miró', 'Barcelona, XXIII', '1944', 'Litografía', 'MoMA, Nueva York', 'https://www.moma.org/collection/works/62513'],
+    ['Miró', 'Serie Barcelona, lámina 32', '1944', 'Litografía', 'Art Institute of Chicago', 'https://www.artic.edu/artworks/10187/untitled-plate-32-from-the-barcelona-series']
+  ];
+  function figObras(L) {
+    const fichas = OBRAS.map(([img, aut, tit, an, tec, mus, url]) => `<figure class="obra">
+      <a href="${url}" target="_blank" rel="noopener"><img src="img/pepa2/${img}.jpg" alt="${aut}, ${L(tit)}" loading="lazy"></a>
+      <figcaption><b>${aut}</b> · <i>${L(tit)}</i>, ${L(an)}<br>${L(tec)}<br><small>${mus} · ${L('Dominio público')}</small></figcaption></figure>`).join('');
+    const enl = ENLACES_OBRAS.map(([aut, tit, an, tec, mus, url]) => `<li><a href="${url}" target="_blank" rel="noopener"><b>${aut}</b> · <i>${L(tit)}</i> (${an}). ${L(tec)}. ${mus} ↗</a></li>`).join('');
+    return `<div class="obras">${fichas}</div>
+      <div class="obras-enl"><p><b>${L('Picasso, Matisse y Miró: míralas en el museo')}</b><br><small>${L('Sus obras tienen derechos de autor, por eso no se reproducen aquí. Pulsa para verlas en la web de cada museo.')}</small></p><ul>${enl}</ul></div>`;
+  }
+
   /* Procedimientos: directo, aditivo y sustractivo vistos de perfil */
   function figProced(L) {
     const caja = (x, t, dib) => `<g transform="translate(${x} 0)"><rect x="0" y="0" width="200" height="130" fill="#17151c" stroke="#5c5866"/>${dib}
@@ -74,6 +101,7 @@
           <li><b>Picasso (s. XX)</b><span>Nacido en <strong>Málaga</strong>. Linóleo a <strong>plancha perdida</strong>: talla y estampa la misma plancha color a color.</span></li>
           <li><b>Miró (s. XX)</b><span>Barcelona. Estampas de manchas, signos y colores planos, casi como un juego.</span></li>
         </ul>
+        ${h.fig('obras')}
         ${h.cuaderno('pega o dibuja una pequeña versión de la obra que te toque y anota autor, siglo, técnica y lo que más te llama la atención.')}`],
 
       hoy: ['Estampar hoy: está por todas partes', h => `
@@ -135,7 +163,7 @@
           <li><b>Sustractivo</b><span>Quitas o hundes material: xilografía, linóleo, aguafuerte y la <strong>punta seca</strong>.</span></li>
         </ul>
         <h3 class="sub">Tu plancha de punta seca sobre tetrabrik</h3>
-        <p>En la <b>punta seca</b> se raya la plancha con una punta. La tinta se queda <b>dentro de los surcos</b> y sale al papel con la presión: es un grabado <b>en hueco</b>.</p>
+        <p>En la <b>punta seca</b> se raya la plancha con una punta. La tinta se queda <b>dentro de los surcos</b> y sale al papel con la presión: es un grabado <b>en hueco</b>. Rembrandt la usó en <i>Las tres cruces</i> (1653), que puedes ver en el día 1.</p>
         <ol class="pasos3"><li><b>Raya</b>Pasa el boceto a la cara plateada y raya las líneas con el punzón. Si levantas trozos de la capa plateada, saldrán manchas oscuras.</li><li><b>Entinta</b>Extiende óleo negro con una tarjeta y frota para que entre en los surcos.</li><li><b>Limpia</b>Quita el óleo de la superficie con papel de periódico: la tinta se queda solo en los surcos.</li></ol>
         <p class="ojo"><b>Al revés que el relieve:</b> en la punta seca lo que rayas sale negro y la superficie limpia sale blanca.</p>
         <p class="ojo"><b>Seguridad e higiene:</b> raya siempre con el punzón hacia fuera de la mano que sujeta la plancha. Usa guantes con el óleo y no uses disolventes.</p>`],
@@ -292,6 +320,12 @@
 .fig-est .es-n{font-family:var(--pixel);font-size:12px;fill:var(--fluor)}
 .fig-est .es-t{font-family:var(--marker);font-size:20px;fill:var(--c)}
 .fig-est .es-s{font-size:13px;opacity:.85}
+.obras{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin:16px 0}
+.obra{margin:0;background:#17151c;border:1px solid #3a3742;padding:8px;display:flex;flex-direction:column;gap:6px}
+.obra img{width:100%;height:190px;object-fit:contain;background:#f3efe6;display:block}
+.obra figcaption{font-size:13px;line-height:1.4}.obra small{opacity:.7}
+.obras-enl{border-left:3px solid var(--fluor);padding:4px 12px;margin:12px 0}
+.obras-enl ul{margin:6px 0;padding-inline-start:18px}.obras-enl li{font-size:14px;margin:4px 0}.obras-enl a{color:inherit}
 .fig-est .es-l{font-family:var(--body);font-weight:900;font-size:26px;fill:#3a3742}
 `;
     document.head.appendChild(st);
@@ -338,6 +372,6 @@
       ]
     },
     ACT_IL: [['IL 1.1.1', 'IL 1.1.2', 'IL 1.2.1'], ['IL 2.1.1', 'IL 2.1.2', 'IL 1.2.2'], ['IL 2.2.1', 'IL 2.2.2', 'IL 2.2.3', 'IL 2.2.4', 'IL 4.2.1', 'IL 4.2.2', 'IL 4.2.3']],
-    figs: { estampa: figEstampa, proced: figProced }
+    figs: { estampa: figEstampa, proced: figProced, obras: figObras }
   });
 })();

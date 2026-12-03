@@ -3,6 +3,37 @@
   window.PEPA2N2 = window.PEPA2N2 || {};
   window.PEPA2N2.fr = {
     t: {
+      'Rinoceronte': 'Rhinocéros',
+      'Batalla de los dioses marinos (mitad izquierda)': 'Combat des dieux marins (moitié gauche)',
+      'Las tres cruces (detalle)': 'Les Trois Croix (détail)',
+      'El puente levadizo, lámina VII de las Cárceles': 'Le Pont-levis, planche VII des Prisons',
+      'El sueño de la razón produce monstruos (Caprichos, 43)': 'Le sommeil de la raison engendre des monstres (Caprices, 43)',
+      'Moulin Rouge: La Goulue': 'Moulin Rouge : La Goulue',
+      'antes de 1481': 'avant 1481',
+      '1515': '1515',
+      '1653': '1653',
+      '1761': '1761',
+      '1799': '1799',
+      '1891': '1891',
+      'Xilografía': 'Gravure sur bois',
+      'Grabado a buril': 'Gravure au burin',
+      'Punta seca': 'Pointe sèche',
+      'Aguafuerte': 'Eau-forte',
+      'Aguafuerte y aguatinta': 'Eau-forte et aquatinte',
+      'Litografía a color': 'Lithographie en couleurs',
+      'Dominio público': 'Domaine public',
+      'Mujer con sombrero de pompones y blusa estampada': 'Femme au chapeau à pompons et au corsage imprimé',
+      'Linóleo a plancha perdida': 'Linogravure à plaque perdue',
+      'Busto de Jacqueline con el pelo suelto': 'Buste de Jacqueline aux cheveux flous',
+      'Linóleo': 'Linogravure',
+      'Busto de mujer con sombrero': 'Buste de femme au chapeau',
+      'Teeny': 'Teeny',
+      'Mujer con el pulgar en los labios': 'Femme le pouce sur les lèvres',
+      'Barcelona, XXIII': 'Barcelona, XXIII',
+      'Litografía': 'Lithographie',
+      'Serie Barcelona, lámina 32': 'Série Barcelona, planche 32',
+      'Picasso, Matisse y Miró: míralas en el museo': 'Picasso, Matisse et Miró : à voir au musée',
+      'Sus obras tienen derechos de autor, por eso no se reproducen aquí. Pulsa para verlas en la web de cada museo.': 'Leurs œuvres sont protégées par le droit d’auteur, elles ne sont donc pas reproduites ici. Clique pour les voir sur le site de chaque musée.',
       'HOLA': 'JOIE', 'Matriz': 'Matrice', 'Dibujo en espejo': 'Dessin en miroir', 'Entintar': 'Encrer', 'Capa fina': 'Couche fine',
       'Presionar': 'Presser', 'Rodillo o cuchara': 'Rouleau ou cuillère', 'Estampa': 'Estampe', 'Sale al derecho': 'Elle sort à l’endroit',
       'El proceso de estampar: matriz, entintado, presión con el rodillo y estampa invertida': 'Le processus d’impression : matrice, encrage, pression au rouleau et estampe inversée',
@@ -54,6 +85,7 @@
           <li><b>Picasso (XXe s.)</b><span>Né à <strong>Málaga</strong>. Linogravure à <strong>plaque perdue</strong> : il taille et imprime la même plaque couleur après couleur.</span></li>
           <li><b>Miró (XXe s.)</b><span>Barcelone. Estampes de taches, de signes et de couleurs en aplat, presque comme un jeu.</span></li>
         </ul>
+        ${h.fig('obras')}
         ${h.cuaderno('colle ou dessine une petite version de l’œuvre choisie et note l’artiste, le siècle, la technique et ce qui t’attire le plus.')}`],
       hoy: ['Imprimer aujourd’hui : c’est partout', h => `
         <p>Ce que faisaient Dürer ou Toulouse-Lautrec n’a pas disparu : cela a changé de place.</p>
@@ -110,7 +142,7 @@
           <li><b>Soustractif</b><span>Tu retires ou tu creuses la matière : gravure sur bois, linogravure, eau-forte et <strong>pointe sèche</strong>.</span></li>
         </ul>
         <h3 class="sub">Ta plaque de pointe sèche sur brique alimentaire</h3>
-        <p>Dans la <b>pointe sèche</b>, on raye la plaque avec une pointe. L’encre reste <b>dans les sillons</b> et passe sur le papier avec la pression : c’est une gravure <b>en creux</b>.</p>
+        <p>Dans la <b>pointe sèche</b>, on raye la plaque avec une pointe. L’encre reste <b>dans les sillons</b> et passe sur le papier avec la pression : c’est une gravure <b>en creux</b>. Rembrandt l’a utilisée dans <i>Les Trois Croix</i> (1653), que tu peux voir au jour 1.</p>
         <ol class="pasos3"><li><b>Raye</b>Reporte ton croquis sur la face argentée et raye les lignes avec la pointe. Si tu arraches des morceaux de la couche argentée, tu obtiendras des taches sombres.</li><li><b>Encre</b>Étale la peinture à l’huile noire avec une carte et frotte pour la faire entrer dans les sillons.</li><li><b>Essuie</b>Enlève la peinture de la surface avec du papier journal : l’encre reste seulement dans les sillons.</li></ol>
         <p class="ojo"><b>L’inverse du relief :</b> en pointe sèche, ce que tu rayes sort noir et la surface propre sort blanche.</p>
         <p class="ojo"><b>Sécurité et hygiène :</b> raye toujours avec la pointe dirigée loin de la main qui tient la plaque. Mets des gants avec l’huile et n’utilise pas de solvants.</p>`],

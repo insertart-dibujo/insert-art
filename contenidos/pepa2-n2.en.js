@@ -3,6 +3,37 @@
   window.PEPA2N2 = window.PEPA2N2 || {};
   window.PEPA2N2.en = {
     t: {
+      'Rinoceronte': 'Rhinoceros',
+      'Batalla de los dioses marinos (mitad izquierda)': 'Battle of the Sea Gods (left half)',
+      'Las tres cruces (detalle)': 'The Three Crosses (detail)',
+      'El puente levadizo, lámina VII de las Cárceles': 'The Drawbridge, plate VII of the Prisons',
+      'El sueño de la razón produce monstruos (Caprichos, 43)': 'The Sleep of Reason Produces Monsters (Caprichos, 43)',
+      'Moulin Rouge: La Goulue': 'Moulin Rouge: La Goulue',
+      'antes de 1481': 'before 1481',
+      '1515': '1515',
+      '1653': '1653',
+      '1761': '1761',
+      '1799': '1799',
+      '1891': '1891',
+      'Xilografía': 'Woodcut',
+      'Grabado a buril': 'Engraving',
+      'Punta seca': 'Drypoint',
+      'Aguafuerte': 'Etching',
+      'Aguafuerte y aguatinta': 'Etching and aquatint',
+      'Litografía a color': 'Colour lithograph',
+      'Dominio público': 'Public domain',
+      'Mujer con sombrero de pompones y blusa estampada': 'Woman in a Hat with Pompoms and a Printed Blouse',
+      'Linóleo a plancha perdida': 'Reduction linocut',
+      'Busto de Jacqueline con el pelo suelto': 'Bust of Jacqueline with Soft Hair',
+      'Linóleo': 'Linocut',
+      'Busto de mujer con sombrero': 'Bust of a Woman with a Hat',
+      'Teeny': 'Teeny',
+      'Mujer con el pulgar en los labios': 'Woman, Thumb on Lips',
+      'Barcelona, XXIII': 'Barcelona, XXIII',
+      'Litografía': 'Lithograph',
+      'Serie Barcelona, lámina 32': 'Barcelona Series, plate 32',
+      'Picasso, Matisse y Miró: míralas en el museo': 'Picasso, Matisse and Miró: see them at the museum',
+      'Sus obras tienen derechos de autor, por eso no se reproducen aquí. Pulsa para verlas en la web de cada museo.': 'Their works are under copyright, so they are not reproduced here. Click to see them on each museum’s website.',
       'HOLA': 'JOY', 'Matriz': 'Block', 'Dibujo en espejo': 'Mirror drawing', 'Entintar': 'Inking', 'Capa fina': 'Thin layer',
       'Presionar': 'Pressing', 'Rodillo o cuchara': 'Rolling pin or spoon', 'Estampa': 'Print', 'Sale al derecho': 'Comes out the right way',
       'El proceso de estampar: matriz, entintado, presión con el rodillo y estampa invertida': 'The printing process: block, inking, pressing with the roller and reversed print',
@@ -54,6 +85,7 @@
           <li><b>Picasso (20th c.)</b><span>Born in <strong>Málaga</strong>. <strong>Reduction</strong> linocut: he carves and prints the same block colour by colour.</span></li>
           <li><b>Miró (20th c.)</b><span>Barcelona. Prints of blots, signs and flat colours, almost like a game.</span></li>
         </ul>
+        ${h.fig('obras')}
         ${h.cuaderno('stick in or draw a small version of your artwork and note the artist, century, technique and what catches your eye most.')}`],
       hoy: ['Printing today: it is everywhere', h => `
         <p>What Dürer or Toulouse-Lautrec did has not disappeared: it has moved somewhere else.</p>
@@ -110,7 +142,7 @@
           <li><b>Subtractive</b><span>You remove or press down material: woodcut, lino, etching and <strong>drypoint</strong>.</span></li>
         </ul>
         <h3 class="sub">Your drypoint plate on drink carton</h3>
-        <p>In <b>drypoint</b> you scratch the plate with a point. The ink stays <b>inside the grooves</b> and transfers to the paper under pressure: it is an <b>intaglio</b> print.</p>
+        <p>In <b>drypoint</b> you scratch the plate with a point. The ink stays <b>inside the grooves</b> and transfers to the paper under pressure: it is an <b>intaglio</b> print. Rembrandt used it in <i>The Three Crosses</i> (1653), which you can see on day 1.</p>
         <ol class="pasos3"><li><b>Scratch</b>Transfer your sketch to the silver side and scratch the lines with the point. If you peel off bits of the silver layer, you will get dark patches.</li><li><b>Ink</b>Spread black oil paint with a card and rub it into the grooves.</li><li><b>Wipe</b>Wipe the paint off the surface with newspaper: the ink stays only in the grooves.</li></ol>
         <p class="ojo"><b>The opposite of relief:</b> in drypoint, what you scratch prints black and the clean surface prints white.</p>
         <p class="ojo"><b>Health and safety:</b> always scratch with the point away from the hand holding the plate. Wear gloves with oil paint and do not use solvents.</p>`],

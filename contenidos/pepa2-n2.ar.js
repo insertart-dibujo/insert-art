@@ -3,6 +3,37 @@
   window.PEPA2N2 = window.PEPA2N2 || {};
   window.PEPA2N2.ar = {
     t: {
+      'Rinoceronte': 'الكركدن (Rinoceronte)',
+      'Batalla de los dioses marinos (mitad izquierda)': 'معركة آلهة البحر (النص اليسر)',
+      'Las tres cruces (detalle)': 'الصلبان التلاتة (تفصيل)',
+      'El puente levadizo, lámina VII de las Cárceles': 'القنطرة المتحركة، اللوحة 7 من «السجون»',
+      'El sueño de la razón produce monstruos (Caprichos, 43)': 'نعاس العقل كيولد الوحوش (Caprichos، 43)',
+      'Moulin Rouge: La Goulue': 'Moulin Rouge: La Goulue',
+      'antes de 1481': 'قبل 1481',
+      '1515': '1515',
+      '1653': '1653',
+      '1761': '1761',
+      '1799': '1799',
+      '1891': '1891',
+      'Xilografía': 'النقش على الخشب (xilografía)',
+      'Grabado a buril': 'الحفر بالإزميل (buril)',
+      'Punta seca': 'الإبرة اليابسة (punta seca)',
+      'Aguafuerte': 'الحفر بالحمض (aguafuerte)',
+      'Aguafuerte y aguatinta': 'الحفر بالحمض والأكواتينتا',
+      'Litografía a color': 'الطباعة الحجرية بالألوان (litografía)',
+      'Dominio público': 'ملك عام (dominio público)',
+      'Mujer con sombrero de pompones y blusa estampada': 'امرأة بشابو فيه كويرات وقميجة منقوشة',
+      'Linóleo a plancha perdida': 'لينوليوم باللوحة الضايعة (plancha perdida)',
+      'Busto de Jacqueline con el pelo suelto': 'صدر جاكلين بالشعر محلول',
+      'Linóleo': 'لينوليوم',
+      'Busto de mujer con sombrero': 'صدر امرأة بشابو',
+      'Teeny': 'Teeny',
+      'Mujer con el pulgar en los labios': 'امرأة والصبع على الشفايف',
+      'Barcelona, XXIII': 'Barcelona, XXIII',
+      'Litografía': 'الطباعة الحجرية (litografía)',
+      'Serie Barcelona, lámina 32': 'سلسلة Barcelona، اللوحة 32',
+      'Picasso, Matisse y Miró: míralas en el museo': 'بيكاسو، ماتيس وميرو: شوفهم ف المتحف',
+      'Sus obras tienen derechos de autor, por eso no se reproducen aquí. Pulsa para verlas en la web de cada museo.': 'الخدمات ديالهم عندها حقوق المؤلف، داكشي علاش ما كنحطوهمش هنا. ورك باش تشوفهم ف الموقع ديال كل متحف.',
       'HOLA': 'سلام', 'Matriz': 'القالب', 'Dibujo en espejo': 'رسم بحال المراية', 'Entintar': 'دهن الصباغة', 'Capa fina': 'طبقة رقيقة',
       'Presionar': 'ضغط', 'Rodillo o cuchara': 'الرولو ولا المعلقة', 'Estampa': 'الطبعة', 'Sale al derecho': 'كتخرج مقادة',
       'El proceso de estampar: matriz, entintado, presión con el rodillo y estampa invertida': 'مراحل الطبع: القالب، الصباغة، الضغط بالرولو والطبعة المقلوبة',
@@ -54,6 +85,7 @@
           <li><b>بيكاسو (Picasso) · القرن 20</b><span>تزاد ف <strong>مالقة</strong>. لينوليوم بـ<strong>القالب الضايع (plancha perdida)</strong>: كينجر ويطبع نفس القالب لون من بعد لون.</span></li>
           <li><b>ميرو (Miró) · القرن 20</b><span>برشلونة. طبعات ديال البقع، العلامات والألوان المسطحة، تقريبا بحال شي لعبة.</span></li>
         </ul>
+        ${h.fig('obras')}
         ${h.cuaderno('لصق ولا رسم نسخة صغيرة من الخدمة اللي ختاريتي، وكتب الفنان، القرن، التقنية وشنو عجبك فيها كتر.')}`],
       hoy: ['الطبع اليوم: كاين ف كل بلاصة', h => `
         <p>داكشي اللي كان كيدير دورر ولا تولوز لوتريك ما مشاش: غير بدّل البلاصة.</p>
@@ -110,7 +142,7 @@
           <li><b>بالنقصان (sustractivo)</b><span>كتحيّد ولا كتغبّر المادة: النقش على الخشب، اللينوليوم، الحفر بالحمض و<strong>الإبرة اليابسة (punta seca)</strong>.</span></li>
         </ul>
         <h3 class="sub">القالب ديالك ديال الإبرة اليابسة على التيترابريك</h3>
-        <p>ف <b>الإبرة اليابسة</b> كتخربش القالب بإبرة. الصباغة كتبقى <b>داخل الخطوط</b> وكتدوز للورقة بالضغط: هادا طبع <b>بالحفر (en hueco)</b>.</p>
+        <p>ف <b>الإبرة اليابسة</b> كتخربش القالب بإبرة. الصباغة كتبقى <b>داخل الخطوط</b> وكتدوز للورقة بالضغط: هادا طبع <b>بالحفر (en hueco)</b>. رامبرانت خدم بيها ف «الصلبان التلاتة» (1653)، اللي تقدر تشوفها ف النهار 1.</p>
         <ol class="pasos3"><li><b>خربش</b>دوّز الرسم للوجه الفضي وخربش الخطوط بالإبرة. إلا قلعتي شي طرفات من الطبقة الفضية، غادي يخرجو بقع غامقين.</li><li><b>دهن</b>فرّق صباغة الزيت الكحلة بكارطة وحكّها باش تدخل ف الخطوط.</li><li><b>نقّي</b>حيّد الصباغة من السطح بالجريدة: الصباغة كتبقى غير ف الخطوط.</li></ol>
         <p class="ojo"><b>العكس ديال النقش البارز:</b> ف الإبرة اليابسة داكشي اللي خربشتي كيخرج كحل والسطح النقي كيخرج أبيض.</p>
         <p class="ojo"><b>السلامة والنظافة:</b> خربش ديما والإبرة بعيدة على اليد اللي شادّة القالب. لبس الليكوانط مع الزيت وما تستعملش المذيبات.</p>`],
