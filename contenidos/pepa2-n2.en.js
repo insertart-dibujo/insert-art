@@ -27,14 +27,14 @@
       subt: 'The videos are in Spanish. On YouTube you can turn on subtitles and auto-translate them into your language.',
       videosT: 'Videos for this unit', videosP: 'All the theory videos, ordered by day. They open on YouTube.',
       enlacesT: 'Where to see prints',
-      recIntro: '<b>Workshop materials:</b> tempera paint, brushes (an old dry one is fine), a sponge, a <b>rolling pin</b> and the back of a spoon for pressing, a plastic sleeve or acetate sheet, paper and card. Each student brings <b>one clean polystyrene tray</b> (from fruit or vegetables) and old newspapers to protect the table. If the foam rollers arrive, we will use them for inking.'
+      recIntro: '<b>Art room materials:</b> tempera, brushes and a sponge for the print lab; for printing, black <b>oil paint</b> and two or three colours, an old card to spread it, a <b>rolling pin</b>, newspaper and rags for cleaning, gloves, card and a registration template. Each student brings <b>two equal pieces of drink carton</b> (milk or juice, opened, washed and dried) and a <b>point</b>: the compass point or a thick nail.'
     },
     sec: {
       estampar: ['Printing: workshop words', h => `
         <p class="def"><b>Printing</b> means transferring an image from one surface to another by pressing. The surface that carries the image is the <b>block</b> (or plate); what appears on the paper is the <b>print</b>.</p>
         ${h.fig('estampa')}
         <ul class="cual cual5">
-          <li><b>Block</b><span>The plate you ink: wood, metal, lino, polystyrene, plastic…</span></li>
+          <li><b>Block</b><span>The plate you ink: wood, metal, lino, drink carton…</span></li>
           <li><b>Print</b><span>The image printed on paper.</span></li>
           <li><b>Proof</b><span>A test print to see how it is going.</span></li>
           <li><b>Edition</b><span>The set of identical prints taken from one block.</span></li>
@@ -88,48 +88,52 @@
           <li><b>Thin paper</b><span>Pencil and felt-tip. It wrinkles with water.</span></li>
           <li><b>Thick drawing paper</b><span>Tempera and watercolour: it takes water without tearing.</span></li>
           <li><b>Card</b><span>Tempera, prints and the final greeting card.</span></li>
-          <li><b>Plastic or acetate</b><span>It does not absorb: perfect as a monoprint plate.</span></li>
+          <li><b>Drink carton</b><span>The silver side does not absorb: it works as a plate for monoprinting and for drypoint.</span></li>
         </ul>
         ${h.cuaderno('stick in each test from the lab and write next to it the tool, the gesture and the effect it creates.')}`],
       monotipia: ['Monoprinting: a one-off print', h => `
-        <p class="def"><b>Monoprint</b>: you paint on a smooth surface that does not absorb (plastic, acetate, glass) and press a sheet of paper on top. Only <b>one good print</b> comes out: that is why it is called that.</p>
+        <p class="def"><b>Monoprint</b>: you paint on a smooth surface that does not absorb (the silver side of a drink carton, acetate, glass) and press paper on top. Only <b>one good print</b> comes out: that is why it is called that.</p>
         <ul class="cards3">
-          <li><b>Direct</b><span>You paint the drawing on the plastic with a brush, finger or sponge, and print.</span></li>
-          <li><b>Subtractive</b><span>You cover the plastic with tempera and <strong>remove</strong> paint with a stick, a cotton bud or your finger. What you remove comes out white.</span></li>
-          <li><b>Mixed</b><span>You combine both: removing and adding on the same plate.</span></li>
+          <li><b>Direct</b><span>You paint on the plate with a brush, finger or card, and print.</span></li>
+          <li><b>Subtractive</b><span>You cover the plate with oil paint and <strong>take</strong> paint away with a stick, a cotton bud or a rag. What you remove prints white.</span></li>
+          <li><b>Mixed</b><span>You combine both: you remove and add on the same plate.</span></li>
         </ul>
-        <ol class="pasos3"><li><b>Paint fast</b>Tempera dries quickly. Work on a small area.</li><li><b>Press</b>Paper on top and rub with your hand, a spoon or the rolling pin.</li><li><b>Lift</b>Peel the paper off from one corner, without dragging.</li></ol>
-        <p class="tip"><b>If it comes out dry or patchy</b>, the paint was too dry; <b>if it smudges</b>, there was too much. The second, paler print you take from the same plate is called a <b>ghost</b>.</p>`],
+        <ol class="pasos3"><li><b>Paint thinly</b>Oil paint dries slowly: you have time, but too much will smudge.</li><li><b>Press</b>Damp card on top, a clean sheet over it and roll the rolling pin.</li><li><b>Lift</b>Peel the paper off from one corner, without dragging it.</li></ol>
+        <p class="tip"><b>If it comes out pale or patchy</b>, there was too little paint or pressure; <b>if it smudges</b>, there was too much. The second print from the same plate, paler, is called a <b>ghost</b>.</p>
+        <p class="ojo"><b>In your greeting card</b>, the monoprint is the <b>colour background</b>. You will print the drypoint on top.</p>`],
       procedimientos: ['Direct, additive and subtractive', h => `
-        <p>Printing techniques are grouped by how the block is made:</p>
+        <p>Printmaking techniques are grouped by how the plate is made:</p>
         ${h.fig('proced')}
         <ul class="cual cual3">
-          <li><b>Direct</b><span>You paint on the plate and print: the monoprint.</span></li>
+          <li><b>Direct</b><span>You paint on the plate and print: monoprinting.</span></li>
           <li><b>Additive</b><span>You glue materials onto card (string, fabric, leaves, cut-outs): <strong>collagraph</strong>. What sticks out prints.</span></li>
-          <li><b>Subtractive</b><span>You remove or press down material: woodcut, linocut and your <strong>polystyrene tray</strong>.</span></li>
+          <li><b>Subtractive</b><span>You remove or press down material: woodcut, lino, etching and <strong>drypoint</strong>.</span></li>
         </ul>
-        <h3 class="sub">Your polystyrene block</h3>
-        <ol class="pasos3"><li><b>Trim</b>Cut the edges off the tray to get a flat plate.</li><li><b>Draw by pressing</b>Press with a blunt pencil: every groove will print <b>white</b>.</li><li><b>Ink</b>Tempera in a thin layer, dabbed with a sponge or a flat brush. Too much fills the grooves.</li></ol>
-        <p class="ojo"><b>Safety and hygiene:</b> do not use a craft knife; a pencil and scissors are enough. Bring the tray washed and dry, ideally from fruit or vegetables.</p>`],
-      tirada: ['Proof, edition, signature and number', h => `
+        <h3 class="sub">Your drypoint plate on drink carton</h3>
+        <p>In <b>drypoint</b> you scratch the plate with a point. The ink stays <b>inside the grooves</b> and transfers to the paper under pressure: it is an <b>intaglio</b> print.</p>
+        <ol class="pasos3"><li><b>Scratch</b>Transfer your sketch to the silver side and scratch the lines with the point. If you peel off bits of the silver layer, you will get dark patches.</li><li><b>Ink</b>Spread black oil paint with a card and rub it into the grooves.</li><li><b>Wipe</b>Wipe the paint off the surface with newspaper: the ink stays only in the grooves.</li></ol>
+        <p class="ojo"><b>The opposite of relief:</b> in drypoint, what you scratch prints black and the clean surface prints white.</p>
+        <p class="ojo"><b>Health and safety:</b> always scratch with the point away from the hand holding the plate. Wear gloves with oil paint and do not use solvents.</p>`],
+      tirada: ['Registration, edition, signature and number', h => `
         <ul class="cual">
-          <li><b>1 · Proof</b><span>Take a first print on ordinary paper. Fix the block if needed.</span></li>
-          <li><b>2 · Pressure</b><span>Paper on the inked block, a clean sheet on top, and roll the <strong>rolling pin</strong> firmly one way and then the other.</span></li>
-          <li><b>3 · Edition</b><span>Repeat 3 to 5 times, inking the same way each time so the prints look alike.</span></li>
-          <li><b>4 · Signature</b><span>When they are dry, in pencil in the margin: number on the left, signature on the right.</span></li>
+          <li><b>1 · Proof</b><span>Pull a proof of the drypoint in your sketchbook. Correct the plate if needed.</span></li>
+          <li><b>2 · Registration</b><span>To print two plates on the same paper, use a <strong>registration template</strong>: mark where the plate goes and where the paper goes, and always place them in the same spot.</span></li>
+          <li><b>3 · First pass</b><span>Print the monoprint background and let it dry until the next lesson.</span></li>
+          <li><b>4 · Second pass</b><span>Ink the drypoint, place it in the registration template and print on top with the <strong>rolling pin</strong>, firmly in one direction and then the other.</span></li>
+          <li><b>5 · Signature</b><span>When dry, in pencil in the margin: number on the left, signature on the right.</span></li>
         </ul>
-        <p class="tip"><b>No roller?</b> The back of a spoon, rubbed in small circles, also presses well.</p>
-        <p class="ojo"><b>Cleaning:</b> tempera washes off with water. Wash the block straight away if you are going to ink it with another colour.</p>
+        <p class="tip"><b>Varied edition:</b> if you change the background colours on each print, they are not identical. They are numbered like this: E/V 1/3, E/V 2/3, E/V 3/3.</p>
+        <p class="ojo"><b>Cleaning:</b> oil paint does not wash off with water. First vegetable oil and paper, then soap and water.</p>
         ${h.cuaderno('stick in your best proof and note what you corrected between the first and the last print.')}`],
       proceso: ['The creative process', h => `
         <ol class="fases-n2">
-          <li><b>Goal</b><span>What do I want the person receiving the card to feel?</span><em>Activity 4</em></li>
+          <li><b>Goal</b><span>What do I want the person receiving the card to feel?</span><em>Activity 3</em></li>
           <li><b>Information</b><span>References: the artists from day 1 and your lab tests.</span><em>Activities 1 and 2</em></li>
-          <li><b>Sketches</b><span>Three quick ideas in the sketchbook. Choose one.</span><em>Activity 4</em></li>
-          <li><b>Plan</b><span>Technique, colours, text (mirrored!) and format.</span><em>Activity 4</em></li>
-          <li><b>Making</b><span>Block, proof and final print on card.</span><em>Activity 4</em></li>
-          <li><b>Presentation</b><span>The greeting card, on display.</span><em>Activity 4</em></li>
-          <li><b>Assessment</b><span>Self-reflection, self-assessment and peer assessment.</span><em>Activity 4</em></li>
+          <li><b>Sketches</b><span>Three quick ideas in the sketchbook. Choose one.</span><em>Activity 3</em></li>
+          <li><b>Plan</b><span>Technique, colours, text (mirrored!) and format.</span><em>Activity 3</em></li>
+          <li><b>Making</b><span>Block, proof and final print on card.</span><em>Activity 3</em></li>
+          <li><b>Presentation</b><span>The greeting card, on display.</span><em>Activity 3</em></li>
+          <li><b>Assessment</b><span>Self-reflection, self-assessment and peer assessment.</span><em>Activity 3</em></li>
         </ol>
         <p class="tip"><b>A greeting card is read at a glance:</b> one clear image, few colours and a short text.</p>`],
       exponer: ['Presenting and assessing your work', h => `
@@ -149,19 +153,17 @@
       fases: [
         ['Investigate', 'A historical print: who, when, how and what it has to do with today.'],
         ['Experiment', 'The mark lab: gestures, tools and techniques.'],
-        ['Print', 'Monoprint and polystyrene block, with your signed and numbered edition.'],
-        ['Greet', 'Your printed greeting card, displayed and assessed.']
+        ['Print and greet', 'Your school greeting card: a monoprint background and drypoint on drink carton, in a small signed edition, exhibited and assessed.']
       ],
       entregasT: 'What you have to hand in',
       entregas: [
         'The <b>artist’s sketchbook</b> with the print fact sheet, the lab tests, the best workshop proof, the sketches and the self-assessment.',
-        'The workshop <b>edition</b> (3 to 5 signed and numbered prints).',
-        'The <b>greeting card</b> on card, for the exhibition.'
+        'The <b>greeting card</b>: three prints on card, signed and numbered as a varied edition. The best one goes to the school exhibition.'
       ],
       pista: 'The best prints come from lots of tests. Getting messy is part of the game.'
     },
     act: {
-      intro: 'Four activities that go from looking to creating. Each one tells you whether it is done in the artist’s sketchbook and what you hand in.',
+      intro: 'Three activities that go from looking to creating. Each one tells you whether it is done in the artist’s sketchbook and what you hand in.',
       acts: [
         ['Print detectives', 'Investigate', {
           cuaderno: true,
@@ -191,35 +193,22 @@
           donde: 'In the artist’s sketchbook, with tempera and your pencil-case materials.',
           entrega: 'The nine boxes with comments in the sketchbook.'
         }],
-        ['Printing workshop', 'Print', {
+        ['The school greeting card', 'Print and exhibit', {
           cuaderno: true,
-          obj: 'Print with monoprint and with a polystyrene block, choosing the tool and gesture for the effect you want.',
+          obj: 'Create the school winter greeting card combining monoprint and drypoint on drink carton in a small edition, and present and assess it.',
           pasos: [
-            ['<b>Direct monoprint</b>:', ['paint a winter landscape on the plastic sleeve with tempera;', 'place the paper on top and press with your hand or the rolling pin;', 'lift the paper from one corner.']],
-            ['<b>Subtractive monoprint</b>:', ['cover the plastic with dark tempera;', 'draw by removing paint with a stick, a cotton bud or your finger;', 'print. What you removed will come out white, like snow or light.']],
-            ['<b>Polystyrene block</b>:', ['trim the edges of your tray;', 'draw by pressing with the pencil (if you write, backwards!);', 'ink in a thin layer with a sponge or brush;', 'take a proof and correct it.']],
-            '<b>Edition:</b> take 3 to 5 prints from the polystyrene block, pressing with the <b>rolling pin</b>.',
-            'When they are dry, <b>sign and number them</b> in pencil (1/5, 2/5…).',
-            'Stick your best monoprint and your best proof in the sketchbook, and note what you changed to improve.'
-          ],
-          donde: 'In the art room. The proofs are stuck in the artist’s sketchbook; the edition is printed on separate paper.',
-          entrega: 'The signed and numbered edition, to the teacher, and the proofs stuck in the sketchbook.'
-        }],
-        ['The school greeting card', 'Create and present', {
-          cuaderno: true,
-          obj: 'Create a printed winter greeting card, explain how it was made and assess the process.',
-          pasos: [
-            'Think about who it is for and what you want them to feel: joy, calm, cold, light, getting along…',
-            'Make <b>three quick sketches</b> in the sketchbook. Choose one and note the technique, colours and text.',
-            'If it has text, write it <b>mirrored</b> on the block.',
-            'Prepare the block (polystyrene, monoprint or both combined) and take a proof.',
-            'Print the final version on <b>card</b>, in the format your teacher tells you.',
-            'Sign it in pencil in the margin.',
+            'Think about who it is for and what you want them to feel: joy, calm, cold, light, togetherness…',
+            'Make <b>three quick sketches</b> in your sketchbook. Choose one and decide what will be the <b>colour background</b> (monoprint) and what will be <b>line</b> (drypoint). Note the colours and the text.',
+            ['<b>Drypoint plate</b>:', ['transfer the sketch to a piece of drink carton, on the silver side (if it has text, mirror it!);', 'scratch the lines with the point and peel off the silver layer where you want dark patches;', 'ink with black oil paint, wipe the surface and pull a proof in your sketchbook. Correct anything that fails.']],
+            ['<b>Monoprint background</b>:', ['on the other piece of carton, unscratched, paint the background with oil paint (direct) or cover it and remove paint (subtractive);', 'place it in the registration template and print on the damp card;', 'let it dry until the next lesson.']],
+            '<b>Second pass:</b> ink the drypoint plate, place it in the registration template and print on top of the background with the <b>rolling pin</b>.',
+            'Pull <b>three prints</b> changing the background colours: it is a <b>varied edition</b>. Sign and number them in pencil (E/V 1/3, E/V 2/3, E/V 3/3).',
+            'Stick your best proof in the sketchbook and note what you changed to improve it.',
             'Present your card to the class in one minute: what you wanted to say, how you made it and what you would change.',
             'Write your <b>self-assessment</b> in the sketchbook using this unit’s rubric.'
           ],
-          donde: 'Sketches and self-assessment in the artist’s sketchbook; the greeting card, on card.',
-          entrega: 'The greeting card, for the school exhibition, and the sketchbook with sketches and self-assessment.'
+          donde: 'In the art room. Sketches, proofs and self-assessment in the artist’s sketchbook; the prints, on card.',
+          entrega: 'The three signed and numbered prints, to the teacher (the best one goes to the school exhibition), and the sketchbook with sketches, proofs and self-assessment.'
         }]
       ],
       cuadSi: '📒 Done in the artist’s sketchbook', cuadNo: 'Not done in the artist’s sketchbook',
@@ -228,8 +217,7 @@
       grupos: [
         ['Print detectives', ['The fact sheet has the artist, century, technique and what can be seen.', 'I have compared the work with a present-day use.']],
         ['Mark lab', ['I have nine boxes with their tool, gesture and effect.', 'I have tried dry and wet techniques.']],
-        ['Printing workshop', ['I have made a direct and a subtractive monoprint.', 'My block has mirrored text (if it has text).', 'My edition is signed and numbered.']],
-        ['Greeting card', ['I have three sketches and have chosen one.', 'The card is printed on card and signed.', 'I have written my self-assessment.']]
+        ['The school greeting card', ['I have three sketches and have chosen one.', 'My drypoint plate has the text mirrored (if it has text).', 'I have printed the monoprint background and the drypoint on top, in register.', 'I have three signed and numbered prints (E/V).', 'I have presented my card and written my self-assessment.']]
       ],
       progreso: (n, t) => `${n} of ${t} done`, borrar: 'Clear my ticks', confirmar: 'Sure? Press again to clear.'
     },
@@ -254,11 +242,10 @@
           ['IL 2.1.1', 'Gesture and tool', '2.1', 'Explores several tools and gestures with tempera, showing initiative.', ['Does not experiment.', 'Fewer than four boxes or all the same.', 'Six boxes with different tools.', 'Six boxes and the same tool with two gestures.', 'Varied, creative exploration that goes beyond the task.']],
           ['IL 2.1.2', 'Techniques and supports', '2.1', 'Tries dry and wet techniques and chooses the right support.', ['Does not try them.', 'Tries only one technique.', 'Tries dry and wet techniques.', 'Tries dry and wet techniques and explains which support suits them.', 'Combines techniques and justifies the support for each.']],
           ['IL 1.2.2', 'References', '1.2', 'Links one of their marks to an artist’s and explains it.', ['Makes no link.', 'Names an artist without explaining.', 'Links one mark to an artist.', 'Links it and explains the similarity.', 'Links several marks to artists and assesses their differences.']]]],
-        ['Activity 3. Printing workshop', [
-          ['IL 2.2.1', 'Monoprint', '2.2', 'Prints a direct and a subtractive monoprint with an expressive intention.', ['Does not make them.', 'Only one, or blurred.', 'Both, with some pressure or paint problems.', 'Both, clear and with intention.', 'Both, very expressive and well executed.']],
-          ['IL 2.2.2', 'Polystyrene block', '2.2', 'Prepares the block with clear grooves and the image (and text) planned in mirror image.', ['No block.', 'Weak grooves or text the right way round.', 'Marked grooves with some mistakes.', 'Clear block, well planned in mirror image.', 'Careful block, with well-resolved textures and details.']],
-          ['IL 2.2.3', 'Edition', '2.2', 'Takes 3 to 5 consistent prints, signed and numbered.', ['No edition.', 'One or two prints, or very uneven.', 'Three prints with differences.', 'Three to five consistent prints, signed and numbered.', 'Consistent, clean edition, correctly signed and numbered.']]]],
-        ['Activity 4. The school greeting card', [
+        ['Activity 3. The school greeting card', [
+          ['IL 2.2.1', 'Monoprint background', '2.2', 'Prints the background as a monoprint, direct or subtractive, with an expressive intention.', ['Does not make it.', 'Blurred or without intention.', 'Correct, with some paint or pressure mistakes.', 'Clear and with intention.', 'Very expressive and well resolved.']],
+          ['IL 2.2.2', 'Drypoint plate', '2.2', 'Scratches the carton plate with clear lines and the image (and text) planned as a mirror image.', ['No plate.', 'Weak lines or text not mirrored.', 'Marked lines with some mistakes.', 'Clear plate, well planned as a mirror image.', 'Careful plate, with lines, textures and patches well resolved.']],
+          ['IL 2.2.3', 'Registration and edition', '2.2', 'Prints both plates in register and pulls three prints signed and numbered as a varied edition.', ['No edition.', 'One print, or plates out of register.', 'Two or three prints with registration mistakes.', 'Three prints in good register, signed and numbered.', 'Clean, well-registered edition with correct E/V signature and numbering.']],
           ['IL 2.2.4', 'The greeting card', '2.2', 'Creates a printed greeting card with a clear intention and the right technique.', ['Unfinished.', 'Finished, without a clear intention.', 'Clear idea with printing mistakes.', 'Clear idea and correct printing on card.', 'Original, expressive and very well printed card.']],
           ['IL 4.2.1', 'Process in the sketchbook', '4.2', 'The sketches and proofs show how the result was reached.', ['No sketches.', 'One sketch.', 'Three sketches.', 'Three sketches with notes on technique, colour and text.', 'Complete, reasoned process from sketch to final piece.']],
           ['IL 4.2.2', 'Presentation', '4.2', 'Presents their card: what they wanted to say, how they made it and what they would change.', ['Does not present it.', 'Presents it without explaining.', 'Explains the idea or the process.', 'Explains the idea, the process and one difficulty.', 'Clearly explains the idea, process, difficulties and achievements.']],

@@ -27,14 +27,14 @@
       subt: 'Les vidéos sont en espagnol. Sur YouTube, tu peux activer les sous-titres et les traduire automatiquement dans ta langue.',
       videosT: 'Vidéos de l’unité', videosP: 'Toutes les vidéos de la théorie, classées par jour. Elles s’ouvrent sur YouTube.',
       enlacesT: 'Où voir des gravures',
-      recIntro: '<b>Matériel de l’atelier :</b> gouache, pinceaux (un vieux pinceau sec convient), éponge, <b>rouleau à pâtisserie</b> et dos de cuillère pour presser, pochette plastique ou feuille d’acétate, papier et carton. Chaque élève apporte <b>une barquette en polystyrène propre</b> (de fruits ou de légumes) et de vieux journaux pour protéger la table. Si les rouleaux en mousse arrivent, on s’en servira pour encrer.'
+      recIntro: '<b>Matériel de la salle d’arts plastiques :</b> gouache, pinceaux et éponge pour le laboratoire de traces ; pour imprimer, <b>peinture à l’huile</b> noire et deux ou trois couleurs, une vieille carte pour l’étaler, <b>rouleau à pâtisserie</b>, papier journal et chiffons pour nettoyer, gants, papier cartonné et un gabarit de repérage. Chaque élève apporte <b>deux morceaux égaux de brique alimentaire</b> (lait ou jus, ouverte, lavée et sèche) et une <b>pointe</b> : la pointe du compas ou un gros clou.'
     },
     sec: {
       estampar: ['Imprimer : les mots de l’atelier', h => `
         <p class="def"><b>Imprimer</b>, c’est transférer une image d’une surface à une autre en pressant. La surface qui porte l’image est la <b>matrice</b> ; ce qui apparaît sur le papier est l’<b>estampe</b>.</p>
         ${h.fig('estampa')}
         <ul class="cual cual5">
-          <li><b>Matrice</b><span>La plaque que tu encres : bois, métal, linoléum, polystyrène, plastique…</span></li>
+          <li><b>Matrice</b><span>La plaque que tu encres : bois, métal, linoléum, brique alimentaire…</span></li>
           <li><b>Estampe</b><span>L’image imprimée sur le papier.</span></li>
           <li><b>Épreuve</b><span>Une estampe d’essai pour voir où tu en es.</span></li>
           <li><b>Tirage</b><span>L’ensemble des estampes identiques tirées d’une matrice.</span></li>
@@ -88,48 +88,52 @@
           <li><b>Papier fin</b><span>Crayon et feutre. Il gondole avec l’eau.</span></li>
           <li><b>Papier à dessin épais</b><span>Gouache et aquarelle : il supporte l’eau sans se déchirer.</span></li>
           <li><b>Carton</b><span>Gouache, estampes et la carte de vœux finale.</span></li>
-          <li><b>Plastique ou acétate</b><span>Il n’absorbe pas : parfait comme plaque de monotype.</span></li>
+          <li><b>Brique alimentaire</b><span>Sa face argentée n’absorbe pas : elle sert de plaque pour le monotype et pour la pointe sèche.</span></li>
         </ul>
         ${h.cuaderno('colle chaque essai du laboratoire et écris à côté l’outil, le geste et l’effet obtenu.')}`],
       monotipia: ['Le monotype : une estampe unique', h => `
-        <p class="def"><b>Monotype</b> : tu peins sur une surface lisse qui n’absorbe pas (plastique, acétate, verre) et tu presses une feuille par-dessus. Il ne sort qu’<b>une seule bonne estampe</b> : d’où son nom.</p>
+        <p class="def"><b>Monotype</b> : tu peins sur une surface lisse qui n’absorbe pas (la face argentée d’une brique alimentaire, un acétate, une vitre) et tu presses un papier dessus. Il ne sort qu’<b>une seule bonne estampe</b> : d’où son nom.</p>
         <ul class="cards3">
-          <li><b>Direct</b><span>Tu peins le dessin sur le plastique au pinceau, au doigt ou à l’éponge, puis tu imprimes.</span></li>
-          <li><b>Soustractif</b><span>Tu couvres le plastique de gouache et tu <strong>enlèves</strong> de la peinture avec un bâtonnet, un coton-tige ou le doigt. Ce que tu enlèves sort blanc.</span></li>
-          <li><b>Mixte</b><span>Tu combines les deux : enlever et ajouter sur la même plaque.</span></li>
+          <li><b>Direct</b><span>Tu peins sur la plaque au pinceau, au doigt ou avec une carte, et tu imprimes.</span></li>
+          <li><b>Soustractif</b><span>Tu couvres la plaque de peinture à l’huile et tu <strong>retires</strong> de la peinture avec un bâtonnet, un coton-tige ou un chiffon. Ce que tu retires sort blanc.</span></li>
+          <li><b>Mixte</b><span>Tu combines les deux : tu retires et tu ajoutes sur la même plaque.</span></li>
         </ul>
-        <ol class="pasos3"><li><b>Peins vite</b>La gouache sèche très vite. Travaille une petite zone.</li><li><b>Presse</b>Papier dessus, puis passe la main, la cuillère ou le rouleau à pâtisserie.</li><li><b>Soulève</b>Décolle le papier par un coin, sans le faire glisser.</li></ol>
-        <p class="tip"><b>Si elle sort sèche ou en taches</b>, la peinture était trop sèche ; <b>si elle bave</b>, il y en avait trop. La deuxième estampe tirée de la même plaque, plus pâle, s’appelle un <b>fantôme</b>.</p>`],
+        <ol class="pasos3"><li><b>Peins en couche fine</b>L’huile sèche lentement : tu as le temps, mais trop de peinture fait des bavures.</li><li><b>Presse</b>Papier cartonné humide dessus, une feuille propre par-dessus et passe le rouleau à pâtisserie.</li><li><b>Soulève</b>Décolle le papier par un coin, sans le traîner.</li></ol>
+        <p class="tip"><b>Si elle sort pâle ou par taches</b>, il y avait peu de peinture ou peu de pression ; <b>si elle bave</b>, il y en avait trop. La deuxième estampe tirée de la même plaque, plus pâle, s’appelle un <b>fantôme</b>.</p>
+        <p class="ojo"><b>Dans ta carte de vœux</b>, le monotype est le <b>fond de couleur</b>. Par-dessus, tu imprimeras la pointe sèche.</p>`],
       procedimientos: ['Direct, additif et soustractif', h => `
-        <p>Les techniques d’impression se classent selon la façon de faire la matrice :</p>
+        <p>Les techniques d’estampe se classent selon la manière de faire la matrice :</p>
         ${h.fig('proced')}
         <ul class="cual cual3">
           <li><b>Direct</b><span>Tu peins sur la plaque et tu imprimes : le monotype.</span></li>
-          <li><b>Additif</b><span>Tu colles des matériaux sur un carton (ficelle, tissu, feuilles, découpages) : la <strong>collagraphie</strong>. Ce qui dépasse imprime.</span></li>
-          <li><b>Soustractif</b><span>Tu enlèves ou tu creuses la matière : gravure sur bois, linogravure et ta <strong>barquette en polystyrène</strong>.</span></li>
+          <li><b>Additif</b><span>Tu colles des matériaux sur un carton (ficelle, tissu, feuilles, découpages) : la <strong>collagraphie</strong>. Ce qui dépasse s’imprime.</span></li>
+          <li><b>Soustractif</b><span>Tu retires ou tu creuses la matière : gravure sur bois, linogravure, eau-forte et <strong>pointe sèche</strong>.</span></li>
         </ul>
-        <h3 class="sub">Ta matrice en polystyrène</h3>
-        <ol class="pasos3"><li><b>Découpe</b>Coupe les bords de la barquette pour obtenir une plaque plate.</li><li><b>Dessine en creusant</b>Appuie avec un crayon pas trop pointu : chaque sillon restera <b>blanc</b>.</li><li><b>Encre</b>Gouache en couche fine, à l’éponge en tamponnant ou au pinceau plat. Trop de peinture remplit les sillons.</li></ol>
-        <p class="ojo"><b>Sécurité et hygiène :</b> pas de cutter ; un crayon et des ciseaux suffisent. Apporte la barquette lavée et sèche, de préférence de fruits ou de légumes.</p>`],
-      tirada: ['Épreuve, tirage, signature et numérotation', h => `
+        <h3 class="sub">Ta plaque de pointe sèche sur brique alimentaire</h3>
+        <p>Dans la <b>pointe sèche</b>, on raye la plaque avec une pointe. L’encre reste <b>dans les sillons</b> et passe sur le papier avec la pression : c’est une gravure <b>en creux</b>.</p>
+        <ol class="pasos3"><li><b>Raye</b>Reporte ton croquis sur la face argentée et raye les lignes avec la pointe. Si tu arraches des morceaux de la couche argentée, tu obtiendras des taches sombres.</li><li><b>Encre</b>Étale la peinture à l’huile noire avec une carte et frotte pour la faire entrer dans les sillons.</li><li><b>Essuie</b>Enlève la peinture de la surface avec du papier journal : l’encre reste seulement dans les sillons.</li></ol>
+        <p class="ojo"><b>L’inverse du relief :</b> en pointe sèche, ce que tu rayes sort noir et la surface propre sort blanche.</p>
+        <p class="ojo"><b>Sécurité et hygiène :</b> raye toujours avec la pointe dirigée loin de la main qui tient la plaque. Mets des gants avec l’huile et n’utilise pas de solvants.</p>`],
+      tirada: ['Repérage, tirage, signature et numérotation', h => `
         <ul class="cual">
-          <li><b>1 · Épreuve</b><span>Tire une première estampe sur du papier ordinaire. Corrige la matrice si besoin.</span></li>
-          <li><b>2 · Pression</b><span>Papier sur la matrice encrée, une feuille propre par-dessus, puis passe le <strong>rouleau à pâtisserie</strong> avec force dans un sens puis dans l’autre.</span></li>
-          <li><b>3 · Tirage</b><span>Recommence 3 à 5 fois, en encrant pareil à chaque fois pour que les estampes se ressemblent.</span></li>
-          <li><b>4 · Signature</b><span>Une fois sèches, au crayon dans la marge : numéro à gauche, signature à droite.</span></li>
+          <li><b>1 · Épreuve</b><span>Tire une épreuve de la pointe sèche dans ton carnet. Corrige la plaque si besoin.</span></li>
+          <li><b>2 · Repérage</b><span>Pour imprimer deux plaques sur le même papier, utilise un <strong>gabarit de repérage</strong> : marque où va la plaque et où va le papier, et place-les toujours au même endroit.</span></li>
+          <li><b>3 · Premier passage</b><span>Imprime le fond en monotype et laisse-le sécher jusqu’à la séance suivante.</span></li>
+          <li><b>4 · Deuxième passage</b><span>Encre la pointe sèche, place-la dans le repérage et imprime par-dessus avec le <strong>rouleau à pâtisserie</strong>, fort dans un sens puis dans l’autre.</span></li>
+          <li><b>5 · Signature</b><span>Quand elles sont sèches, au crayon dans la marge : le numéro à gauche, la signature à droite.</span></li>
         </ul>
-        <p class="tip"><b>Pas de rouleau ?</b> Le dos d’une cuillère, en petits cercles, presse bien aussi.</p>
-        <p class="ojo"><b>Nettoyage :</b> la gouache part à l’eau. Lave la matrice tout de suite si tu vas l’encrer d’une autre couleur.</p>
+        <p class="tip"><b>Édition variée :</b> si tu changes les couleurs du fond à chaque estampe, elles ne sont pas identiques. On les numérote ainsi : E/V 1/3, E/V 2/3, E/V 3/3.</p>
+        <p class="ojo"><b>Nettoyage :</b> l’huile ne part pas à l’eau. D’abord de l’huile végétale et du papier, ensuite de l’eau et du savon.</p>
         ${h.cuaderno('colle ta meilleure épreuve et note ce que tu as corrigé entre la première et la dernière estampe.')}`],
       proceso: ['Le processus de création', h => `
         <ol class="fases-n2">
-          <li><b>Objectif</b><span>Que veux-je faire ressentir à la personne qui recevra la carte ?</span><em>Activité 4</em></li>
+          <li><b>Objectif</b><span>Que veux-je faire ressentir à la personne qui recevra la carte ?</span><em>Activité 3</em></li>
           <li><b>Information</b><span>Références : les artistes du jour 1 et tes essais du laboratoire.</span><em>Activités 1 et 2</em></li>
-          <li><b>Croquis</b><span>Trois idées rapides dans le carnet. Choisis-en une.</span><em>Activité 4</em></li>
-          <li><b>Projet</b><span>Technique, couleurs, texte (en miroir !) et format.</span><em>Activité 4</em></li>
-          <li><b>Réalisation</b><span>Matrice, épreuve et estampe finale sur carton.</span><em>Activité 4</em></li>
-          <li><b>Présentation</b><span>La carte de vœux, exposée.</span><em>Activité 4</em></li>
-          <li><b>Évaluation</b><span>Autoréflexion, autoévaluation et évaluation entre camarades.</span><em>Activité 4</em></li>
+          <li><b>Croquis</b><span>Trois idées rapides dans le carnet. Choisis-en une.</span><em>Activité 3</em></li>
+          <li><b>Projet</b><span>Technique, couleurs, texte (en miroir !) et format.</span><em>Activité 3</em></li>
+          <li><b>Réalisation</b><span>Matrice, épreuve et estampe finale sur carton.</span><em>Activité 3</em></li>
+          <li><b>Présentation</b><span>La carte de vœux, exposée.</span><em>Activité 3</em></li>
+          <li><b>Évaluation</b><span>Autoréflexion, autoévaluation et évaluation entre camarades.</span><em>Activité 3</em></li>
         </ol>
         <p class="tip"><b>Une carte de vœux se lit en un coup d’œil :</b> une image claire, peu de couleurs et un texte court.</p>`],
       exponer: ['Présenter et évaluer ton travail', h => `
@@ -149,19 +153,17 @@
       fases: [
         ['Enquête', 'Une gravure historique : qui, quand, comment et quel rapport avec aujourd’hui.'],
         ['Expérimente', 'Le laboratoire des traces : gestes, outils et techniques.'],
-        ['Imprime', 'Monotype et matrice en polystyrène, avec ton tirage signé et numéroté.'],
-        ['Souhaite', 'Ta carte de vœux imprimée, exposée et évaluée.']
+        ['Imprime et souhaite', 'Ta carte de vœux du collège : fond en monotype et pointe sèche sur brique alimentaire, en un petit tirage signé, exposé et évalué.']
       ],
       entregasT: 'Ce que tu dois rendre',
       entregas: [
         'Le <b>carnet d’artiste</b> avec la fiche de la gravure, les essais du laboratoire, la meilleure épreuve de l’atelier, les croquis et l’autoévaluation.',
-        'Le <b>tirage</b> de l’atelier d’impression (3 à 5 estampes signées et numérotées).',
-        'La <b>carte de vœux</b> sur carton, pour l’exposition.'
+        'La <b>carte de vœux</b> : trois estampes sur papier cartonné, signées et numérotées en édition variée. La meilleure va à l’exposition de l’établissement.'
       ],
       pista: 'Les meilleures estampes naissent de nombreux essais. Se salir fait partie du jeu.'
     },
     act: {
-      intro: 'Quatre activités qui vont de regarder à créer. Chacune indique si elle se fait dans le carnet d’artiste et ce qu’il faut rendre.',
+      intro: 'Trois activités qui vont de regarder à créer. Chacune indique si elle se fait dans le carnet d’artiste et ce qu’il faut rendre.',
       acts: [
         ['Détectives de la gravure', 'Enquêter', {
           cuaderno: true,
@@ -191,35 +193,22 @@
           donde: 'Dans le carnet d’artiste, avec de la gouache et le matériel de ta trousse.',
           entrega: 'Les neuf cases commentées dans le carnet.'
         }],
-        ['Atelier d’impression', 'Imprimer', {
+        ['La carte de vœux du collège', 'Imprimer et exposer', {
           cuaderno: true,
-          obj: 'Imprimer en monotype et avec une matrice en polystyrène, en choisissant l’outil et le geste selon l’effet recherché.',
-          pasos: [
-            ['<b>Monotype direct</b> :', ['peins un paysage d’hiver à la gouache sur la pochette plastique ;', 'pose le papier dessus et presse avec la main ou le rouleau à pâtisserie ;', 'soulève le papier par un coin.']],
-            ['<b>Monotype soustractif</b> :', ['couvre le plastique de gouache foncée ;', 'dessine en enlevant de la peinture avec un bâtonnet, un coton-tige ou le doigt ;', 'imprime. Ce que tu as enlevé sortira blanc, comme de la neige ou de la lumière.']],
-            ['<b>Matrice en polystyrène</b> :', ['découpe les bords de ta barquette ;', 'dessine en creusant avec le crayon (si tu écris, à l’envers !) ;', 'encre en couche fine à l’éponge ou au pinceau ;', 'tire une épreuve et corrige.']],
-            '<b>Tirage :</b> tire 3 à 5 estampes avec la matrice en polystyrène, en pressant avec le <b>rouleau à pâtisserie</b>.',
-            'Une fois sèches, <b>signe-les et numérote-les</b> au crayon (1/5, 2/5…).',
-            'Colle dans le carnet ton meilleur monotype et ta meilleure épreuve, et note ce que tu as changé pour t’améliorer.'
-          ],
-          donde: 'Dans la salle d’arts plastiques. Les épreuves sont collées dans le carnet d’artiste ; le tirage se fait sur papier à part.',
-          entrega: 'Le tirage signé et numéroté, au professeur, et les épreuves collées dans le carnet.'
-        }],
-        ['La carte de vœux du collège', 'Créer et exposer', {
-          cuaderno: true,
-          obj: 'Créer une carte de vœux d’hiver imprimée, expliquer comment elle a été faite et évaluer le processus.',
+          obj: 'Créer la carte de vœux d’hiver du collège en combinant monotype et pointe sèche sur brique alimentaire en un petit tirage, puis la présenter et l’évaluer.',
           pasos: [
             'Pense à qui elle s’adresse et à ce que tu veux faire ressentir : joie, calme, froid, lumière, vivre-ensemble…',
-            'Fais <b>trois croquis</b> rapides dans le carnet. Choisis-en un et note la technique, les couleurs et le texte.',
-            'Si elle a un texte, écris-le <b>en miroir</b> sur la matrice.',
-            'Prépare la matrice (polystyrène, monotype ou les deux combinés) et tire une épreuve.',
-            'Imprime la version finale sur <b>carton</b>, au format indiqué par le professeur.',
-            'Signe-la au crayon dans la marge.',
+            'Fais <b>trois croquis</b> rapides dans le carnet. Choisis-en un et sépare ce qui sera le <b>fond de couleur</b> (monotype) et ce qui sera le <b>trait</b> (pointe sèche). Note les couleurs et le texte.',
+            ['<b>Plaque de pointe sèche</b> :', ['reporte le croquis sur un morceau de brique, sur la face argentée (s’il y a du texte, en miroir !) ;', 'raye les lignes avec la pointe et arrache la couche argentée là où tu veux des taches sombres ;', 'encre à l’huile noire, essuie la surface et tire une épreuve dans le carnet. Corrige ce qui ne va pas.']],
+            ['<b>Fond en monotype</b> :', ['sur l’autre morceau de brique, non rayé, peins le fond à l’huile (direct) ou couvre-le et retire de la peinture (soustractif) ;', 'place-le dans le gabarit de repérage et imprime sur le papier cartonné humide ;', 'laisse sécher jusqu’à la séance suivante.']],
+            '<b>Deuxième passage :</b> encre la plaque de pointe sèche, place-la dans le gabarit de repérage et imprime par-dessus le fond avec le <b>rouleau à pâtisserie</b>.',
+            'Tire <b>trois estampes</b> en changeant les couleurs du fond : c’est une <b>édition variée</b>. Signe-les et numérote-les au crayon (E/V 1/3, E/V 2/3, E/V 3/3).',
+            'Colle dans le carnet ta meilleure épreuve et note ce que tu as changé pour t’améliorer.',
             'Présente ta carte à la classe en une minute : ce que tu voulais dire, comment tu l’as faite et ce que tu changerais.',
             'Écris ton <b>autoévaluation</b> dans le carnet avec la grille de cette unité.'
           ],
-          donde: 'Croquis et autoévaluation dans le carnet d’artiste ; la carte de vœux, sur carton.',
-          entrega: 'La carte de vœux, pour l’exposition du collège, et le carnet avec les croquis et l’autoévaluation.'
+          donde: 'Dans la salle d’arts plastiques. Croquis, épreuves et autoévaluation dans le carnet d’artiste ; les estampes, sur papier cartonné.',
+          entrega: 'Les trois estampes signées et numérotées, au professeur (la meilleure va à l’exposition de l’établissement), et le carnet avec croquis, épreuves et autoévaluation.'
         }]
       ],
       cuadSi: '📒 Se fait dans le carnet d’artiste', cuadNo: 'Ne se fait pas dans le carnet d’artiste',
@@ -228,8 +217,7 @@
       grupos: [
         ['Détectives de la gravure', ['La fiche a l’artiste, le siècle, la technique et ce qu’on voit.', 'J’ai comparé l’œuvre avec un usage actuel.']],
         ['Laboratoire des traces', ['J’ai neuf cases avec leur outil, leur geste et leur effet.', 'J’ai essayé des techniques sèches et humides.']],
-        ['Atelier d’impression', ['J’ai fait un monotype direct et un soustractif.', 'Ma matrice a le texte en miroir (s’il y a du texte).', 'Mon tirage est signé et numéroté.']],
-        ['Carte de vœux', ['J’ai trois croquis et j’en ai choisi un.', 'La carte est imprimée sur carton et signée.', 'J’ai écrit mon autoévaluation.']]
+        ['La carte de vœux du collège', ['J’ai trois croquis et j’en ai choisi un.', 'Ma plaque de pointe sèche a le texte en miroir (s’il y a du texte).', 'J’ai imprimé le fond en monotype et la pointe sèche par-dessus, avec repérage.', 'J’ai trois estampes signées et numérotées (E/V).', 'J’ai présenté ma carte et écrit mon autoévaluation.']]
       ],
       progreso: (n, t) => `${n} sur ${t}`, borrar: 'Effacer mes coches', confirmar: 'Sûr ? Appuie encore pour effacer.'
     },
@@ -254,11 +242,10 @@
           ['IL 2.1.1', 'Geste et outil', '2.1', 'Explore avec initiative plusieurs outils et gestes à la gouache.', ['N’expérimente pas.', 'Moins de quatre cases ou toutes pareilles.', 'Six cases avec des outils différents.', 'Six cases et le même outil avec deux gestes.', 'Exploration variée et créative qui va au-delà de la consigne.']],
           ['IL 2.1.2', 'Techniques et supports', '2.1', 'Essaie des techniques sèches et humides et choisit le support adapté.', ['Ne les essaie pas.', 'Essaie une seule technique.', 'Essaie des techniques sèches et humides.', 'Essaie sèches et humides et explique quel support convient.', 'Combine les techniques et justifie le support de chacune.']],
           ['IL 1.2.2', 'Références', '1.2', 'Relie une de ses traces à celle d’un artiste et l’explique.', ['Ne fait aucun lien.', 'Cite un artiste sans expliquer.', 'Relie une trace à un artiste.', 'Relie et explique la ressemblance.', 'Relie plusieurs traces à des artistes et évalue leurs différences.']]]],
-        ['Activité 3. Atelier d’impression', [
-          ['IL 2.2.1', 'Monotype', '2.2', 'Imprime un monotype direct et un soustractif avec une intention expressive.', ['Ne les réalise pas.', 'Un seul, ou flous.', 'Les deux, avec un défaut de pression ou de peinture.', 'Les deux, nets et avec intention.', 'Les deux, très expressifs et bien réalisés.']],
-          ['IL 2.2.2', 'Matrice en polystyrène', '2.2', 'Prépare la matrice avec des sillons nets et l’image (et le texte) pensés en miroir.', ['Pas de matrice.', 'Sillons faibles ou texte à l’endroit.', 'Sillons marqués avec quelques erreurs.', 'Matrice nette et bien pensée en miroir.', 'Matrice soignée, avec textures et détails bien réussis.']],
-          ['IL 2.2.3', 'Tirage', '2.2', 'Tire 3 à 5 estampes régulières, signées et numérotées.', ['Pas de tirage.', 'Une ou deux estampes, ou très irrégulières.', 'Trois estampes avec des différences.', 'Trois à cinq estampes régulières, signées et numérotées.', 'Tirage régulier et propre, signature et numérotation correctes.']]]],
-        ['Activité 4. La carte de vœux du collège', [
+        ['Activité 3. La carte de vœux du collège', [
+          ['IL 2.2.1', 'Fond en monotype', '2.2', 'Imprime le fond en monotype, direct ou soustractif, avec une intention expressive.', ['Ne le réalise pas.', 'Flou ou sans intention.', 'Correct, avec quelques défauts de peinture ou de pression.', 'Net et avec intention.', 'Très expressif et bien résolu.']],
+          ['IL 2.2.2', 'Plaque de pointe sèche', '2.2', 'Raye la plaque de brique avec des lignes nettes et l’image (et le texte) pensés en miroir.', ['Pas de plaque.', 'Lignes faibles ou texte à l’endroit.', 'Lignes marquées avec quelques défauts.', 'Plaque nette et bien pensée en miroir.', 'Plaque soignée, avec lignes, textures et taches bien résolues.']],
+          ['IL 2.2.3', 'Repérage et tirage', '2.2', 'Imprime les deux plaques avec repérage et tire trois estampes signées et numérotées en édition variée.', ['Pas de tirage.', 'Une estampe, ou plaques décalées.', 'Deux ou trois estampes avec des défauts de repérage.', 'Trois estampes bien repérées, signées et numérotées.', 'Tirage propre et bien repéré, avec signature et numérotation E/V correctes.']],
           ['IL 2.2.4', 'La carte de vœux', '2.2', 'Crée une carte de vœux imprimée avec une intention claire et la technique adaptée.', ['Inachevée.', 'Achevée, sans intention claire.', 'Idée claire avec des défauts d’impression.', 'Idée claire et impression correcte sur carton.', 'Carte originale, expressive et très bien imprimée.']],
           ['IL 4.2.1', 'Processus dans le carnet', '4.2', 'Les croquis et les épreuves montrent comment on est arrivé au résultat.', ['Pas de croquis.', 'Un croquis.', 'Trois croquis.', 'Trois croquis annotés (technique, couleur et texte).', 'Processus complet et raisonné du croquis au résultat final.']],
           ['IL 4.2.2', 'Présentation', '4.2', 'Présente sa carte : ce qu’il voulait dire, comment il l’a faite et ce qu’il changerait.', ['Ne la présente pas.', 'La présente sans expliquer.', 'Explique l’idée ou le processus.', 'Explique l’idée, le processus et une difficulté.', 'Explique clairement idée, processus, difficultés et réussites.']],

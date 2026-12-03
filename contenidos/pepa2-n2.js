@@ -39,7 +39,7 @@
       subt: 'Los vídeos están en español. En YouTube puedes activar los subtítulos y traducirlos automáticamente a tu idioma.',
       videosT: 'Vídeos de la unidad', videosP: 'Todos los vídeos de la teoría, ordenados por días. Se abren en YouTube.',
       enlacesT: 'Dónde ver grabados',
-      recIntro: '<b>Material del taller:</b> témpera, pinceles (uno seco y gastado vale), esponja, <b>rodillo de panadero</b> y la parte de atrás de una cuchara para presionar, una funda de plástico o un acetato, papel y cartulina. Cada alumno trae <b>una bandeja de poliestireno limpia</b> (de las de fruta o verdura) y viejos periódicos para proteger la mesa. Si llegan los rodillos de espuma, los usaremos para entintar.'
+      recIntro: '<b>Material del aula de plástica:</b> témpera, pinceles y esponja para el laboratorio de huellas; para estampar, <b>óleo</b> negro y dos o tres colores, una tarjeta vieja para extenderlo, <b>rodillo de panadero</b>, papel de periódico y trapos para limpiar, guantes, cartulina y una plantilla de registro. Cada alumno trae <b>dos trozos iguales de tetrabrik</b> (de leche o zumo, abiertos, lavados y secos) y un <b>punzón</b>: la punta del compás o un clavo grueso.'
     },
     enlaces: [
       ['Museo del Prado', 'https://www.museodelprado.es/', 'Busca «Caprichos» o «Desastres de la guerra»: los grabados de Goya en alta resolución.'],
@@ -53,7 +53,7 @@
         <p class="def"><b>Estampar</b> es pasar una imagen de una superficie a otra presionando. La superficie que lleva la imagen es la <b>matriz</b>; lo que sale en el papel es la <b>estampa</b>.</p>
         ${h.fig('estampa')}
         <ul class="cual cual5">
-          <li><b>Matriz</b><span>La plancha que entintas: madera, metal, linóleo, poliestireno, plástico…</span></li>
+          <li><b>Matriz</b><span>La plancha que entintas: madera, metal, linóleo, tetrabrik…</span></li>
           <li><b>Estampa</b><span>La imagen impresa en el papel.</span></li>
           <li><b>Prueba</b><span>Una estampa de ensayo para ver cómo va.</span></li>
           <li><b>Tirada</b><span>El conjunto de estampas iguales sacadas de una matriz.</span></li>
@@ -111,19 +111,20 @@
           <li><b>Papel fino</b><span>Lápiz y rotulador. Con agua se arruga.</span></li>
           <li><b>Papel de dibujo grueso</b><span>Témpera y acuarela: aguanta el agua sin romperse.</span></li>
           <li><b>Cartulina</b><span>Témpera, estampas y la felicitación final.</span></li>
-          <li><b>Plástico o acetato</b><span>No absorbe: perfecto como matriz de la monotipia.</span></li>
+          <li><b>Tetrabrik</b><span>Por la cara plateada no absorbe: sirve como plancha para la monotipia y para la punta seca.</span></li>
         </ul>
         ${h.cuaderno('pega cada prueba del laboratorio y escribe al lado el instrumento, el gesto y el efecto que consigue.')}`],
 
       monotipia: ['La monotipia: una estampa única', h => `
-        <p class="def"><b>Monotipia</b>: pintas sobre una superficie lisa que no absorbe (plástico, acetato, cristal) y presionas un papel encima. Solo sale <b>una estampa buena</b>: por eso se llama así.</p>
+        <p class="def"><b>Monotipia</b>: pintas sobre una superficie lisa que no absorbe (la cara plateada del tetrabrik, un acetato, un cristal) y presionas un papel encima. Solo sale <b>una estampa buena</b>: por eso se llama así.</p>
         <ul class="cards3">
-          <li><b>Directa</b><span>Pintas el dibujo sobre el plástico con pincel, dedo o esponja, y estampas.</span></li>
-          <li><b>Sustractiva</b><span>Cubres el plástico de témpera y <strong>quitas</strong> pintura con un palillo, un bastoncillo o el dedo. Lo que quitas sale blanco.</span></li>
+          <li><b>Directa</b><span>Pintas sobre la plancha con pincel, dedo o tarjeta, y estampas.</span></li>
+          <li><b>Sustractiva</b><span>Cubres la plancha de óleo y <strong>quitas</strong> pintura con un palillo, un bastoncillo o un trapo. Lo que quitas sale blanco.</span></li>
           <li><b>Mixta</b><span>Combinas las dos: quitas y añades en la misma plancha.</span></li>
         </ul>
-        <ol class="pasos3"><li><b>Pinta rápido</b>La témpera se seca enseguida. Trabaja una zona pequeña.</li><li><b>Presiona</b>Papel encima y pasa la mano, la cuchara o el rodillo de panadero.</li><li><b>Levanta</b>Despega el papel desde una esquina, sin arrastrar.</li></ol>
-        <p class="tip"><b>Si sale seca o en manchas</b>, la pintura estaba muy seca; <b>si se emborrona</b>, había demasiada. La segunda estampa que sacas de la misma plancha, más pálida, se llama <b>fantasma</b>.</p>`],
+        <ol class="pasos3"><li><b>Pinta en capa fina</b>El óleo tarda en secar: tienes tiempo, pero si pones mucho se emborrona.</li><li><b>Presiona</b>Cartulina humedecida encima, una hoja limpia y pasa el rodillo de panadero.</li><li><b>Levanta</b>Despega el papel desde una esquina, sin arrastrar.</li></ol>
+        <p class="tip"><b>Si sale pálida o en manchas</b>, había poca pintura o poca presión; <b>si se emborrona</b>, había demasiada. La segunda estampa que sacas de la misma plancha, más pálida, se llama <b>fantasma</b>.</p>
+        <p class="ojo"><b>En tu felicitación</b>, la monotipia es el <b>fondo de color</b>. Encima estamparás la punta seca.</p>`],
 
       procedimientos: ['Directo, aditivo y sustractivo', h => `
         <p>Las técnicas de estampación se ordenan según cómo se hace la matriz:</p>
@@ -131,32 +132,35 @@
         <ul class="cual cual3">
           <li><b>Directo</b><span>Pintas sobre la plancha y estampas: la monotipia.</span></li>
           <li><b>Aditivo</b><span>Pegas materiales sobre un cartón (cuerda, tela, hojas, recortes): la <strong>colagrafía</strong>. Imprime lo que sobresale.</span></li>
-          <li><b>Sustractivo</b><span>Quitas o hundes material: xilografía, linóleo y vuestra <strong>bandeja de poliestireno</strong>.</span></li>
+          <li><b>Sustractivo</b><span>Quitas o hundes material: xilografía, linóleo, aguafuerte y la <strong>punta seca</strong>.</span></li>
         </ul>
-        <h3 class="sub">Tu matriz de poliestireno</h3>
-        <ol class="pasos3"><li><b>Recorta</b>Corta los bordes de la bandeja para tener una plancha plana.</li><li><b>Dibuja hundiendo</b>Aprieta con un lápiz sin punta afilada: cada surco quedará <b>blanco</b>.</li><li><b>Entinta</b>Témpera en capa fina con esponja a toques o pincel plano. Si hay mucha, se llenan los surcos.</li></ol>
-        <p class="ojo"><b>Seguridad e higiene:</b> no uses cúter; basta con el lápiz y unas tijeras. Trae la bandeja lavada y seca, mejor de fruta o verdura.</p>`],
+        <h3 class="sub">Tu plancha de punta seca sobre tetrabrik</h3>
+        <p>En la <b>punta seca</b> se raya la plancha con una punta. La tinta se queda <b>dentro de los surcos</b> y sale al papel con la presión: es un grabado <b>en hueco</b>.</p>
+        <ol class="pasos3"><li><b>Raya</b>Pasa el boceto a la cara plateada y raya las líneas con el punzón. Si levantas trozos de la capa plateada, saldrán manchas oscuras.</li><li><b>Entinta</b>Extiende óleo negro con una tarjeta y frota para que entre en los surcos.</li><li><b>Limpia</b>Quita el óleo de la superficie con papel de periódico: la tinta se queda solo en los surcos.</li></ol>
+        <p class="ojo"><b>Al revés que el relieve:</b> en la punta seca lo que rayas sale negro y la superficie limpia sale blanca.</p>
+        <p class="ojo"><b>Seguridad e higiene:</b> raya siempre con el punzón hacia fuera de la mano que sujeta la plancha. Usa guantes con el óleo y no uses disolventes.</p>`],
 
-      tirada: ['Prueba, tirada, firma y numeración', h => `
+      tirada: ['Registro, tirada, firma y numeración', h => `
         <ul class="cual">
-          <li><b>1 · Prueba</b><span>Saca una primera estampa en papel normal. Corrige la matriz si hace falta.</span></li>
-          <li><b>2 · Presión</b><span>Papel sobre la matriz entintada, una hoja limpia encima y pasa el <strong>rodillo de panadero</strong> con fuerza en una dirección y luego en la otra.</span></li>
-          <li><b>3 · Tirada</b><span>Repite de 3 a 5 veces, entintando igual cada vez para que salgan parecidas.</span></li>
-          <li><b>4 · Firma</b><span>Cuando estén secas, a lápiz y en el margen: número a la izquierda, firma a la derecha.</span></li>
+          <li><b>1 · Prueba</b><span>Saca una prueba de la punta seca en el cuaderno. Corrige la plancha si hace falta.</span></li>
+          <li><b>2 · Registro</b><span>Para estampar dos planchas en el mismo papel, usa una <strong>plantilla de registro</strong>: marca dónde va la plancha y dónde va el papel, y colócalos siempre en el mismo sitio.</span></li>
+          <li><b>3 · Primera pasada</b><span>Estampa la monotipia de fondo y déjala secar hasta la sesión siguiente.</span></li>
+          <li><b>4 · Segunda pasada</b><span>Entinta la punta seca, colócala en el registro y estampa encima con el <strong>rodillo de panadero</strong>, con fuerza en una dirección y luego en la otra.</span></li>
+          <li><b>5 · Firma</b><span>Cuando estén secas, a lápiz y en el margen: número a la izquierda, firma a la derecha.</span></li>
         </ul>
-        <p class="tip"><b>Sin rodillo:</b> la parte de atrás de una cuchara, en círculos pequeños, también presiona bien.</p>
-        <p class="ojo"><b>Limpieza:</b> la témpera se va con agua. Lava la matriz enseguida si la vas a volver a entintar con otro color.</p>
+        <p class="tip"><b>Edición variada:</b> si cambias los colores del fondo en cada estampa, no son idénticas. Se numeran así: E/V 1/3, E/V 2/3, E/V 3/3.</p>
+        <p class="ojo"><b>Limpieza:</b> el óleo no se va con agua. Primero, aceite vegetal y papel; después, agua y jabón.</p>
         ${h.cuaderno('pega tu mejor prueba y anota qué corregiste entre la primera y la última estampa.')}`],
 
       proceso: ['El proceso de creación', h => `
         <ol class="fases-n2">
-          <li><b>Objetivo</b><span>¿Qué quiero que sienta quien reciba la felicitación?</span><em>Actividad 4</em></li>
+          <li><b>Objetivo</b><span>¿Qué quiero que sienta quien reciba la felicitación?</span><em>Actividad 3</em></li>
           <li><b>Información</b><span>Referentes: los artistas del día 1 y tus pruebas del laboratorio.</span><em>Actividades 1 y 2</em></li>
-          <li><b>Bocetos</b><span>Tres ideas rápidas en el cuaderno. Elige una.</span><em>Actividad 4</em></li>
-          <li><b>Proyecto</b><span>Técnica, colores, texto (¡en espejo!) y formato.</span><em>Actividad 4</em></li>
-          <li><b>Realización</b><span>Matriz, prueba y estampa final en cartulina.</span><em>Actividad 4</em></li>
-          <li><b>Presentación</b><span>La felicitación, expuesta.</span><em>Actividad 4</em></li>
-          <li><b>Evaluación</b><span>Autorreflexión, autoevaluación y evaluación entre compañeros.</span><em>Actividad 4</em></li>
+          <li><b>Bocetos</b><span>Tres ideas rápidas en el cuaderno. Elige una.</span><em>Actividad 3</em></li>
+          <li><b>Proyecto</b><span>Técnica, colores, texto (¡en espejo!) y formato.</span><em>Actividad 3</em></li>
+          <li><b>Realización</b><span>Matriz, prueba y estampa final en cartulina.</span><em>Actividad 3</em></li>
+          <li><b>Presentación</b><span>La felicitación, expuesta.</span><em>Actividad 3</em></li>
+          <li><b>Evaluación</b><span>Autorreflexión, autoevaluación y evaluación entre compañeros.</span><em>Actividad 3</em></li>
         </ol>
         <p class="tip"><b>Una felicitación se lee de un vistazo:</b> una imagen clara, pocos colores y un texto corto.</p>`],
 
@@ -178,20 +182,18 @@
       fases: [
         ['Investiga', 'Un grabado histórico: quién, cuándo, cómo y qué tiene que ver con hoy.'],
         ['Experimenta', 'El laboratorio de huellas: gestos, instrumentos y técnicas.'],
-        ['Estampa', 'Monotipia y matriz de poliestireno, con tu tirada firmada y numerada.'],
-        ['Felicita', 'Tu felicitación estampada, expuesta y valorada.']
+        ['Estampa y felicita', 'Tu felicitación del IES: monotipia de fondo y punta seca sobre tetrabrik, en una pequeña tirada firmada, expuesta y valorada.']
       ],
       entregasT: 'Qué tienes que entregar',
       entregas: [
         'El <b>cuaderno de artista</b> con la ficha del grabado, las pruebas del laboratorio, la mejor prueba del taller, los bocetos y la autoevaluación.',
-        'La <b>tirada</b> del taller de estampación (de 3 a 5 estampas firmadas y numeradas).',
-        'La <b>felicitación</b> en cartulina, para la exposición.'
+        'La <b>felicitación</b>: tres estampas en cartulina, firmadas y numeradas como edición variada. La mejor va a la exposición del centro.'
       ],
       pista: 'Las mejores estampas nacen de muchas pruebas. Mancharse forma parte del juego.'
     },
 
     act: {
-      intro: 'Cuatro actividades que van de mirar a crear. Cada una dice si se hace en el cuaderno de artista y qué se entrega.',
+      intro: 'Tres actividades que van de mirar a crear. Cada una dice si se hace en el cuaderno de artista y qué se entrega.',
       acts: [
         ['Detectives del grabado', 'Investigar', {
           cuaderno: true,
@@ -221,35 +223,22 @@
           donde: 'En el cuaderno de artista, con témpera y el material del estuche.',
           entrega: 'Las nueve casillas comentadas en el cuaderno.'
         }],
-        ['Taller de estampación', 'Estampar', {
+        ['La felicitación del IES', 'Estampar y exponer', {
           cuaderno: true,
-          obj: 'Estampar con monotipia y con una matriz de poliestireno, eligiendo la herramienta y el gesto según el efecto que buscas.',
-          pasos: [
-            ['<b>Monotipia directa</b>:', ['pinta un paisaje de invierno sobre la funda de plástico con témpera;', 'coloca el papel encima y presiona con la mano o con el rodillo de panadero;', 'levanta el papel desde una esquina.']],
-            ['<b>Monotipia sustractiva</b>:', ['cubre el plástico de témpera oscura;', 'dibuja quitando pintura con un palillo, un bastoncillo o el dedo;', 'estampa. Lo que has quitado saldrá blanco, como nieve o luz.']],
-            ['<b>Matriz de poliestireno</b>:', ['recorta los bordes de tu bandeja;', 'dibuja hundiendo con el lápiz (si escribes, ¡al revés!);', 'entinta en capa fina con esponja o pincel;', 'saca una prueba y corrige.']],
-            '<b>Tirada:</b> saca de 3 a 5 estampas con la matriz de poliestireno, presionando con el <b>rodillo de panadero</b>.',
-            'Cuando estén secas, <b>fírmalas y numéralas</b> a lápiz (1/5, 2/5…).',
-            'Pega en el cuaderno tu mejor monotipia y tu mejor prueba, y anota qué cambiaste para mejorar.'
-          ],
-          donde: 'En el aula de plástica. Las pruebas se pegan en el cuaderno de artista; la tirada se hace en papel aparte.',
-          entrega: 'La tirada firmada y numerada, al profesor, y las pruebas pegadas en el cuaderno.'
-        }],
-        ['La felicitación del IES', 'Crear y exponer', {
-          cuaderno: true,
-          obj: 'Crear una felicitación de invierno estampada, explicar cómo se hizo y valorar el proceso.',
+          obj: 'Crear la felicitación de invierno del IES combinando monotipia y punta seca sobre tetrabrik en una pequeña tirada, y presentarla y valorarla.',
           pasos: [
             'Piensa a quién va dirigida y qué quieres que sienta: alegría, calma, frío, luz, convivencia…',
-            'Haz <b>tres bocetos</b> rápidos en el cuaderno. Elige uno y anota la técnica, los colores y el texto.',
-            'Si lleva texto, escríbelo <b>en espejo</b> en la matriz.',
-            'Prepara la matriz (poliestireno, monotipia o las dos combinadas) y saca una prueba.',
-            'Estampa la versión final en <b>cartulina</b>, en el formato que indique el profesor.',
-            'Fírmala a lápiz en el margen.',
+            'Haz <b>tres bocetos</b> rápidos en el cuaderno. Elige uno y separa lo que será <b>fondo de color</b> (monotipia) y lo que será <b>línea</b> (punta seca). Anota los colores y el texto.',
+            ['<b>Plancha de punta seca</b>:', ['pasa el boceto a un trozo de tetrabrik, por la cara plateada (si lleva texto, ¡en espejo!);', 'raya las líneas con el punzón y levanta la capa plateada donde quieras manchas oscuras;', 'entinta con óleo negro, limpia la superficie y saca una prueba en el cuaderno. Corrige lo que falle.']],
+            ['<b>Monotipia de fondo</b>:', ['en el otro trozo de tetrabrik, sin rayar, pinta el fondo con óleo (directa) o cúbrelo y quita pintura (sustractiva);', 'colócalo en la plantilla de registro y estampa sobre la cartulina humedecida;', 'deja secar hasta la sesión siguiente.']],
+            '<b>Segunda pasada:</b> entinta la plancha de punta seca, colócala en la plantilla de registro y estampa encima del fondo con el <b>rodillo de panadero</b>.',
+            'Saca <b>tres estampas</b> cambiando los colores del fondo: es una <b>edición variada</b>. Fírmalas y numéralas a lápiz (E/V 1/3, E/V 2/3, E/V 3/3).',
+            'Pega en el cuaderno tu mejor prueba y anota qué cambiaste para mejorar.',
             'Presenta tu felicitación a la clase en un minuto: qué querías contar, cómo la hiciste y qué cambiarías.',
             'Escribe tu <b>autoevaluación</b> en el cuaderno con la rúbrica de esta unidad.'
           ],
-          donde: 'Bocetos y autoevaluación en el cuaderno de artista; la felicitación, en cartulina.',
-          entrega: 'La felicitación, para la exposición del centro, y el cuaderno con bocetos y autoevaluación.'
+          donde: 'En el aula de plástica. Bocetos, pruebas y autoevaluación en el cuaderno de artista; las estampas, en cartulina.',
+          entrega: 'Las tres estampas firmadas y numeradas, al profesor (la mejor va a la exposición del centro), y el cuaderno con bocetos, pruebas y autoevaluación.'
         }]
       ],
       cuadSi: '📒 Se realiza en el cuaderno de artista', cuadNo: 'No se realiza en el cuaderno de artista',
@@ -258,8 +247,7 @@
       grupos: [
         ['Detectives del grabado', ['La ficha tiene autor, siglo, técnica y lo que se ve.', 'He comparado la obra con un uso actual.']],
         ['Laboratorio de huellas', ['Tengo las nueve casillas con su instrumento, gesto y efecto.', 'He probado técnicas secas y húmedas.']],
-        ['Taller de estampación', ['He hecho una monotipia directa y una sustractiva.', 'Mi matriz tiene el texto en espejo (si lleva texto).', 'Mi tirada está firmada y numerada.']],
-        ['Felicitación', ['Tengo tres bocetos y he elegido uno.', 'La felicitación está estampada en cartulina y firmada.', 'He escrito mi autoevaluación.']]
+        ['La felicitación del IES', ['Tengo tres bocetos y he elegido uno.', 'Mi plancha de punta seca tiene el texto en espejo (si lleva texto).', 'He estampado la monotipia de fondo y la punta seca encima, con registro.', 'Tengo tres estampas firmadas y numeradas (E/V).', 'He presentado mi felicitación y he escrito mi autoevaluación.']]
       ],
       progreso: (n, t) => `Llevas ${n} de ${t}`, borrar: 'Borrar mis marcas', confirmar: '¿Seguro? Pulsa otra vez para borrar.'
     },
@@ -285,11 +273,10 @@
           ['IL 2.1.1', 'Gesto e instrumento', '2.1', 'Explora con iniciativa varias herramientas y gestos con témpera.', ['No experimenta.', 'Menos de cuatro casillas o todas iguales.', 'Seis casillas con instrumentos distintos.', 'Seis casillas y el mismo instrumento con dos gestos.', 'Exploración variada y creativa que va más allá de lo pedido.']],
           ['IL 2.1.2', 'Técnicas y soportes', '2.1', 'Prueba técnicas secas y húmedas y elige el soporte adecuado.', ['No las prueba.', 'Prueba una sola técnica.', 'Prueba secas y húmedas.', 'Prueba secas y húmedas y explica qué soporte conviene.', 'Combina técnicas y justifica el soporte de cada una.']],
           ['IL 1.2.2', 'Referentes', '1.2', 'Relaciona una huella propia con la de un artista y lo explica.', ['No relaciona.', 'Nombra un artista sin explicar.', 'Relaciona una huella con un artista.', 'Relaciona y explica el parecido.', 'Relaciona varias huellas con artistas y valora sus diferencias.']]]],
-        ['Actividad 3. Taller de estampación', [
-          ['IL 2.2.1', 'Monotipia', '2.2', 'Estampa una monotipia directa y una sustractiva con intención expresiva.', ['No las realiza.', 'Solo una, o borrosas.', 'Las dos, con algún fallo de presión o de pintura.', 'Las dos, nítidas y con intención.', 'Las dos, muy expresivas y bien resueltas.']],
-          ['IL 2.2.2', 'Matriz de poliestireno', '2.2', 'Prepara la matriz con surcos claros y la imagen (y el texto) pensados en espejo.', ['Sin matriz.', 'Surcos débiles o texto al derecho.', 'Surcos marcados con algún fallo.', 'Matriz clara y bien pensada en espejo.', 'Matriz cuidada, con texturas y detalles bien resueltos.']],
-          ['IL 2.2.3', 'Tirada', '2.2', 'Saca de 3 a 5 estampas regulares, firmadas y numeradas.', ['Sin tirada.', 'Una o dos estampas, o muy irregulares.', 'Tres estampas con diferencias.', 'Tres a cinco estampas regulares, firmadas y numeradas.', 'Tirada regular y limpia, con firma y numeración correctas.']]]],
-        ['Actividad 4. La felicitación del IES', [
+        ['Actividad 3. La felicitación del IES', [
+          ['IL 2.2.1', 'Monotipia de fondo', '2.2', 'Estampa el fondo en monotipia, directa o sustractiva, con intención expresiva.', ['No la realiza.', 'Borrosa o sin intención.', 'Correcta, con algún fallo de pintura o de presión.', 'Nítida y con intención.', 'Muy expresiva y bien resuelta.']],
+          ['IL 2.2.2', 'Plancha de punta seca', '2.2', 'Raya la plancha de tetrabrik con líneas claras y la imagen (y el texto) pensados en espejo.', ['Sin plancha.', 'Líneas débiles o texto al derecho.', 'Líneas marcadas con algún fallo.', 'Plancha clara y bien pensada en espejo.', 'Plancha cuidada, con líneas, texturas y manchas bien resueltas.']],
+          ['IL 2.2.3', 'Registro y tirada', '2.2', 'Estampa las dos planchas con registro y saca tres estampas firmadas y numeradas como edición variada.', ['Sin tirada.', 'Una estampa, o planchas descuadradas.', 'Dos o tres estampas con fallos de registro.', 'Tres estampas con buen registro, firmadas y numeradas.', 'Tirada limpia y bien registrada, con firma y numeración E/V correctas.']],
           ['IL 2.2.4', 'La felicitación', '2.2', 'Crea una felicitación estampada con una intención clara y la técnica adecuada.', ['Sin terminar.', 'Terminada, sin intención clara.', 'Idea clara con fallos de estampación.', 'Idea clara y estampación correcta en cartulina.', 'Felicitación original, expresiva y muy bien estampada.']],
           ['IL 4.2.1', 'Proceso en el cuaderno', '4.2', 'Los bocetos y las pruebas muestran cómo se llegó al resultado.', ['Sin bocetos.', 'Un boceto.', 'Tres bocetos.', 'Tres bocetos con anotaciones de técnica, color y texto.', 'Proceso completo y razonado desde el boceto hasta el final.']],
           ['IL 4.2.2', 'Presentación', '4.2', 'Expone su felicitación: qué quería contar, cómo la hizo y qué cambiaría.', ['No la presenta.', 'La presenta sin explicar.', 'Explica la idea o el proceso.', 'Explica la idea, el proceso y una dificultad.', 'Explica con claridad idea, proceso, dificultades y logros.']],
@@ -316,8 +303,8 @@
       [['estampar', 'historia', 'hoy'], [0]],
       [['gesto', 'tecnicas'], [1]],
       [['monotipia'], [2]],
-      [['procedimientos', 'tirada'], [2, 3]],
-      [['proceso', 'exponer'], [3]]
+      [['procedimientos', 'tirada'], [2]],
+      [['proceso', 'exponer'], [2]]
     ],
     SABER: {
       estampar: ['PEPA.2.A.4'], historia: ['PEPA.2.A.4'], hoy: ['PEPA.2.A.4', 'PEPA.2.A.1'],
@@ -347,13 +334,10 @@
         ['Cómo hacer monotipo paso a paso', 'K2oPchH9AyU', '3 min', 'taller de artes plasticas']
       ],
       procedimientos: [
-        ['Técnica del grabado con poliestireno', 'T3j-OROgGBg', '3 min', 'Arte en el Cole'],
-        ['El taller de Irene: grabado con bandeja de corcho reciclada', 'EE0ubBqsMDQ', '6 min', 'El taller de Irene'],
-        ['Grabado casero con telgopor', '6n9npoEF104', '10 min', 'Aprendiendo sin prisa'],
-        ['Grabado en relieve: plancha perdida', 'TAAdEiTiVfQ', '1 min', 'Ana Dibujo y Diseño']
+        ['Grabado en tetrabrik y punta seca', 'y26M9LkkmF0', '6 min', 'taller de artes plasticas']
       ]
     },
-    ACT_IL: [['IL 1.1.1', 'IL 1.1.2', 'IL 1.2.1'], ['IL 2.1.1', 'IL 2.1.2', 'IL 1.2.2'], ['IL 2.2.1', 'IL 2.2.2', 'IL 2.2.3'], ['IL 2.2.4', 'IL 4.2.1', 'IL 4.2.2', 'IL 4.2.3']],
+    ACT_IL: [['IL 1.1.1', 'IL 1.1.2', 'IL 1.2.1'], ['IL 2.1.1', 'IL 2.1.2', 'IL 1.2.2'], ['IL 2.2.1', 'IL 2.2.2', 'IL 2.2.3', 'IL 2.2.4', 'IL 4.2.1', 'IL 4.2.2', 'IL 4.2.3']],
     figs: { estampa: figEstampa, proced: figProced }
   });
 })();
