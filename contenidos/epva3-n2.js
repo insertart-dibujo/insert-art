@@ -5,6 +5,36 @@
   const svg = (vb, inner, label) => `<svg class="fig-ep fig-geo" viewBox="0 0 ${vb[0]} ${vb[1]}" role="img" aria-label="${label}">${inner}</svg>`;
   const T = (x, y, s, a = 'middle', cl = 'fg-l') => `<text class="${cl}" x="${x}" y="${y}" text-anchor="${a}">${s}</text>`;
 
+
+  /* =============== FOTOS (Wikimedia Commons, licencias libres) =============== */
+  const FOTOS = {
+    'cordoba-san-esteban': ['Puerta de San Esteban', 'Mezquita de Córdoba, siglo IX', 'michael clarke stuff', 'CC BY-SA 2.0', 'Puerta_de_San_Esteban_-_Mezquita_de_C%C3%B3rdoba.jpg'],
+    'alhambra-justicia': ['Puerta de la Justicia', 'Alhambra de Granada, 1348', 'José Luis Filpo Cabana', 'CC BY 4.0', 'Puerta_de_la_Justicia,_o_Bab_al-Shari%27a_(la_Alhambra).jpg'],
+    'justicia-mano': ['La mano tallada en el arco', 'Puerta de la Justicia, Alhambra', 'Martampmm', 'CC BY-SA 4.0', 'Mano_de_la_puerta_de_la_justicia.jpg'],
+    'marbella-encarnacion': ['Portada de la Encarnación', 'Marbella, siglo XVIII', 'Tyk', 'CC BY-SA 3.0', 'Iglesia_de_la_Encarnaci%C3%B3n.jpg'],
+    'mezquita-arcos': ['Arcos de herradura y de medio punto', 'Mezquita de Córdoba. Las dovelas alternan rojo y blanco: ritmo alterno', 'Markanga', 'CC BY-SA 3.0 ES', 'Arcos_interiores_Mezquita_de_C%C3%B3rdoba_01.jpg'],
+    'sevilla-puerta-asuncion': ['Arco apuntado', 'Puerta de la Asunción, Catedral de Sevilla', 'Zarateman', 'CC0', 'Sevilla_-_Catedral,_Puerta_de_la_Asunci%C3%B3n_1.jpg'],
+    'alhambra-alicatado': ['Lacería en un alicatado', 'Salón de Embajadores, Alhambra', 'Jl FilpoC', 'CC BY 4.0', 'Panel_de_azulejos_en_el_Sal%C3%B3n_de_Embajadores,_la_Alhambra.jpg'],
+    'giralda-sebka': ['Sebka', 'Giralda de Sevilla: red de rombos hecha con arcos', 'EmDee', 'CC BY-SA 3.0', 'S%C3%A9ville_-_Giralda_-_d%C3%A9tails.JPG'],
+    'medina-azahara-ataurique': ['Ataurique', 'Medina Azahara, Córdoba: decoración vegetal estilizada', 'Ana Rey', 'CC BY-SA 2.0', 'Ataurique_en_Medina_Azahara.jpg'],
+    'asuncion-roseton': ['Rosetón: composición radial', 'Catedral de Sevilla', 'José Luis Filpo Cabana', 'CC BY 3.0', 'Puerta_de_la_Asunci%C3%B3n_(Catedral_de_Sevilla)._Roset%C3%B3n.jpg'],
+    'acanto-hoja': ['Hoja de acanto', 'La planta, tal como es en la naturaleza', 'Moonik', 'CC BY-SA 3.0', 'Acanthus_mollis_leaf.jpg'],
+    'capitel-corintio': ['Capitel corintio', 'La hoja de acanto convertida en motivo decorativo', 'AlfvanBeem', 'CC0', 'Interior_of_the_Colosseum,_Corinthian_capital_with_acanthus_mollis_in_Proconnesian_marble.JPG']
+  };
+  const fotos = ids => L => `<div class="fotos">${ids.map(id => { const [ti, de, au, li, f] = FOTOS[id]; return `<figure class="foto">
+      <a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener"><img src="img/epva3/${id}.jpg" alt="${L(ti)}. ${L(de)}" loading="lazy"></a>
+      <figcaption><b>${L(ti)}</b><br>${L(de)}<br><small>${L('Foto')}: ${au} · ${li} · Wikimedia Commons</small></figcaption></figure>`; }).join('')}</div>`;
+  if (!document.getElementById('css-epva3n2')) {
+    const st = document.createElement('style'); st.id = 'css-epva3n2';
+    st.textContent = `
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:16px 0}
+.foto{margin:0;background:#17151c;border:1px solid #3a3742;padding:8px;display:flex;flex-direction:column;gap:6px}
+.foto img{width:100%;height:230px;object-fit:cover;display:block}
+.foto figcaption{font-size:13px;line-height:1.4}.foto small{opacity:.7}
+`;
+    document.head.appendChild(st);
+  }
+
   /* =============== FIGURAS ESTÁTICAS =============== */
   /* Partes de una puerta con arco de herradura y alfiz */
   function figPuerta(L) {
@@ -222,6 +252,7 @@
       puerta: ['Las partes de una puerta y del arco', h => `
         <p>Una puerta monumental no es solo un hueco: es arquitectura pensada para <b>invitar, proteger e impresionar</b>. Para analizarla, primero hay que saber nombrar sus partes.</p>
         ${h.fig('puerta')}
+        ${h.fig('fotoPuerta')}
         <ul class="cual cual3">
           <li><b>Vano</b><span>El hueco del muro. Su anchura es la <strong>luz</strong> y la altura del arco, la <strong>flecha</strong>.</span></li>
           <li><b>Jambas</b><span>Los laterales verticales que sostienen el arco o el dintel.</span></li>
@@ -232,10 +263,12 @@
         </ul>
         <h3 class="sub">Tipos de arco</h3>
         ${h.fig('arcos')}
+        ${h.fig('fotoArcos')}
         <p>Se distinguen por dónde está su centro respecto a la <b>línea de impostas</b>, la línea horizontal donde arranca el arco. Si el arco se «cierra» por debajo de ella, es de herradura.</p>`],
 
       geometria: ['Geométrico frente a orgánico', h => `
         ${h.fig('geoorg')}
+        ${h.fig('fotoGeo')}
         <div class="lectura">
           <div><h3>Geométrico</h3><p>Formas que se construyen con <b>regla y compás</b>: rectas, circunferencias, polígonos y estrellas. Se repiten con medidas exactas.</p><ul><li><b>Lacería:</b> lazos que se cruzan formando estrellas.</li><li><b>Sebka:</b> red de rombos hecha con arcos.</li><li><b>Mocárabes:</b> prismas que cuelgan como estalactitas.</li></ul></div>
           <div><h3>Orgánico</h3><p>Formas que nacen de la <b>naturaleza</b>: hojas, tallos y flores. Se dibujan a mano alzada.</p><ul><li><b>Ataurique:</b> decoración vegetal estilizada.</li><li>En el Barroco: hojas de acanto, guirnaldas y volutas.</li></ul></div>
@@ -244,6 +277,7 @@
         ${h.cuaderno('marcad en azul lo geométrico y en rosa lo orgánico.')}`],
 
       tresPuertas: ['Tres puertas, mil años de geometría', h => `
+        ${h.fig('fotoTres')}
         <ul class="cual cual3">
           <li><b>Puerta de San Esteban</b><span><strong>Mezquita de Córdoba</strong>, siglo IX (emiral). Arco de herradura con dovelas que alternan ladrillo y piedra, alfiz, arcos ciegos y celosías.</span></li>
           <li><b>Puerta de la Justicia</b><span><strong>Alhambra de Granada</strong>, 1348, con el sultán nazarí Yusuf I. Gran arco de herradura apuntado con alfiz; una mano tallada en el arco exterior y una llave en el interior.</span></li>
@@ -305,6 +339,7 @@
 
       composicion: ['Composición: simetría, ritmo y proporción', h => `
         ${h.fig('composicion')}
+        ${h.fig('fotoComp')}
         <ul class="cual">
           <li><b>Simetría axial</b><span>Las dos mitades son iguales respecto a un eje vertical. Casi todas las portadas la tienen.</span></li>
           <li><b>Ritmo</b><span>Repetir un elemento a intervalos iguales. Si alternan dos (como las dovelas de Córdoba), es ritmo alterno.</span></li>
@@ -313,6 +348,7 @@
         </ul>`],
 
       naturaleza: ['De la naturaleza al motivo', h => `
+        ${h.fig('fotoNat')}
         <p>El ataurique no copia una hoja: la <b>estiliza</b>. Para convertir algo de la naturaleza en un motivo decorativo:</p>
         <ol class="pasos3"><li><b>Observa</b>Dibuja la hoja, la flor o el tallo del natural.</li><li><b>Simplifica</b>Quédate con la forma esencial y elimina detalles.</li><li><b>Ordena</b>Repítela con simetría o ritmo y encájala en la geometría.</li></ol>`],
 
@@ -497,7 +533,11 @@
     ACT_IL: [['IL 1.3.1', 'IL 1.3.2', 'IL 1.3.3'], ['IL 1.3.4'], ['IL 6.2.1', 'IL 6.2.2', 'IL 6.2.3', 'IL 2.3.1', 'IL 2.3.2'], ['IL 5.3.1', 'IL 5.3.2', 'IL 5.3.3']],
     figs: {
       puerta: figPuerta, arcos: figArcos, geoorg: figGeoOrg, angulos: figAngulos, composicion: figComposicion,
-      tri: L => figPoligonos(L, 'tri'), cua: L => figPoligonos(L, 'cua')
+      tri: L => figPoligonos(L, 'tri'), cua: L => figPoligonos(L, 'cua'),
+      fotoPuerta: fotos(['cordoba-san-esteban']), fotoArcos: fotos(['mezquita-arcos', 'sevilla-puerta-asuncion']),
+      fotoGeo: fotos(['alhambra-alicatado', 'giralda-sebka', 'medina-azahara-ataurique']),
+      fotoTres: fotos(['cordoba-san-esteban', 'alhambra-justicia', 'justicia-mano', 'marbella-encarnacion']),
+      fotoComp: fotos(['asuncion-roseton', 'mezquita-arcos']), fotoNat: fotos(['acanto-hoja', 'capitel-corintio'])
     },
     players
   });

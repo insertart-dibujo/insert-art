@@ -3,6 +3,31 @@
   window.EPVA3N2 = window.EPVA3N2 || {};
   window.EPVA3N2.fr = {
     t: {
+      'Foto': 'Photo',
+      'Puerta de San Esteban': 'Porte de San Esteban',
+      'Mezquita de Córdoba, siglo IX': 'Mosquée de Cordoue, IXe siècle',
+      'Puerta de la Justicia': 'Porte de la Justice',
+      'Alhambra de Granada, 1348': 'Alhambra de Grenade, 1348',
+      'La mano tallada en el arco': 'La main sculptée sur l’arc',
+      'Puerta de la Justicia, Alhambra': 'Porte de la Justice, Alhambra',
+      'Portada de la Encarnación': 'Portail de l’église de l’Encarnación',
+      'Marbella, siglo XVIII': 'Marbella, XVIIIe siècle',
+      'Arcos de herradura y de medio punto': 'Arcs outrepassés et arcs en plein cintre',
+      'Mezquita de Córdoba. Las dovelas alternan rojo y blanco: ritmo alterno': 'Mosquée de Cordoue. Les claveaux alternent rouge et blanc : rythme alterné',
+      'Arco apuntado': 'Arc brisé',
+      'Puerta de la Asunción, Catedral de Sevilla': 'Porte de l’Assomption, cathédrale de Séville',
+      'Lacería en un alicatado': 'Entrelacs dans un panneau de zelliges',
+      'Salón de Embajadores, Alhambra': 'Salle des Ambassadeurs, Alhambra',
+      'Sebka': 'Sebka',
+      'Giralda de Sevilla: red de rombos hecha con arcos': 'Giralda de Séville : réseau de losanges formé d’arcs',
+      'Ataurique': 'Ataurique',
+      'Medina Azahara, Córdoba: decoración vegetal estilizada': 'Medina Azahara, Cordoue : décor végétal stylisé',
+      'Rosetón: composición radial': 'Rosace : composition rayonnante',
+      'Catedral de Sevilla': 'Cathédrale de Séville',
+      'Hoja de acanto': 'Feuille d’acanthe',
+      'La planta, tal como es en la naturaleza': 'La plante telle qu’elle est dans la nature',
+      'Capitel corintio': 'Chapiteau corinthien',
+      'La hoja de acanto convertida en motivo decorativo': 'La feuille d’acanthe devenue motif décoratif',
       'Clave': 'Clé', 'Dovela': 'Claveau', 'Extradós': 'Extrados', 'Intradós': 'Intrados', 'Alfiz': 'Alfiz', 'Albanega': 'Écoinçon',
       'Línea de impostas': 'Ligne des impostes', 'Jamba': 'Jambage', 'Umbral': 'Seuil', 'luz': 'portée', 'flecha': 'flèche',
       'Partes de una puerta con arco de herradura': 'Parties d’une porte à arc outrepassé',
@@ -93,6 +118,7 @@
       puerta: ['Les parties d’une porte et d’un arc', h => `
         <p>Une porte monumentale n’est pas qu’une ouverture : c’est une architecture pensée pour <b>accueillir, protéger et impressionner</b>. Pour l’analyser, il faut d’abord savoir nommer ses parties.</p>
         ${h.fig('puerta')}
+        ${h.fig('fotoPuerta')}
         <ul class="cual cual3">
           <li><b>Baie</b><span>L’ouverture dans le mur. Sa largeur est la <strong>portée</strong> et la hauteur de l’arc, la <strong>flèche</strong>.</span></li>
           <li><b>Jambages</b><span>Les côtés verticaux qui soutiennent l’arc ou le linteau.</span></li>
@@ -103,9 +129,11 @@
         </ul>
         <h3 class="sub">Types d’arc</h3>
         ${h.fig('arcos')}
+        ${h.fig('fotoArcos')}
         <p>Ils se distinguent par la position de leur centre par rapport à la <b>ligne des impostes</b>, la ligne horizontale où l’arc commence. Si l’arc se « referme » sous cette ligne, il est outrepassé.</p>`],
       geometria: ['Géométrique ou organique', h => `
         ${h.fig('geoorg')}
+        ${h.fig('fotoGeo')}
         <div class="lectura">
           <div><h3>Géométrique</h3><p>Formes construites à la <b>règle et au compas</b> : droites, cercles, polygones et étoiles. Elles se répètent avec des mesures exactes.</p><ul><li><b>Entrelacs :</b> rubans qui se croisent en formant des étoiles.</li><li><b>Sebka :</b> réseau de losanges fait d’arcs.</li><li><b>Muqarnas :</b> prismes qui pendent comme des stalactites.</li></ul></div>
           <div><h3>Organique</h3><p>Formes qui viennent de la <b>nature</b> : feuilles, tiges et fleurs. Elles se dessinent à main levée.</p><ul><li><b>Ataurique :</b> décor végétal stylisé.</li><li>Au Baroque : feuilles d’acanthe, guirlandes et volutes.</li></ul></div>
@@ -113,6 +141,7 @@
         <p class="ojo"><b>Attention :</b> un arc est courbe, mais il est <b>géométrique</b>, car il se trace au compas. L’organique, c’est ce qui imite la nature.</p>
         ${h.cuaderno('marquez en bleu ce qui est géométrique et en rose ce qui est organique.')}`],
       tresPuertas: ['Trois portes, mille ans de géométrie', h => `
+        ${h.fig('fotoTres')}
         <ul class="cual cual3">
           <li><b>Porte de San Esteban</b><span><strong>Mosquée de Cordoue</strong>, IXe siècle (émirat). Arc outrepassé aux claveaux alternant brique et pierre, alfiz, arcs aveugles et claustras.</span></li>
           <li><b>Porte de la Justice</b><span><strong>Alhambra de Grenade</strong>, 1348, sous le sultan nasride Youssef Ier. Grand arc outrepassé brisé avec alfiz ; une main sculptée sur l’arc extérieur et une clé sur l’arc intérieur.</span></li>
@@ -165,6 +194,7 @@
         ${h.player('apuntado')}`],
       composicion: ['Composition : symétrie, rythme et proportion', h => `
         ${h.fig('composicion')}
+        ${h.fig('fotoComp')}
         <ul class="cual">
           <li><b>Symétrie axiale</b><span>Les deux moitiés sont identiques par rapport à un axe vertical. Presque tous les portails l’ont.</span></li>
           <li><b>Rythme</b><span>Répéter un élément à intervalles réguliers. Si deux alternent (comme les claveaux de Cordoue), c’est un rythme alterné.</span></li>
@@ -172,6 +202,7 @@
           <li><b>Proportion et équilibre</b><span>Chaque partie a la bonne taille par rapport à l’ensemble et le poids est bien réparti.</span></li>
         </ul>`],
       naturaleza: ['De la nature au motif', h => `
+        ${h.fig('fotoNat')}
         <p>L’ataurique ne copie pas une feuille : il la <b>stylise</b>. Pour transformer un élément de la nature en motif décoratif :</p>
         <ol class="pasos3"><li><b>Observer</b>Dessine la feuille, la fleur ou la tige d’après nature.</li><li><b>Simplifier</b>Garde la forme essentielle et supprime les détails.</li><li><b>Organiser</b>Répète-la avec symétrie ou rythme et intègre-la à la géométrie.</li></ol>`],
       mensaje: ['Une porte communique aussi', h => `

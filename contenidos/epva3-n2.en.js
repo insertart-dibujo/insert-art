@@ -3,6 +3,31 @@
   window.EPVA3N2 = window.EPVA3N2 || {};
   window.EPVA3N2.en = {
     t: {
+      'Foto': 'Photo',
+      'Puerta de San Esteban': 'Gate of San Esteban',
+      'Mezquita de Córdoba, siglo IX': 'Mosque of Córdoba, 9th century',
+      'Puerta de la Justicia': 'Gate of Justice',
+      'Alhambra de Granada, 1348': 'Alhambra, Granada, 1348',
+      'La mano tallada en el arco': 'The hand carved on the arch',
+      'Puerta de la Justicia, Alhambra': 'Gate of Justice, Alhambra',
+      'Portada de la Encarnación': 'Doorway of the Encarnación church',
+      'Marbella, siglo XVIII': 'Marbella, 18th century',
+      'Arcos de herradura y de medio punto': 'Horseshoe and round arches',
+      'Mezquita de Córdoba. Las dovelas alternan rojo y blanco: ritmo alterno': 'Mosque of Córdoba. The voussoirs alternate red and white: alternating rhythm',
+      'Arco apuntado': 'Pointed arch',
+      'Puerta de la Asunción, Catedral de Sevilla': 'Assumption Door, Seville Cathedral',
+      'Lacería en un alicatado': 'Lacework in tilework',
+      'Salón de Embajadores, Alhambra': 'Hall of the Ambassadors, Alhambra',
+      'Sebka': 'Sebka',
+      'Giralda de Sevilla: red de rombos hecha con arcos': 'Giralda, Seville: a net of rhombuses made of arches',
+      'Ataurique': 'Ataurique',
+      'Medina Azahara, Córdoba: decoración vegetal estilizada': 'Medina Azahara, Córdoba: stylised plant decoration',
+      'Rosetón: composición radial': 'Rose window: radial composition',
+      'Catedral de Sevilla': 'Seville Cathedral',
+      'Hoja de acanto': 'Acanthus leaf',
+      'La planta, tal como es en la naturaleza': 'The plant as it is in nature',
+      'Capitel corintio': 'Corinthian capital',
+      'La hoja de acanto convertida en motivo decorativo': 'The acanthus leaf turned into a decorative motif',
       'Clave': 'Keystone', 'Dovela': 'Voussoir', 'Extradós': 'Extrados', 'Intradós': 'Intrados', 'Alfiz': 'Alfiz', 'Albanega': 'Spandrel',
       'Línea de impostas': 'Springing line', 'Jamba': 'Jamb', 'Umbral': 'Threshold', 'luz': 'span', 'flecha': 'rise',
       'Partes de una puerta con arco de herradura': 'Parts of a doorway with a horseshoe arch',
@@ -93,6 +118,7 @@
       puerta: ['The parts of a doorway and an arch', h => `
         <p>A monumental doorway is not just a hole: it is architecture designed to <b>welcome, protect and impress</b>. To analyse it, you first need to be able to name its parts.</p>
         ${h.fig('puerta')}
+        ${h.fig('fotoPuerta')}
         <ul class="cual cual3">
           <li><b>Opening</b><span>The hole in the wall. Its width is the <strong>span</strong> and the height of the arch is the <strong>rise</strong>.</span></li>
           <li><b>Jambs</b><span>The vertical sides that hold up the arch or lintel.</span></li>
@@ -103,9 +129,11 @@
         </ul>
         <h3 class="sub">Types of arch</h3>
         ${h.fig('arcos')}
+        ${h.fig('fotoArcos')}
         <p>They differ in where their centre is in relation to the <b>springing line</b>, the horizontal line where the arch starts. If the arch “closes in” below it, it is a horseshoe arch.</p>`],
       geometria: ['Geometric versus organic', h => `
         ${h.fig('geoorg')}
+        ${h.fig('fotoGeo')}
         <div class="lectura">
           <div><h3>Geometric</h3><p>Shapes built with <b>ruler and compass</b>: lines, circles, polygons and stars. They repeat with exact measurements.</p><ul><li><b>Lacework:</b> interlaced bands that cross to form stars.</li><li><b>Sebka:</b> a net of rhombuses made with arches.</li><li><b>Muqarnas:</b> prisms that hang like stalactites.</li></ul></div>
           <div><h3>Organic</h3><p>Shapes that come from <b>nature</b>: leaves, stems and flowers. They are drawn freehand.</p><ul><li><b>Ataurique:</b> stylised plant decoration.</li><li>In the Baroque: acanthus leaves, garlands and scrolls.</li></ul></div>
@@ -113,6 +141,7 @@
         <p class="ojo"><b>Careful:</b> an arch is curved, but it is <b>geometric</b>, because it is drawn with a compass. Organic is what imitates nature.</p>
         ${h.cuaderno('mark what is geometric in blue and what is organic in pink.')}`],
       tresPuertas: ['Three doorways, a thousand years of geometry', h => `
+        ${h.fig('fotoTres')}
         <ul class="cual cual3">
           <li><b>Gate of San Esteban</b><span><strong>Mosque of Córdoba</strong>, 9th century (emirate). Horseshoe arch with voussoirs alternating brick and stone, alfiz, blind arches and lattices.</span></li>
           <li><b>Gate of Justice</b><span><strong>Alhambra in Granada</strong>, 1348, under the Nasrid sultan Yusuf I. Large pointed horseshoe arch with alfiz; a hand carved on the outer arch and a key on the inner one.</span></li>
@@ -165,6 +194,7 @@
         ${h.player('apuntado')}`],
       composicion: ['Composition: symmetry, rhythm and proportion', h => `
         ${h.fig('composicion')}
+        ${h.fig('fotoComp')}
         <ul class="cual">
           <li><b>Line symmetry</b><span>The two halves are the same on either side of a vertical axis. Almost all doorways have it.</span></li>
           <li><b>Rhythm</b><span>Repeating an element at equal intervals. If two alternate (like the voussoirs in Córdoba), it is alternating rhythm.</span></li>
@@ -172,6 +202,7 @@
           <li><b>Proportion and balance</b><span>Each part is the right size for the whole and the weight is evenly spread.</span></li>
         </ul>`],
       naturaleza: ['From nature to motif', h => `
+        ${h.fig('fotoNat')}
         <p>Ataurique does not copy a leaf: it <b>stylises</b> it. To turn something from nature into a decorative motif:</p>
         <ol class="pasos3"><li><b>Observe</b>Draw the leaf, flower or stem from life.</li><li><b>Simplify</b>Keep the essential shape and remove details.</li><li><b>Order</b>Repeat it with symmetry or rhythm and fit it into the geometry.</li></ol>`],
       mensaje: ['A doorway also communicates', h => `
