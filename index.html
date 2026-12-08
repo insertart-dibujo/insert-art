@@ -283,6 +283,10 @@ main{min-height:calc(100vh - 60px)}
 .level.triptico:hover .olla-svg{transform:none}
 @media (prefers-reduced-motion:reduce){.trip-izq,.trip-der{transition:none}}
 
+.level.plato .in{margin-top:56px;width:min(52%,150px)}
+.level.plato .t{font-size:19px;line-height:1.05}
+.level.plato .dates{font-size:11px}
+.plato .plato-sim{animation:vapor 5s ease-in-out infinite}
 .level.marco .t{font-size:25px}
 .marco .bocadillo{animation:vapor 3s ease-in-out infinite;transform-box:fill-box;transform-origin:left bottom}
 .olla .burbujas circle{animation:burbuja 2.6s ease-in infinite;transform-box:fill-box;transform-origin:center}
@@ -654,6 +658,10 @@ ul.cards3 span{font-size:15px;opacity:.85}
 <script src="contenidos/exp4-n2.en.js?v=20261204g"></script>
 <script src="contenidos/exp4-n2.fr.js?v=20261204g"></script>
 <script src="contenidos/exp4-n2.ru.js?v=20261204g"></script>
+<script src="contenidos/exp4-n3.js?v=20261208a"></script>
+<script src="contenidos/exp4-n3.en.js?v=20261208a"></script>
+<script src="contenidos/exp4-n3.fr.js?v=20261208a"></script>
+<script src="contenidos/exp4-n3.ru.js?v=20261208a"></script>
 <script src="js/cerrojo.js?v=20261204a"></script>
 <script src="contenidos/epva3-n1.js?v=20261204a"></script>
 <script src="contenidos/epva3-n1.en.js?v=20261204a"></script>
@@ -720,7 +728,7 @@ const MATERIAS = [
     niveles:[
       ["Pócimas",1,"2026-10-06","2026-10-28","olla"],
       ["Humor gráfico",1,"2026-11-17","2026-12-01","marco"],
-      ["Comida ficticia para el hambre creativo",1,"2026-12-02","2026-12-22"],
+      ["Comida ficticia para el hambre creativo",1,"2026-12-02","2026-12-22","plato"],
       ["Artistas y artesanos",2,"2027-01-12","2027-02-10"],
       ["Escultura efímera",2,"2027-02-09","2027-03-17"],
       ["Spot contra los bulos y los estereotipos",3,"2027-03-30","2027-04-21"],
@@ -807,7 +815,26 @@ const TRIPTICO_SVG = `<svg class="olla-svg trip-svg" viewBox="0 0 300 300" aria-
   <rect x="78" y="46" width="144" height="228" fill="none" stroke="var(--c)" stroke-width="6"/>
   <path d="M78 52 V268 M222 52 V268" stroke="var(--fluor)" stroke-width="3" stroke-dasharray="7 6"/>
 </svg>`;
-const ICONOS = { olla: OLLA_SVG, marco: MARCO_SVG, triptico: TRIPTICO_SVG };
+const PLATO_SVG = `<svg class="olla-svg plato-svg" viewBox="0 0 300 300" aria-hidden="true">
+  <g class="vapor" fill="none" stroke="#f3efe6" stroke-width="3" stroke-linecap="round" opacity=".55">
+    <path d="M122 36 c-10 -12 10 -18 0 -32"/><path d="M152 30 c-10 -12 10 -18 0 -32"/><path d="M182 36 c-10 -12 10 -18 0 -32"/>
+  </g>
+  <g fill="none" stroke="#8a8592" stroke-width="6" stroke-linecap="round"><path d="M14 92 V250 M6 92 V128 M22 92 V128 M6 128 Q14 140 22 128"/><path d="M286 250 V92 Q270 118 278 168 L286 168"/></g>
+  <circle cx="150" cy="166" r="122" fill="#1d1a22"/>
+  <circle cx="150" cy="166" r="122" fill="none" stroke="var(--c)" stroke-width="7"/>
+  <circle cx="150" cy="166" r="88" fill="#141218" stroke="var(--fluor)" stroke-width="3" stroke-dasharray="3 7"/>
+  <g class="plato-sim" fill="none" stroke="var(--fluor)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="140" y="54" width="20" height="20" fill="#f3efe6" stroke="none"/>
+    <path d="M216 76 a10 10 0 1 1 -1 0 M216 66 v-6 M226 70 l4 -4"/>
+    <path d="M246 154 q12 -10 24 0 q-12 10 -24 0z"/><circle cx="258" cy="154" r="3" fill="var(--fluor)"/>
+    <path d="M224 238 v-22 l12 -4 v22 M224 238 a5 4 0 1 1 -1 -1 M236 234 a5 4 0 1 1 -1 -1"/>
+    <path d="M140 268 l10 -16 l10 16 z M150 258 v4"/>
+    <path d="M62 226 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 M74 210 v-6 M74 248 v-6 M58 226 h-6 M96 226 h-6"/>
+    <path d="M36 160 c4 -10 16 -10 16 0 c0 10 -16 16 -16 22 M36 190 v2"/>
+    <path d="M72 96 l8 -12 l8 12 l-8 12z"/>
+  </g>
+</svg>`;
+const ICONOS = { olla: OLLA_SVG, marco: MARCO_SVG, triptico: TRIPTICO_SVG, plato: PLATO_SVG };
 const aviso = () => U().aviso ? `<p class="aviso-trad">${U().aviso}</p>` : "";
 
 /* textos fijos de la página */
