@@ -3,6 +3,16 @@
   window.EPVA1N2 = window.EPVA1N2 || {};
   window.EPVA1N2.en = {
     t: {
+      'Jeroglíficos de la tumba de Seti I': 'Hieroglyphs from the tomb of Seti I',
+      'Egipto, hacia 1290-1279 a. C. Relieve pintado': 'Egypt, about 1290-1279 BC. Painted relief',
+      'Aseos · AIGA': 'Toilets · AIGA',
+      'Roger Cook y Don Shanosky para el Departamento de Transporte de EE. UU., 1974': 'Roger Cook and Don Shanosky for the US Department of Transportation, 1974',
+      'Extintor · AIGA': 'Fire extinguisher · AIGA',
+      'AIGA, 1974-1979': 'AIGA, 1974-1979',
+      'Salida de emergencia': 'Emergency exit',
+      'Diseño de Yukio Ota (1979); hoy, norma ISO 7010': 'Designed by Yukio Ota (1979); now the ISO 7010 standard',
+      'Dominio público': 'Public domain',
+      'Pictogramas de autor': 'Designer pictograms',
       'Emisor': 'Sender', 'quien hace la señal': 'who makes the sign', 'Mensaje': 'Message', 'lo que dice': 'what it says', 'Receptor': 'Receiver', 'quien la ve': 'who sees it',
       'El código (formas, colores, dibujos) tiene que conocerlo el emisor y el receptor.': 'Both the sender and the receiver must know the code (shapes, colours, drawings).',
       'Elementos de la comunicación visual': 'Elements of visual communication',
@@ -55,7 +65,7 @@
       subt: 'The videos are in Spanish. On YouTube you can turn on subtitles and translate them automatically into your language.',
       videosT: 'Unit videos', videosP: 'All the theory videos, by day. They open on YouTube.',
       enlacesT: 'Look and learn',
-      recIntro: '<b>Materials:</b> sketchbook, hard (2H) and soft (HB) pencil, eraser, sharpener, ruler, both set squares, compass, fine black marker, coloured pencils or markers and the activity 3 template.'
+      recIntro: '<b>Materials:</b> sketchbook, hard (2H) and soft (HB) pencil, eraser, sharpener, ruler, both set squares, compass, fine black marker, coloured pencils or markers and the activity 2 template.'
     },
     enlaces: [
       ['ARASAAC · Pictograms', 'https://arasaac.org/', 'Thousands of pictograms designed so that everyone can communicate. Notice how simple they are.'],
@@ -78,6 +88,16 @@
           <li><b>Pictogram</b><span>A very simplified icon, made to be understood at a glance and in any language.</span></li>
         </ul>
         ${h.fig('juegoSignos')}`],
+      pictoarte: ['Pictograms with a history: from hieroglyph to design', h => `
+        <p>Pictograms are not just signs: they are <b>graphic design</b>, an artistic manifestation we see every day without noticing. They have a long history:</p>
+        <ul class="cards3">
+          <li><b>More than 3,000 years ago</b><span>Egyptian scribes wrote with <strong>hieroglyphs</strong>: many are pictograms of birds, eyes or baskets, painted and carved in tombs such as that of Seti I.</span></li>
+          <li><b>Munich 1972</b><span>German designer <strong>Otl Aicher</strong> created the pictograms for the Olympic Games on a grid, using only straight lines at 90° and 45°. They are the model for today’s pictograms.</span></li>
+          <li><b>1974-1979</b><span><strong>Roger Cook and Don Shanosky</strong> (AIGA) designed 50 copyright-free pictograms for US airports and stations: toilets, fire extinguisher, exit… That is why you see them all over the world.</span></li>
+        </ul>
+        <p>The green <b>emergency exit</b>, with a little figure running towards a door, was designed by the Japanese designer <b>Yukio Ota</b> in 1979 and is now an international standard (ISO 7010).</p>
+        ${h.fig('fotosPicto')}
+        ${h.cuaderno('choose one of these designer pictograms for exercise 2 of activity 1.')}`],
       iconicidad: ['Iconicity and abstraction', h => `
         <p class="def"><b>Iconicity</b> is how much an image looks like reality. The more it looks like it, the more <b>iconic</b>; the less, the more <b>abstract</b>.</p>
         ${h.fig('escala')}
@@ -145,67 +165,41 @@
         ${h.fig('reticula')}
         <h3 class="sub">Pictogram grid</h3>
         ${h.fig('juegoReticula')}
-        ${h.cuaderno('glue in sheet 1 of the template with your sketches (activity 3).')}`]
+        ${h.cuaderno('glue in sheet 1 of the template with your sketches (activity 2).')}`]
     },
     mision: {
-      titulo: 'Art-room pictograms',
+      titulo: 'Classroom pictograms',
       reto: 'The art room has its rules: clean the brushes, tidy up, cut carefully… Your challenge: design <b>a sign without words</b> that reminds people of one of those rules, drawn with <b>set squares and a compass</b>. All the group’s signs will be hung in the art room during the year.',
       fasesT: 'How it works',
       fases: [['Look', 'Find out how the school’s signs communicate.'], ['Construct', 'Master the set squares and the compass.'], ['Design', 'Turn your rule into a pictogram.'], ['Share', 'Explain your sign and hang it in the art room.']],
       entregasT: 'What you hand in',
-      entregas: ['The <b>sketchbook</b> with the iconicity scale, the sign analysis and the constructions page.', 'The <b>template</b>: sheet 1 glued into the sketchbook and sheet 2 (final artwork) cut out.', 'The <b>explanation</b> of your sign.'],
+      entregas: ['The <b>sketchbook</b> with the three exercises of activity 1: iconicity scale, analysis of pictograms and signs, and constructions.', 'The <b>template</b> of activity 2: sheet 1 glued into the sketchbook and sheet 2 (final artwork) cut out.', 'The <b>explanation</b> of your sign.'],
       pista: 'If someone does not understand your sign in 3 seconds, remove details.'
     },
     act: {
-      intro: 'Three short activities, one per lesson. Each one has a tool so you can see how you are doing before the mark (it gives no mark). Whatever you do not finish in class, finish at home.',
+      intro: 'Two activities, each with <b>three short exercises</b>. Each activity has a tool so you can see how you are doing before the mark (it gives no mark). Whatever you do not finish in class, finish at home.',
       acts: [
-        ['From object to pictogram', 'Look and analyse', {
+        ['From object to pictogram', 'Activity 1 · 3 exercises · lessons 1 and 2', {
           cuaderno: true,
-          obj: 'Analyse real signs from the school: what they say, to whom and what for, and how they go from real to abstract.',
-          pasos: [
-            ['<b>Iconicity scale.</b> Choose an object from the art room and draw it in 4 boxes of 5 × 5 cm:', ['realistic drawing;', 'line drawing;', 'filled silhouette;', 'pictogram with geometric shapes.']],
-            ['<b>School signs.</b> Find 3 signs in the school (emergency exit, toilets, no smoking…), draw them small and write for each one:', ['where it is and what it means;', 'who puts it there (sender) and who it is for (receiver);', 'its purpose (inform, oblige, forbid, warn);', 'whether it is an icon or a symbol.']],
-            'Write one sentence: which of the 3 is easiest to understand and why? Use the words <b>figure and ground</b>, <b>simplicity</b> or <b>iconicity</b>.'
-          ],
+          obj: 'Analyse designer pictograms and school signs, and use the drawing tools to prepare the constructions for your future sign.',
+          pasos: [['<b>Exercise 1 · Iconicity scale.</b> Choose an object from the art room and draw it in 4 boxes of 5 × 5 cm:', ['realistic drawing;', 'line drawing;', 'filled silhouette;', 'pictogram with geometric shapes.']], 'Underneath, write one sentence: which of the 4 is recognised fastest and why? Use the words <b>iconicity</b>, <b>simplicity</b> or <b>figure and ground</b>.', ['<b>Exercise 2 · Designer and school pictograms.</b> Choose <b>1 designer pictogram</b> from the theory (Egyptian hieroglyphs, AIGA pictograms or Yukio Ota’s emergency exit) and <b>2 signs in the school</b>. Draw them small and write for each one:', ['its features: geometric shapes, colours, figure and ground;', 'what it means and what it is for (inform, oblige, prohibit or warn);', 'who puts it there (sender) and who it is for (receiver);', 'whether it is an icon or a symbol.']], 'Finish with one sentence: how are the designer pictogram and the school signs alike?', ['<b>Exercise 3 · Constructions for my sign.</b> Divide another page into 6 boxes and do one construction in each, with a hard pencil:', ['five parallel lines with set squares;', 'a perpendicular to a line;', 'angles of 15°, 75° and 135° combining set squares;', 'the perpendicular bisector of a segment;', 'the bisector of a right angle (45°: the prohibition bar);', 'a circle with its diameter divided into 5 parts with Thales.']], 'Next to each construction, write <b>which part of a sign you would use it for</b> (for example: “angle bisector → prohibition bar”). Underneath, write <b>the construction you found hardest</b>, <b>how you solved it</b> and who you shared it with.'],
           donde: 'In the sketchbook.',
-          entrega: 'The sketchbook page, checked by the teacher.'
+          entrega: 'The sketchbook pages, checked by the teacher.'
         }, '<div class="fw" data-fw="cotejo"></div>'],
-        ['Quick constructions', 'Construct', {
+        ['My art-room pictogram', 'Activity 2 · 3 exercises · lesson 3', {
           cuaderno: true,
-          obj: 'Use the set squares and the compass precisely, and share difficulties to solve them.',
-          pasos: [
-            'Divide a sketchbook page into <b>6 equal boxes</b> (with parallel and perpendicular lines).',
-            ['Do one construction in each box, with a hard pencil:', ['five parallel lines with set squares;', 'a perpendicular to a line;', 'angles of 15°, 75° and 135° combining set squares;', 'the perpendicular bisector of a segment;', 'the bisector of a right angle (45°: the prohibition bar);', 'a circle with its diameter divided into 5 parts with Thales.']],
-            'Go over the results with a soft pencil and leave the construction lines thin.',
-            'Underneath, write <b>the construction you found hardest</b> and <b>how you solved it</b> (on your own or with whose help).'
-          ],
-          donde: 'In the sketchbook.',
-          entrega: 'The constructions page, checked by the teacher.'
-        }, '<div class="fw" data-fw="escala"></div>'],
-        ['My art-room pictogram', 'Design and share', {
-          cuaderno: true,
-          obj: 'Design a sign without words for an art-room rule, draw it with instruments and explain what it means.',
-          pasos: [
-            'Download and print the <b>template</b> with the button below (or ask your teacher for it). It has two sheets.',
-            '<b>Sheet 1 · step 1:</b> choose <b>one rule</b> from the list.',
-            '<b>Step 2:</b> circle the <b>type of sign</b> (mandatory, prohibition, warning or information).',
-            '<b>Step 3:</b> make <b>3 sketches</b> in the small grids, using only circles, rectangles and triangles. If you draw a person, make it a neutral figure.',
-            '<b>Step 4:</b> do the <b>3-second test</b> with a classmate and improve the sketch.',
-            '<b>Step 5:</b> tick the constructions (at least 2) and the colours (2 + black).',
-            '<b>Sheet 2:</b> draw the <b>final artwork</b> in the 15 × 15 cm square following the 6 steps, colour it and cut it out.',
-            '<b>Step 6:</b> write what your sign means, who it is for and what it is for, and tell the group when it is hung.'
-          ],
+          obj: 'Turn the art-room rule that matters most to you into a sign without words, draw it with instruments and explain what it means.',
+          pasos: ['Download and print the <b>template</b> with the button below (or ask your teacher for it). It has two sheets.', ['<b>Exercise 1 · My rule and my sketches</b> (sheet 1):', ['choose the rule that <b>matters most to you</b> and write why;', 'circle the type of sign (mandatory, prohibition, warning or information);', 'make 3 sketches in the small grids, using only circles, rectangles and triangles (if you draw a person, make it a neutral figure);', 'do the 3-second test with a classmate, respectfully assess their sketch (one thing that works and one tip) and improve yours.']], ['<b>Exercise 2 · Final artwork</b> (sheet 2):', ['tick the constructions you will use (at least 2: perpendicular bisector, angle bisector, circle or Thales) and the code colours (2 + black);', 'draw the sign in the 15 × 15 cm square following the 6 steps;', 'colour it with flat colours and cut it out.']], ['<b>Exercise 3 · I explain my sign:</b>', ['write what it means, who it is for and what it is for;', 'tell the group when it is hung in the classroom.']]],
           donde: 'Sheet 1 glued into the sketchbook; sheet 2 (final artwork) cut out for the art-room display.',
           entrega: 'Sheet 1 in the sketchbook and the final artwork, to the teacher. The signs are hung in the art room.'
-        }, '<p><a class="btn-dl" href="descargas/epva1-n2-plantilla-pictograma.pdf" download>⬇ Download the pictogram template (PDF · 2 A4 sheets · in Spanish)</a></p><div class="fw" data-fw="diana"></div>']
+        }, '<p><a class="btn-dl" href="descargas/epva1-n2-plantilla-pictograma.pdf" download>⬇ Download the pictogram template (PDF · 2 A4 sheets · in Spanish)</a></p<div class="fw" data-fw="diana"></div>']
       ],
       cuadSi: '📒 Done in the sketchbook', cuadNo: 'Not done in the sketchbook',
       cotejoT: 'Checklist: how are you doing?',
       cotejoP: 'Tick what you have done. Your ticks are saved only on this device.',
       grupos: [
-        ['Activity 1', ['I have the iconicity scale in 4 boxes.', 'I have analysed 3 signs from the school.', 'I have written which is easiest to understand and why.']],
-        ['Activity 2', ['I have the 6 constructions.', 'I have gone over the results.', 'I have written down the one I found hardest.']],
-        ['Activity 3', ['I have made 3 sketches and the 3-second test.', 'My final artwork is drawn, coloured and cut out.', 'I have explained my sign.']]
+        ['Activity 1', ['I have the iconicity scale and my sentence.', 'I have analysed 1 designer pictogram and 2 school signs.', 'I have written how they are alike.', 'I have the 6 constructions.', 'I have written which part of a sign I would use each construction for.', 'I have written down the one I found hardest and how I solved it.']],
+        ['Activity 2', ['I have chosen my rule and written why it matters to me.', 'I have made 3 sketches and the 3-second test.', 'I have respectfully assessed a classmate’s sketch.', 'My final artwork has at least 2 constructions.', 'I have coloured it with the code and cut it out.', 'I have explained my sign.']]
       ],
       progreso: (n, t) => `${n} of ${t} done`, borrar: 'Delete my ticks', confirmar: 'Are you sure? Press again to delete.'
     },
@@ -222,17 +216,18 @@
       criterio: 'Criterion',
       bloques: [
         ['Activity 1. From object to pictogram', [
-          ['IL 8.1.1', 'Meaning and purpose of the school’s signs', '8.1', 'Identifies the features of 3 signs in their environment and explains their meaning, sender, receiver and purpose, and whether they are icons or symbols.', ['Does not analyse the signs.', 'Analyses 1 or 2 signs with incomplete information.', 'Analyses all 3 with some mistakes.', 'Analyses all 3 correctly.', 'Complete and precise analysis, using the unit’s vocabulary.']],
-          ['IL 2.2.1', 'Guided analysis: iconicity and perception', '2.2', 'Draws the iconicity scale of an object and explains which sign is easiest to understand using figure and ground, simplicity or iconicity.', ['Does not draw the scale.', 'Incomplete scale and no explanation.', 'Complete scale with a simple explanation.', 'Clear scale and reasoned explanation.', 'Very careful scale and well-argued judgement.']]]],
-        ['Activity 2. Quick constructions', [
-          ['IL 2.1.1', 'Use of set squares and compass', '2.1', 'Does the 6 constructions with technical drawing tools, precisely and neatly.', ['Fewer than 3 constructions or no tools.', '3 or 4 constructions with inaccuracies.', 'The 6 constructions with some mistakes.', 'The 6 constructions, precise.', 'The 6 constructions, precise, neat and well presented.']],
-          ['IL 2.1.2', 'Difficulties and dialogue', '2.1', 'Explains the difficulty they found and how they solved it, sharing experiences with classmates.', ['Does not explain it.', 'Names the difficulty without explaining.', 'Explains the difficulty and the solution.', 'Explains the solution and who they shared it with.', 'Clear reflection that helps others solve it.']]]],
-        ['Activity 3. My art-room pictogram', [
-          ['IL 6.2.1', 'My experience, geometrised', '6.2', 'Represents a rule they live in the art room by geometrising the object (from organic to geometric shape).', ['No pictogram.', 'The object cannot be recognised or is not geometrised.', 'Geometrised with many shapes or details.', 'Geometrised with few shapes and easy to recognise.', 'Excellent synthesis: understood instantly.']],
-          ['IL 6.2.2', 'Constructions and composition', '6.2', 'Draws the final artwork using at least 2 constructions and composes it on the grid with balance and a margin.', ['No constructions.', 'One construction or off-centre composition.', 'Two constructions with inaccuracies.', 'Two or more precise constructions and balanced composition.', 'Flawless constructions and very balanced composition.']],
+          ['IL 2.2.1', 'Guided analysis: my iconicity scale', '2.2', 'Draws the iconicity scale of an object and explains, with the unit’s vocabulary, which is recognised best and why.', ['Does not draw the scale.', 'Incomplete scale with no explanation.', 'Complete scale with a simple explanation.', 'Clear scale and reasoned explanation.', 'Very careful scale and a well-argued judgement using the vocabulary.']],
+          ['IL 8.1.1', 'Features and purpose of pictograms and signs', '8.1', 'Identifies the basic features (shapes, colours, figure and ground) of a designer pictogram and of 2 school signs, and explains their meaning, sender, receiver and purpose, and whether they are icons or symbols.', ['Does not analyse the pictograms.', 'Analyses 1 or 2 with incomplete information.', 'Analyses all 3 with some mistakes.', 'Analyses all 3 correctly and compares them.', 'Complete, precise analysis with a well-explained comparison.']],
+          ['IL 2.1.1', 'The tools at the service of my idea', '2.1', 'Does the 6 constructions with set squares and compass and explains which part of a sign they would use each one for.', ['Fewer than 3 constructions or no tools.', '3 or 4 constructions, not linked to a sign.', 'The 6 constructions, with some uses explained.', 'The 6 constructions, neat and with their use explained.', 'The 6 constructions, precise, with a well-thought-out use for each.']],
+          ['IL 2.1.2', 'Difficulties and dialogue', '2.1', 'Explains the difficulty they found and how they solved it, sharing experiences with classmates.', ['Does not explain it.', 'Names the difficulty without explaining.', 'Explains the difficulty and the solution.', 'Explains the solution and who they shared it with.', 'Clear reflection that helps others solve it.']]
+        ]],
+        ['Activity 2. My art-room pictogram', [
+          ['IL 6.2.1', 'My experience, geometrised', '6.2', 'Chooses the art-room rule that matters most to them, explains why and represents it by geometrising the object (from organic to geometric shape).', ['No pictogram.', 'The object cannot be recognised or is not geometrised, and the choice is not explained.', 'Geometrised with many shapes or details; briefly explains the choice.', 'Geometrised with few shapes and easy to recognise; explains the choice.', 'Concise, original geometrisation that clearly shows why the rule matters to them.']],
           ['IL 2.2.2', 'Shape and colour of the code; looking at others', '2.2', 'Uses the shape and colour of the code for the type of sign, respectfully assesses a classmate’s sketch and improves their own.', ['Does not follow the code.', 'Follows the code partly.', 'Follows the code and does the test.', 'Follows the code, does the test and improves the sketch.', 'Perfect code and useful, respectful comments.']],
+          ['IL 6.2.2', 'Constructions and composition', '6.2', 'Draws the final artwork using at least 2 constructions and composes it on the grid with balance and a margin.', ['No constructions.', 'One construction or off-centre composition.', 'Two constructions with inaccuracies.', 'Two or more precise constructions and balanced composition.', 'Flawless constructions and very balanced composition.']],
           ['IL 2.1.3', 'Process from intention to final artwork', '2.1', 'Follows the process (rule, sketches, test, final artwork) with the tools and without stereotypes.', ['Does not follow the process.', 'Skips steps.', 'Follows the process with some carelessness.', 'Complete and careful process.', 'Exemplary process and inclusive sign.']],
-          ['IL 8.1.2', 'I explain my sign', '8.1', 'Explains in writing and to the group what their sign means, who it is for and what it is for.', ['Does not explain it.', 'Incomplete explanation.', 'Explains meaning and purpose.', 'Clear and complete explanation.', 'Clear explanation with the unit’s vocabulary.']]]]
+          ['IL 8.1.2', 'I explain my sign', '8.1', 'Explains in writing and to the group what their sign means, who it is for and what it is for.', ['Does not explain it.', 'Incomplete explanation.', 'Explains meaning and purpose.', 'Clear and complete explanation.', 'Clear explanation with the unit’s vocabulary.']]
+        ]]
       ]
     },
     form: {
@@ -240,17 +235,18 @@
       borrar: 'Delete', confirmar: 'Sure? Press again.',
       cotejo: { titulo: 'Checklist · activity 1', items: [
         ['IL 2.2.1', 'My scale has 4 boxes, from most realistic to most abstract.'],
-        ['IL 8.1.1', 'I have analysed 3 signs from the school.'],
-        ['IL 8.1.1', 'For each one I have written meaning, sender, receiver and purpose.'],
-        ['IL 8.1.1', 'I have said whether each sign is an icon or a symbol.'],
-        ['IL 2.2.1', 'I have explained which is easiest to understand using the vocabulary.']] },
+        ['IL 2.2.1', 'I have explained which is recognised best using the vocabulary.'],
+        ['IL 8.1.1', 'I have analysed a designer pictogram and 2 school signs.'],
+        ['IL 8.1.1', 'For each one I have written features, meaning, sender, receiver and purpose.'],
+        ['IL 2.1.1', 'I have done the 6 constructions and written which part of a sign each is for.'],
+        ['IL 2.1.2', 'I have explained the construction I found hardest and how I solved it.']] },
       escala: { titulo: 'Rating scale · activity 2', niveles: ['Beginning', 'In progress', 'Achieved', 'Outstanding'], items: [
         ['IL 2.1.1', 'I draw parallel and perpendicular lines with set squares.'],
         ['IL 2.1.1', 'I get the angles by combining set squares.'],
         ['IL 2.1.1', 'I draw the perpendicular bisector, the angle bisector and the circle with a compass.'],
         ['IL 2.1.1', 'I divide a segment with Thales.'],
         ['IL 2.1.2', 'I explain the construction I found hardest and how I solved it.']] },
-      diana: { titulo: 'Pictogram target · activity 3', intro: 'Each axis is one aspect of your sign. Press the ring where you are: the further out, the better. Use the 1st review with the sketch and the 2nd with the final artwork.', niveles: ['Beginning', 'In progress', 'Achieved', 'Outstanding'],
+      diana: { titulo: 'Pictogram target · activity 2', intro: 'Each axis is one aspect of your sign. Press the ring where you are: the further out, the better. Use the 1st review with the sketch and the 2nd with the final artwork.', niveles: ['Beginning', 'In progress', 'Achieved', 'Outstanding'],
         ejes: [['Geometrised', 'IL 6.2.1'], ['Constructions', 'IL 6.2.2'], ['Shape and colour', 'IL 2.2.2'], ['Process', 'IL 2.1.3'], ['Explanation', 'IL 8.1.2']], rondas: ['1st review', '2nd review'] }
     },
     juegos: {

@@ -3,6 +3,16 @@
   window.EPVA1N2 = window.EPVA1N2 || {};
   window.EPVA1N2.fr = {
     t: {
+      'Jeroglíficos de la tumba de Seti I': 'Hiéroglyphes de la tombe de Séthi Iᵉʳ',
+      'Egipto, hacia 1290-1279 a. C. Relieve pintado': 'Égypte, vers 1290-1279 av. J.-C. Relief peint',
+      'Aseos · AIGA': 'Toilettes · AIGA',
+      'Roger Cook y Don Shanosky para el Departamento de Transporte de EE. UU., 1974': 'Roger Cook et Don Shanosky pour le ministère des Transports des États-Unis, 1974',
+      'Extintor · AIGA': 'Extincteur · AIGA',
+      'AIGA, 1974-1979': 'AIGA, 1974-1979',
+      'Salida de emergencia': 'Sortie de secours',
+      'Diseño de Yukio Ota (1979); hoy, norma ISO 7010': 'Dessin de Yukio Ota (1979) ; aujourd’hui norme ISO 7010',
+      'Dominio público': 'Domaine public',
+      'Pictogramas de autor': 'Pictogrammes d’auteur',
       'Emisor': 'Émetteur', 'quien hace la señal': 'qui fait le panneau', 'Mensaje': 'Message', 'lo que dice': 'ce qu’il dit', 'Receptor': 'Récepteur', 'quien la ve': 'qui le voit',
       'El código (formas, colores, dibujos) tiene que conocerlo el emisor y el receptor.': 'L’émetteur et le récepteur doivent connaître le code (formes, couleurs, dessins).',
       'Elementos de la comunicación visual': 'Éléments de la communication visuelle',
@@ -55,7 +65,7 @@
       subt: 'Les vidéos sont en espagnol. Sur YouTube, tu peux activer les sous-titres et les traduire automatiquement dans ta langue.',
       videosT: 'Vidéos de l’unité', videosP: 'Toutes les vidéos de la théorie, par jour. Elles s’ouvrent sur YouTube.',
       enlacesT: 'Regarder et apprendre',
-      recIntro: '<b>Matériel :</b> carnet d’artiste, crayon dur (2H) et tendre (HB), gomme, taille-crayon, règle, les deux équerres, compas, feutre noir fin, crayons de couleur ou feutres et le modèle de l’activité 3.'
+      recIntro: '<b>Matériel :</b> carnet d’artiste, crayon dur (2H) et tendre (HB), gomme, taille-crayon, règle, les deux équerres, compas, feutre noir fin, crayons de couleur ou feutres et le modèle de l’activité 2.'
     },
     enlaces: [
       ['ARASAAC · Pictogrammes', 'https://arasaac.org/', 'Des milliers de pictogrammes pensés pour que tout le monde puisse communiquer. Observe comme ils sont simples.'],
@@ -78,6 +88,16 @@
           <li><b>Pictogramme</b><span>Une icône très simplifiée, faite pour être comprise d’un coup d’œil et dans toutes les langues.</span></li>
         </ul>
         ${h.fig('juegoSignos')}`],
+      pictoarte: ['Des pictogrammes qui ont une histoire : du hiéroglyphe au design', h => `
+        <p>Les pictogrammes ne sont pas que des panneaux : c’est du <b>design graphique</b>, une manifestation artistique que nous voyons tous les jours sans y faire attention. Ils ont une longue histoire :</p>
+        <ul class="cards3">
+          <li><b>Il y a plus de 3 000 ans</b><span>Les scribes égyptiens écrivaient avec des <strong>hiéroglyphes</strong> : beaucoup sont des pictogrammes d’oiseaux, d’yeux ou de paniers, peints et sculptés dans des tombes comme celle de Séthi I<sup>er</sup>.</span></li>
+          <li><b>Munich 1972</b><span>Le designer allemand <strong>Otl Aicher</strong> a créé les pictogrammes des Jeux olympiques sur une grille, uniquement avec des droites à 90° et 45°. Ils sont le modèle des pictogrammes actuels.</span></li>
+          <li><b>1974-1979</b><span><strong>Roger Cook et Don Shanosky</strong> (AIGA) ont dessiné pour les aéroports et les gares des États-Unis 50 pictogrammes libres de droits : toilettes, extincteur, sortie… C’est pour cela qu’on les voit partout dans le monde.</span></li>
+        </ul>
+        <p>La <b>sortie de secours</b> verte, avec un petit personnage qui court vers une porte, a été dessinée par le Japonais <b>Yukio Ota</b> en 1979 ; c’est aujourd’hui une norme internationale (ISO 7010).</p>
+        ${h.fig('fotosPicto')}
+        ${h.cuaderno('choisis un de ces pictogrammes d’auteur pour l’exercice 2 de l’activité 1.')}`],
       iconicidad: ['Iconicité et abstraction', h => `
         <p class="def">L’<b>iconicité</b>, c’est à quel point une image ressemble à la réalité. Plus elle ressemble, plus elle est <b>iconique</b> ; moins elle ressemble, plus elle est <b>abstraite</b>.</p>
         ${h.fig('escala')}
@@ -145,67 +165,41 @@
         ${h.fig('reticula')}
         <h3 class="sub">Grille de pictogrammes</h3>
         ${h.fig('juegoReticula')}
-        ${h.cuaderno('colle la feuille 1 du modèle avec tes croquis (activité 3).')}`]
+        ${h.cuaderno('colle la feuille 1 du modèle avec tes croquis (activité 2).')}`]
     },
     mision: {
-      titulo: 'Pictogrammes de la salle d’arts plastiques',
+      titulo: 'Pictogrammes de la classe',
       reto: 'La salle d’arts plastiques a ses règles : laver les pinceaux, ranger, couper avec prudence… Ton défi : concevoir <b>un panneau sans mots</b> qui rappelle l’une de ces règles, tracé avec <b>les équerres et le compas</b>. Tous les panneaux du groupe seront accrochés dans la salle pendant l’année.',
       fasesT: 'Comment on joue',
       fases: [['Regarde', 'Découvre comment communiquent les panneaux du collège.'], ['Trace', 'Maîtrise les équerres et le compas.'], ['Conçois', 'Transforme ta règle en pictogramme.'], ['Partage', 'Explique ton panneau et accroche-le dans la salle.']],
       entregasT: 'Ce que tu dois rendre',
-      entregas: ['Le <b>carnet d’artiste</b> avec l’échelle d’iconicité, l’analyse des panneaux et la page de tracés.', 'Le <b>modèle</b> : feuille 1 collée dans le carnet et feuille 2 (version finale) découpée.', 'L’<b>explication</b> de ton panneau.'],
+      entregas: ['Le <b>carnet d’artiste</b> avec les trois exercices de l’activité 1 : échelle d’iconicité, analyse de pictogrammes et de panneaux, et tracés.', 'Le <b>modèle</b> de l’activité 2 : feuille 1 collée dans le carnet et feuille 2 (œuvre finale) découpée.', 'L’<b>explication</b> de ton panneau.'],
       pista: 'Si quelqu’un ne comprend pas ton panneau en 3 secondes, enlève des détails.'
     },
     act: {
-      intro: 'Trois activités courtes, une par séance. Chacune a un outil pour voir où tu en es avant la note (il ne donne pas de note). Ce que tu ne finis pas en classe, termine-le à la maison.',
+      intro: 'Deux activités, chacune avec <b>trois exercices courts</b>. Chaque activité a un outil pour que tu voies où tu en es avant la note (il ne donne pas de note). Ce que tu ne finis pas en classe, termine-le à la maison.',
       acts: [
-        ['De l’objet au pictogramme', 'Regarder et analyser', {
+        ['De l’objet au pictogramme', 'Activité 1 · 3 exercices · séances 1 et 2', {
           cuaderno: true,
-          obj: 'Analyser de vrais panneaux du collège : ce qu’ils disent, à qui et pourquoi, et comment ils passent du réel à l’abstrait.',
-          pasos: [
-            ['<b>Échelle d’iconicité.</b> Choisis un objet de la salle d’arts plastiques et dessine-le dans 4 cases de 5 × 5 cm :', ['dessin réaliste ;', 'dessin au trait ;', 'silhouette remplie ;', 'pictogramme avec des formes géométriques.']],
-            ['<b>Panneaux du collège.</b> Cherche 3 panneaux du collège (sortie de secours, toilettes, interdit de fumer…), dessine-les en petit et écris pour chacun :', ['où il est et ce qu’il signifie ;', 'qui le met (émetteur) et à qui il s’adresse (récepteur) ;', 'son but (informer, obliger, interdire, avertir) ;', 's’il s’agit d’une icône ou d’un symbole.']],
-            'Écris une phrase : lequel des 3 se comprend le mieux et pourquoi ? Utilise les mots <b>figure et fond</b>, <b>simplicité</b> ou <b>iconicité</b>.'
-          ],
+          obj: 'Analyser des pictogrammes d’auteur et des panneaux du collège, et préparer avec les outils de dessin les tracés de ton futur panneau.',
+          pasos: [['<b>Exercice 1 · Échelle d’iconicité.</b> Choisis un objet de la salle d’arts plastiques et dessine-le dans 4 cases de 5 × 5 cm :', ['dessin réaliste ;', 'dessin au trait ;', 'silhouette remplie ;', 'pictogramme avec des formes géométriques.']], 'En dessous, écris une phrase : laquelle des 4 se reconnaît le plus vite et pourquoi ? Utilise les mots <b>iconicité</b>, <b>simplicité</b> ou <b>figure et fond</b>.', ['<b>Exercice 2 · Pictogrammes d’auteur et du collège.</b> Choisis <b>1 pictogramme d’auteur</b> de la théorie (hiéroglyphes égyptiens, pictogrammes AIGA ou la sortie de secours de Yukio Ota) et <b>2 panneaux du collège</b>. Dessine-les en petit et écris pour chacun :', ['ses caractéristiques : formes géométriques, couleurs, figure et fond ;', 'ce qu’il signifie et à quoi il sert (informer, obliger, interdire ou avertir) ;', 'qui le met (émetteur) et à qui il s’adresse (récepteur) ;', 's’il s’agit d’une icône ou d’un symbole.']], 'Termine par une phrase : en quoi le pictogramme d’auteur et les panneaux du collège se ressemblent-ils ?', ['<b>Exercice 3 · Tracés pour mon panneau.</b> Divise une autre page en 6 cases et fais un tracé dans chacune, au crayon dur :', ['cinq parallèles à l’équerre ;', 'une perpendiculaire à une droite ;', 'des angles de 15°, 75° et 135° en combinant les équerres ;', 'la médiatrice d’un segment ;', 'la bissectrice d’un angle droit (45° : la barre d’interdiction) ;', 'un cercle dont le diamètre est divisé en 5 parties avec Thalès.']], 'À côté de chaque tracé, écris <b>pour quelle partie d’un panneau tu l’utiliserais</b> (par exemple : « bissectrice → barre d’interdiction »). En dessous, écris <b>le tracé qui t’a le plus coûté</b>, <b>comment tu l’as résolu</b> et avec qui tu l’as partagé.'],
           donde: 'Dans le carnet d’artiste.',
-          entrega: 'La page du carnet, que le professeur vérifie.'
+          entrega: 'Les pages du carnet, que le professeur vérifie.'
         }, '<div class="fw" data-fw="cotejo"></div>'],
-        ['Tracés express', 'Tracer', {
+        ['Mon pictogramme de la salle d’arts plastiques', 'Activité 2 · 3 exercices · séance 3', {
           cuaderno: true,
-          obj: 'Utiliser les équerres et le compas avec précision, et partager les difficultés pour les résoudre.',
-          pasos: [
-            'Divise une page du carnet en <b>6 cases</b> égales (avec des parallèles et des perpendiculaires).',
-            ['Fais un tracé dans chaque case, au crayon dur :', ['cinq parallèles avec les équerres ;', 'une perpendiculaire à une droite ;', 'des angles de 15°, 75° et 135° en combinant les équerres ;', 'la médiatrice d’un segment ;', 'la bissectrice d’un angle droit (45° : la barre d’interdiction) ;', 'un cercle avec son diamètre divisé en 5 parties avec Thalès.']],
-            'Repasse les résultats au crayon tendre et laisse les traits de construction fins.',
-            'En dessous, écris <b>le tracé qui t’a été le plus difficile</b> et <b>comment tu l’as résolu</b> (seul·e ou avec l’aide de qui).'
-          ],
-          donde: 'Dans le carnet d’artiste.',
-          entrega: 'La page de tracés, que le professeur vérifie.'
-        }, '<div class="fw" data-fw="escala"></div>'],
-        ['Mon pictogramme de la salle d’arts plastiques', 'Concevoir et partager', {
-          cuaderno: true,
-          obj: 'Concevoir un panneau sans mots pour une règle de la salle, le tracer avec les instruments et expliquer sa signification.',
-          pasos: [
-            'Télécharge et imprime le <b>modèle</b> avec le bouton ci-dessous (ou demande-le au professeur). Il a deux feuilles.',
-            '<b>Feuille 1 · étape 1 :</b> choisis <b>une règle</b> dans la liste.',
-            '<b>Étape 2 :</b> entoure le <b>type de panneau</b> (obligation, interdiction, danger ou information).',
-            '<b>Étape 3 :</b> fais <b>3 croquis</b> dans les petites grilles, seulement avec des cercles, des rectangles et des triangles. Si tu dessines une personne, que ce soit une figure neutre.',
-            '<b>Étape 4 :</b> fais passer le <b>test des 3 secondes</b> à un ou une camarade et améliore le croquis.',
-            '<b>Étape 5 :</b> coche les tracés (au moins 2) et les couleurs (2 + noir).',
-            '<b>Feuille 2 :</b> trace la <b>version finale</b> dans le carré de 15 × 15 cm en suivant les 6 étapes, colorie-la et découpe-la.',
-            '<b>Étape 6 :</b> écris ce que signifie ton panneau, à qui il s’adresse et à quoi il sert, et raconte-le au groupe quand il sera accroché.'
-          ],
-          donde: 'Feuille 1 collée dans le carnet d’artiste ; feuille 2 (version finale) découpée pour l’exposition de la salle.',
-          entrega: 'La feuille 1 dans le carnet et la version finale, au professeur. Les panneaux sont accrochés dans la salle d’arts plastiques.'
-        }, '<p><a class="btn-dl" href="descargas/epva1-n2-plantilla-pictograma.pdf" download>⬇ Télécharger le modèle du pictogramme (PDF · 2 feuilles A4 · en espagnol)</a></p><div class="fw" data-fw="diana"></div>']
+          obj: 'Transformer en panneau sans mots la règle de la salle d’arts plastiques qui compte le plus pour toi, la tracer aux instruments et expliquer sa signification.',
+          pasos: ['Télécharge et imprime le <b>modèle</b> avec le bouton ci-dessous (ou demande-le au professeur). Il a deux feuilles.', ['<b>Exercice 1 · Ma règle et mes croquis</b> (feuille 1) :', ['choisis la règle qui <b>compte le plus pour toi</b> et écris pourquoi ;', 'entoure le type de panneau (obligation, interdiction, avertissement ou information) ;', 'fais 3 croquis dans les petites grilles, uniquement avec des cercles, des rectangles et des triangles (si tu dessines une personne, que ce soit une figure neutre) ;', 'fais passer le test des 3 secondes à un camarade, évalue son croquis avec respect (une chose qui fonctionne et un conseil) et améliore le tien.']], ['<b>Exercice 2 · Œuvre finale</b> (feuille 2) :', ['coche les tracés que tu utiliseras (au moins 2 : médiatrice, bissectrice, cercle ou Thalès) et les couleurs du code (2 + noir) ;', 'trace le panneau dans le carré de 15 × 15 cm en suivant les 6 étapes ;', 'colorie-le en aplats et découpe-le.']], ['<b>Exercice 3 · J’explique mon panneau :</b>', ['écris ce qu’il signifie, à qui il s’adresse et à quoi il sert ;', 'raconte-le au groupe quand il est accroché dans la salle.']]],
+          donde: 'Feuille 1 collée dans le carnet d’artiste ; feuille 2 (œuvre finale) découpée pour l’exposition de la salle.',
+          entrega: 'La feuille 1 dans le carnet et l’œuvre finale, au professeur. Les panneaux sont accrochés dans la salle d’arts plastiques.'
+        }, '<p><a class="btn-dl" href="descargas/epva1-n2-plantilla-pictograma.pdf" download>⬇ Télécharger le modèle du pictogramme (PDF · 2 feuilles A4 · en espagnol)</a></p<div class="fw" data-fw="diana"></div>']
       ],
       cuadSi: '📒 Se fait dans le carnet d’artiste', cuadNo: 'Ne se fait pas dans le carnet d’artiste',
       cotejoT: 'Liste de contrôle : où en es-tu ?',
       cotejoP: 'Coche ce que tu as fait. Tes cases sont enregistrées seulement sur cet appareil.',
       grupos: [
-        ['Activité 1', ['J’ai l’échelle d’iconicité en 4 cases.', 'J’ai analysé 3 panneaux du collège.', 'J’ai écrit lequel se comprend le mieux et pourquoi.']],
-        ['Activité 2', ['J’ai les 6 tracés.', 'J’ai repassé les résultats.', 'J’ai noté celui qui m’a été le plus difficile.']],
-        ['Activité 3', ['J’ai fait 3 croquis et le test des 3 secondes.', 'Ma version finale est tracée, coloriée et découpée.', 'J’ai expliqué mon panneau.']]
+        ['Activité 1', ['J’ai l’échelle d’iconicité et ma phrase.', 'J’ai analysé 1 pictogramme d’auteur et 2 panneaux du collège.', 'J’ai écrit en quoi ils se ressemblent.', 'J’ai les 6 tracés.', 'J’ai écrit pour quelle partie d’un panneau j’utiliserais chaque tracé.', 'J’ai noté celui qui m’a le plus coûté et comment je l’ai résolu.']],
+        ['Activité 2', ['J’ai choisi ma règle et écrit pourquoi elle compte pour moi.', 'J’ai fait 3 croquis et le test des 3 secondes.', 'J’ai évalué avec respect le croquis d’un camarade.', 'Mon œuvre finale a au moins 2 tracés.', 'Je l’ai coloriée avec le code et découpée.', 'J’ai expliqué mon panneau.']]
       ],
       progreso: (n, t) => `Tu en es à ${n} sur ${t}`, borrar: 'Effacer mes cases', confirmar: 'Tu es sûr·e ? Appuie encore pour effacer.'
     },
@@ -222,17 +216,18 @@
       criterio: 'Critère',
       bloques: [
         ['Activité 1. De l’objet au pictogramme', [
-          ['IL 8.1.1', 'Signification et but des panneaux du collège', '8.1', 'Identifie les traits de 3 panneaux de son environnement et expose leur signification, émetteur, récepteur et but, et s’ils sont icône ou symbole.', ['N’analyse pas les panneaux.', 'Analyse 1 ou 2 panneaux avec des données incomplètes.', 'Analyse les 3 avec quelques erreurs.', 'Analyse les 3 correctement.', 'Analyse complète et précise, avec le vocabulaire de l’unité.']],
-          ['IL 2.2.1', 'Analyse guidée : iconicité et perception', '2.2', 'Fait l’échelle d’iconicité d’un objet et explique quel panneau se comprend le mieux avec figure et fond, simplicité ou iconicité.', ['Ne fait pas l’échelle.', 'Échelle incomplète et sans explication.', 'Échelle complète avec une explication simple.', 'Échelle claire et explication raisonnée.', 'Échelle très soignée et jugement bien argumenté.']]]],
-        ['Activité 2. Tracés express', [
-          ['IL 2.1.1', 'Utilisation des équerres et du compas', '2.1', 'Réalise les 6 tracés avec les instruments de dessin technique, avec précision et propreté.', ['Moins de 3 tracés ou sans instruments.', '3 ou 4 tracés imprécis.', 'Les 6 tracés avec quelques erreurs.', 'Les 6 tracés précis.', 'Les 6 tracés précis, propres et bien présentés.']],
-          ['IL 2.1.2', 'Difficultés et dialogue', '2.1', 'Explique la difficulté rencontrée et comment il l’a résolue, en échangeant ses expériences avec ses camarades.', ['Ne l’explique pas.', 'Nomme la difficulté sans l’expliquer.', 'Explique la difficulté et la solution.', 'Explique la solution et avec qui il l’a partagée.', 'Réflexion claire qui aide les autres à la résoudre.']]]],
-        ['Activité 3. Mon pictogramme de la salle d’arts plastiques', [
-          ['IL 6.2.1', 'Mon vécu, géométrisé', '6.2', 'Représente une règle qu’il vit dans la salle d’arts plastiques en géométrisant l’objet (de la forme organique à la forme géométrique).', ['Pas de pictogramme.', 'L’objet n’est pas reconnaissable ou n’est pas géométrisé.', 'Géométrisé avec beaucoup de formes ou de détails.', 'Géométrisé avec peu de formes et bien reconnaissable.', 'Synthèse excellente : on le comprend tout de suite.']],
-          ['IL 6.2.2', 'Tracés et composition', '6.2', 'Trace la version finale avec au moins 2 tracés et la compose dans la grille avec équilibre et marge.', ['Sans tracés.', 'Un tracé ou composition décentrée.', 'Deux tracés imprécis.', 'Deux tracés ou plus précis et composition équilibrée.', 'Tracés impeccables et composition très équilibrée.']],
+          ['IL 2.2.1', 'Analyse guidée : mon échelle d’iconicité', '2.2', 'Fait l’échelle d’iconicité d’un objet et explique, avec le vocabulaire de l’unité, laquelle se reconnaît le mieux et pourquoi.', ['Ne fait pas l’échelle.', 'Échelle incomplète et sans explication.', 'Échelle complète avec une explication simple.', 'Échelle claire et explication raisonnée.', 'Échelle très soignée et jugement bien argumenté avec le vocabulaire.']],
+          ['IL 8.1.1', 'Caractéristiques et but des pictogrammes et des panneaux', '8.1', 'Identifie les caractéristiques de base (formes, couleurs, figure et fond) d’un pictogramme d’auteur et de 2 panneaux du collège, et explique leur signification, émetteur, récepteur et but, et s’il s’agit d’icônes ou de symboles.', ['N’analyse pas les pictogrammes.', 'En analyse 1 ou 2 avec des données incomplètes.', 'Analyse les 3 avec quelques erreurs.', 'Analyse les 3 correctement et les compare.', 'Analyse complète et précise, avec une comparaison bien expliquée.']],
+          ['IL 2.1.1', 'Les outils au service de mon idée', '2.1', 'Fait les 6 tracés à l’équerre et au compas et explique pour quelle partie d’un panneau il utiliserait chacun.', ['Moins de 3 tracés ou sans outils.', '3 ou 4 tracés, sans lien avec un panneau.', 'Les 6 tracés, avec quelques usages expliqués.', 'Les 6 tracés propres, avec leur usage expliqué.', 'Les 6 tracés précis et un usage bien pensé pour chacun.']],
+          ['IL 2.1.2', 'Difficultés et dialogue', '2.1', 'Explique la difficulté rencontrée et comment il l’a résolue, en échangeant ses expériences avec ses camarades.', ['Ne l’explique pas.', 'Nomme la difficulté sans l’expliquer.', 'Explique la difficulté et la solution.', 'Explique la solution et avec qui il l’a partagée.', 'Réflexion claire qui aide les autres à la résoudre.']]
+        ]],
+        ['Activité 2. Mon pictogramme de la salle d’arts plastiques', [
+          ['IL 6.2.1', 'Mon vécu, géométrisé', '6.2', 'Choisit la règle de la salle d’arts plastiques qui compte le plus pour lui, explique pourquoi et la représente en géométrisant l’objet (de la forme organique à la forme géométrique).', ['Pas de pictogramme.', 'L’objet n’est pas reconnaissable ou n’est pas géométrisé, et le choix n’est pas expliqué.', 'Géométrisé avec beaucoup de formes ou de détails ; explique brièvement son choix.', 'Géométrisé avec peu de formes et bien reconnaissable ; explique son choix.', 'Géométrisation synthétique et originale qui montre clairement pourquoi la règle compte pour lui.']],
           ['IL 2.2.2', 'Forme et couleur du code ; regard sur les autres', '2.2', 'Utilise la forme et la couleur du code selon le type de panneau, évalue avec respect le croquis d’un camarade et améliore le sien.', ['Ne suit pas le code.', 'Suit le code à moitié.', 'Suit le code et fait le test.', 'Suit le code, fait le test et améliore son croquis.', 'Code parfait et commentaires utiles et respectueux.']],
+          ['IL 6.2.2', 'Tracés et composition', '6.2', 'Trace la version finale avec au moins 2 tracés et la compose dans la grille avec équilibre et marge.', ['Sans tracés.', 'Un tracé ou composition décentrée.', 'Deux tracés imprécis.', 'Deux tracés ou plus précis et composition équilibrée.', 'Tracés impeccables et composition très équilibrée.']],
           ['IL 2.1.3', 'Processus de l’intention à la version finale', '2.1', 'Suit le processus (règle, croquis, test, version finale) avec les instruments et sans stéréotypes.', ['Ne suit pas le processus.', 'Saute des étapes.', 'Suit le processus avec quelques négligences.', 'Processus complet et soigné.', 'Processus exemplaire et panneau inclusif.']],
-          ['IL 8.1.2', 'J’explique mon panneau', '8.1', 'Expose par écrit et au groupe ce que signifie son panneau, à qui il s’adresse et à quoi il sert.', ['Ne l’explique pas.', 'Explication incomplète.', 'Explique la signification et le but.', 'Explication claire et complète.', 'Explication claire avec le vocabulaire de l’unité.']]]]
+          ['IL 8.1.2', 'J’explique mon panneau', '8.1', 'Expose par écrit et au groupe ce que signifie son panneau, à qui il s’adresse et à quoi il sert.', ['Ne l’explique pas.', 'Explication incomplète.', 'Explique la signification et le but.', 'Explication claire et complète.', 'Explication claire avec le vocabulaire de l’unité.']]
+        ]]
       ]
     },
     form: {
@@ -240,17 +235,18 @@
       borrar: 'Effacer', confirmar: 'Tu es sûr·e ? Appuie encore.',
       cotejo: { titulo: 'Liste de contrôle · activité 1', items: [
         ['IL 2.2.1', 'Mon échelle a 4 cases, de la plus réaliste à la plus abstraite.'],
-        ['IL 8.1.1', 'J’ai analysé 3 panneaux du collège.'],
-        ['IL 8.1.1', 'Pour chacun, j’ai écrit signification, émetteur, récepteur et but.'],
-        ['IL 8.1.1', 'J’ai dit si chaque panneau est une icône ou un symbole.'],
-        ['IL 2.2.1', 'J’ai expliqué lequel se comprend le mieux avec le vocabulaire.']] },
+        ['IL 2.2.1', 'J’ai expliqué laquelle se reconnaît le mieux avec le vocabulaire.'],
+        ['IL 8.1.1', 'J’ai analysé un pictogramme d’auteur et 2 panneaux du collège.'],
+        ['IL 8.1.1', 'Pour chacun, j’ai écrit caractéristiques, signification, émetteur, récepteur et but.'],
+        ['IL 2.1.1', 'J’ai fait les 6 tracés et écrit à quelle partie d’un panneau sert chacun.'],
+        ['IL 2.1.2', 'J’ai expliqué le tracé qui m’a le plus coûté et comment je l’ai résolu.']] },
       escala: { titulo: 'Échelle d’appréciation · activité 2', niveles: ['Débutant', 'En cours', 'Atteint', 'Remarquable'], items: [
         ['IL 2.1.1', 'Je trace des parallèles et des perpendiculaires avec les équerres.'],
         ['IL 2.1.1', 'J’obtiens les angles en combinant les équerres.'],
         ['IL 2.1.1', 'Je trace la médiatrice, la bissectrice et le cercle au compas.'],
         ['IL 2.1.1', 'Je divise un segment avec Thalès.'],
         ['IL 2.1.2', 'J’explique le tracé qui m’a été le plus difficile et comment je l’ai résolu.']] },
-      diana: { titulo: 'Cible du pictogramme · activité 3', intro: 'Chaque axe est un aspect de ton panneau. Appuie sur l’anneau où tu te trouves : plus c’est vers l’extérieur, mieux c’est. Utilise la 1re révision avec le croquis et la 2e avec la version finale.', niveles: ['Débutant', 'En cours', 'Atteint', 'Remarquable'],
+      diana: { titulo: 'Cible du pictogramme · activité 2', intro: 'Chaque axe est un aspect de ton panneau. Appuie sur l’anneau où tu te trouves : plus c’est vers l’extérieur, mieux c’est. Utilise la 1re révision avec le croquis et la 2e avec la version finale.', niveles: ['Débutant', 'En cours', 'Atteint', 'Remarquable'],
         ejes: [['Géométrisé', 'IL 6.2.1'], ['Tracés', 'IL 6.2.2'], ['Forme et couleur', 'IL 2.2.2'], ['Processus', 'IL 2.1.3'], ['Explication', 'IL 8.1.2']], rondas: ['1re révision', '2e révision'] }
     },
     juegos: {

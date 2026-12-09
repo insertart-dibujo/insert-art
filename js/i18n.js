@@ -181,28 +181,28 @@
   };
   const NIVELES = {
     en: {
-      epva1: ['Card bestiary', 'Workshop pictograms', 'Al-Andalus tiles', 'Moving images', 'Comic strips about living together', 'The Year 1 museum'],
+      epva1: ['Card bestiary', 'Classroom pictograms', 'Al-Andalus tiles', 'Moving images', 'Comic strips about living together', 'The Year 1 museum'],
       pepa2: ['25N poster: seeing like Javier Jaén', 'Winter prints', 'Light that draws', 'The school wall', 'School stories', 'Second life', 'Bringing the school to life'],
       epva3: ['A historical triptych', 'Imaginary doors of the school', 'Colour and perception', 'Real or fake? Reading images', 'Al-Andalus patterns', 'From flat to volume', 'Views in motion'],
       dt4: ['Natural geometry: the golden carton', 'Nasrid tilework', 'Branded curves', 'Space on two planes', 'The school in perspective', 'Technical data sheet', 'Design your school'],
       exp4: ['Potions', 'Graphic humour', 'Fake food for creative hunger', 'Artists and artisans', 'Ephemeral sculpture', 'An ad against hoaxes and stereotypes', 'Walls with a voice', 'ESO promo video']
     },
     fr: {
-      epva1: ['Bestiaire de cartes', 'Pictogrammes de l’atelier', 'Tesselles d’al-Andalus', 'Images qui bougent', 'Vignettes du vivre-ensemble', 'Le musée de 1.º'],
+      epva1: ['Bestiaire de cartes', 'Pictogrammes de la classe', 'Tesselles d’al-Andalus', 'Images qui bougent', 'Vignettes du vivre-ensemble', 'Le musée de 1.º'],
       pepa2: ['Affiche 25N : regarder comme Javier Jaén', 'Estampes d’hiver', 'La lumière qui dessine', 'Le mur du lycée', 'Histoires du lycée', 'Seconde vie', 'On anime le lycée'],
       epva3: ['Un triptyque historique', 'Portes imaginaires du lycée', 'Couleur et perception', 'Vraie ou fausse ? Lire les images', 'Trames d’al-Andalus', 'Du plan au volume', 'Regards en mouvement'],
       dt4: ['Géométrie naturelle : l’emballage d’or', 'Carrelage nasride', 'Courbes de marque', 'L’espace sur deux plans', 'Le lycée en perspective', 'Fiche technique', 'Conçois ton lycée'],
       exp4: ['Potions', 'Humour graphique', 'Fausse nourriture pour la faim créative', 'Artistes et artisans', 'Sculpture éphémère', 'Spot contre les fake news et les stéréotypes', 'Murs qui parlent', 'Vidéo promotionnelle de l’ESO']
     },
     ru: {
-      epva1: ['Бестиарий карточек', 'Пиктограммы мастерской', 'Мозаики аль-Андалуса', 'Движущиеся изображения', 'Комиксы о жизни в школе', 'Музей 1-го курса'],
+      epva1: ['Бестиарий карточек', 'Пиктограммы класса', 'Мозаики аль-Андалуса', 'Движущиеся изображения', 'Комиксы о жизни в школе', 'Музей 1-го курса'],
       pepa2: ['Плакат 25N: смотреть как Хавьер Хаэн', 'Зимние оттиски', 'Свет, который рисует', 'Стена школы', 'Истории школы', 'Вторая жизнь', 'Оживляем школу'],
       epva3: ['Исторический триптих', 'Воображаемые двери школы', 'Цвет и восприятие', 'Правда или фейк? Читаем изображения', 'Узоры аль-Андалуса', 'От плоскости к объёму', 'Взгляды в движении'],
       dt4: ['Природная геометрия: золотая упаковка', 'Насридская плитка', 'Фирменные кривые', 'Пространство в двух плоскостях', 'Школа в перспективе', 'Технический лист', 'Спроектируй свою школу'],
       exp4: ['Зелья', 'Графический юмор', 'Ненастоящая еда для творческого голода', 'Художники и ремесленники', 'Эфемерная скульптура', 'Ролик против фейков и стереотипов', 'Стены с голосом', 'Промо-видео ESO']
     },
     ar: {
-      epva1: ['بيستياريو ديال الكارطات', 'الپيكتوغرامات ديال الورشة', 'الزليج ديال الأندلس', 'تصاور كيتحركو', 'رسوم ديال العيشة مع بعضياتنا', 'المتحف ديال الأولى'],
+      epva1: ['بيستياريو ديال الكارطات', 'الپيكتوغرامات ديال القسم', 'الزليج ديال الأندلس', 'تصاور كيتحركو', 'رسوم ديال العيشة مع بعضياتنا', 'المتحف ديال الأولى'],
       pepa2: ['ملصق 25N: شوف بحال Javier Jaén', 'طبعات الشتا', 'الضو اللي كيرسم', 'الحيط ديال الثانوية', 'حكايات الثانوية', 'حياة تانية', 'كنحيّو الثانوية']
     }
   };

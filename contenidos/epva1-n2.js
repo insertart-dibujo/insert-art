@@ -1,4 +1,4 @@
-/* INSERT ART · EPVA 1.º ESO · Nivel 02 · Pictogramas del taller
+/* INSERT ART · EPVA 1.º ESO · Nivel 02 · Pictogramas del aula
    Teoría en 3 días, juegos (escalera de iconicidad, icono/símbolo/pictograma, figura y fondo,
    juego de escuadras, detective de la señal, retícula), trazados animados y evaluación formativa.
    Todo lo que se marca se guarda solo en el navegador del alumno. */
@@ -95,6 +95,13 @@
     const fl = x => `<path d="M${x} 95 h36" class="p2-ar"/><path d="M${x + 36} 95 l-9 -6 v12z" class="p2-arh"/>`;
     return svg([600, 210], org + fl(150) + geo + fl(340) + pic, L('Geometrizar: de la mano real al pictograma'));
   }
+  function figFotosPicto(L) {
+    const F = [['jeroglificos-seti', 'Jeroglíficos de la tumba de Seti I', 'Egipto, hacia 1290-1279 a. C. Relieve pintado', 'Hieroglyphs_from_the_tomb_of_Seti_I.jpg'],
+      ['aiga-aseos', 'Aseos · AIGA', 'Roger Cook y Don Shanosky para el Departamento de Transporte de EE. UU., 1974', 'Aiga_toilets_inv.svg'],
+      ['aiga-extintor', 'Extintor · AIGA', 'AIGA, 1974-1979', 'Aiga_fire_extinguisher.svg'],
+      ['iso-salida-emergencia', 'Salida de emergencia', 'Diseño de Yukio Ota (1979); hoy, norma ISO 7010', 'ISO_7010_E002.svg']];
+    return `<div class="e1-fotos" role="group" aria-label="${L('Pictogramas de autor')}">${F.map(([id, t, d, f]) => `<figure class="e1-foto"><a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener noreferrer"><img src="img/epva1/${id}.jpg" alt="${L(t)}" loading="lazy"></a><figcaption><b>${L(t)}</b><br>${L(d)}<br><small>${L('Dominio público')} · Wikimedia Commons</small></figcaption></figure>`).join('')}</div>`;
+  }
   function figCodigo(L) {
     const it = [['pro', 'Prohibición', 'círculo rojo con barra', 'no lo hagas'], ['obl', 'Obligación', 'círculo azul', 'debes hacerlo'], ['adv', 'Advertencia', 'triángulo amarillo', '¡cuidado!'], ['inf', 'Información', 'cuadrado verde', 'salvamento, salida']];
     return svg([620, 200], it.map(([k, n, f, q], i) => `<g transform="translate(${15 + i * 152} 10)"><g transform="translate(20 0)">${senal(k, k === 'adv' ? 'excl' : k === 'inf' ? 'flecha' : k === 'obl' ? 'mano' : 'pincel', 100)}</g>${tx(70, 128, L(n), 'middle', 'p2-h')}${tx(70, 150, L(f), 'middle', 'p2-s')}${tx(70, 172, '«' + L(q) + '»', 'middle', 'p2-s')}</g>`).join(''),
@@ -175,7 +182,7 @@
       subt: 'Los vídeos están en español. En YouTube puedes activar los subtítulos y traducirlos automáticamente a tu idioma.',
       videosT: 'Vídeos de la unidad', videosP: 'Todos los vídeos de la teoría, ordenados por días. Se abren en YouTube.',
       enlacesT: 'Para mirar y aprender',
-      recIntro: '<b>Material:</b> cuaderno de artista, lápiz duro (2H) y blando (HB), goma, sacapuntas, regla, escuadra, cartabón, compás, rotulador negro fino, lápices de colores o rotuladores y la plantilla de la actividad 3.'
+      recIntro: '<b>Material:</b> cuaderno de artista, lápiz duro (2H) y blando (HB), goma, sacapuntas, regla, escuadra, cartabón, compás, rotulador negro fino, lápices de colores o rotuladores y la plantilla de la actividad 2.'
     },
     enlaces: [
       ['ARASAAC · Pictogramas', 'https://arasaac.org/', 'Miles de pictogramas pensados para que todo el mundo se comunique. Fíjate en lo simples que son.'],
@@ -198,6 +205,16 @@
           <li><b>Pictograma</b><span>Un icono muy simplificado, hecho para que se entienda de un vistazo y en cualquier idioma.</span></li>
         </ul>
         ${h.fig('juegoSignos')}`],
+      pictoarte: ['Pictogramas con historia: del jeroglífico al diseño', h => `
+        <p>Los pictogramas no son solo señales: son <b>diseño gráfico</b>, una manifestación artística que vemos cada día sin darnos cuenta. Tienen una larga historia:</p>
+        <ul class="cards3">
+          <li><b>Hace más de 3000 años</b><span>Los escribas egipcios escribían con <strong>jeroglíficos</strong>: muchos son pictogramas de aves, ojos o cestas, pintados y tallados en tumbas como la de Seti I.</span></li>
+          <li><b>Múnich 1972</b><span>El diseñador alemán <strong>Otl Aicher</strong> creó los pictogramas de los Juegos Olímpicos sobre una retícula, solo con líneas rectas a 90º y 45º. Son el modelo de los pictogramas actuales.</span></li>
+          <li><b>1974-1979</b><span><strong>Roger Cook y Don Shanosky</strong> (AIGA) diseñaron para los aeropuertos y estaciones de EE. UU. 50 pictogramas libres de derechos: aseos, extintor, salida… Por eso los ves en todo el mundo.</span></li>
+        </ul>
+        <p>La <b>salida de emergencia</b> verde, con un hombrecillo que corre hacia una puerta, la diseñó el japonés <b>Yukio Ota</b> en 1979 y hoy es una norma internacional (ISO 7010).</p>
+        ${h.fig('fotosPicto')}
+        ${h.cuaderno('elige uno de estos pictogramas de autor para el ejercicio 2 de la actividad 1.')}`],
       iconicidad: ['Iconicidad y abstracción', h => `
         <p class="def">La <b>iconicidad</b> es cuánto se parece una imagen a la realidad. Cuanto más se parece, más <b>icónica</b>; cuanto menos, más <b>abstracta</b>.</p>
         ${h.fig('escala')}
@@ -265,67 +282,41 @@
         ${h.fig('reticula')}
         <h3 class="sub">Retícula de pictogramas</h3>
         ${h.fig('juegoReticula')}
-        ${h.cuaderno('pega la hoja 1 de la plantilla con tus bocetos (actividad 3).')}`]
+        ${h.cuaderno('pega la hoja 1 de la plantilla con tus bocetos (actividad 2).')}`]
     },
     mision: {
-      titulo: 'Pictogramas del taller',
+      titulo: 'Pictogramas del aula',
       reto: 'El aula de plástica tiene sus normas: limpiar los pinceles, recoger, cortar con cuidado… Tu reto: diseñar <b>una señal sin palabras</b> que recuerde una de esas normas, trazada con <b>escuadra, cartabón y compás</b>. Todas las señales del grupo se colgarán en el aula durante el curso.',
       fasesT: 'Cómo se juega',
       fases: [['Mira', 'Descubre cómo comunican las señales del centro.'], ['Traza', 'Domina la escuadra, el cartabón y el compás.'], ['Diseña', 'Convierte tu norma en un pictograma.'], ['Comparte', 'Explica tu señal y cuélgala en el aula.']],
       entregasT: 'Qué tienes que entregar',
-      entregas: ['El <b>cuaderno de artista</b> con la escala de iconicidad, el análisis de señales y la página de trazados.', 'La <b>plantilla</b>: hoja 1 pegada en el cuaderno y hoja 2 (arte final) recortada.', 'La <b>explicación</b> de tu señal.'],
+      entregas: ['El <b>cuaderno de artista</b> con los tres ejercicios de la actividad 1: escala de iconicidad, análisis de pictogramas y señales, y trazados.', 'La <b>plantilla</b> de la actividad 2: hoja 1 pegada en el cuaderno y hoja 2 (arte final) recortada.', 'La <b>explicación</b> de tu señal.'],
       pista: 'Si alguien no entiende tu señal en 3 segundos, quítale detalles.'
     },
     act: {
-      intro: 'Tres actividades cortas, una por sesión. Cada una tiene una herramienta para que veas cómo vas antes de la nota (no pone nota). Lo que no termines en clase, acábalo en casa.',
+      intro: 'Dos actividades, cada una con <b>tres ejercicios cortos</b>. Cada actividad tiene una herramienta para que veas cómo vas antes de la nota (no pone nota). Lo que no termines en clase, acábalo en casa.',
       acts: [
-        ['Del objeto al pictograma', 'Mirar y analizar', {
+        ['Del objeto al pictograma', 'Actividad 1 · 3 ejercicios · sesiones 1 y 2', {
           cuaderno: true,
-          obj: 'Analizar señales reales del centro: qué dicen, a quién y para qué, y cómo pasan de lo real a lo abstracto.',
-          pasos: [
-            ['<b>Escala de iconicidad.</b> Elige un objeto del aula de plástica y dibújalo en 4 casillas de 5 × 5 cm:', ['dibujo realista;', 'dibujo de línea;', 'silueta rellena;', 'pictograma con formas geométricas.']],
-            ['<b>Señales del centro.</b> Busca 3 señales del instituto (salida de emergencia, aseos, prohibido fumar…), dibújalas en pequeño y escribe de cada una:', ['dónde está y qué significa;', 'quién la pone (emisor) y a quién va dirigida (receptor);', 'su finalidad (informar, obligar, prohibir, avisar);', 'si es icono o símbolo.']],
-            'Escribe una frase: ¿cuál de las 3 se entiende mejor y por qué? Usa las palabras <b>figura y fondo</b>, <b>simplicidad</b> o <b>iconicidad</b>.'
-          ],
+          obj: 'Analizar pictogramas de autor y señales del centro, y preparar con los útiles de dibujo los trazados de tu futura señal.',
+          pasos: [['<b>Ejercicio 1 · Escala de iconicidad.</b> Elige un objeto del aula de plástica y dibújalo en 4 casillas de 5 × 5 cm:', ['dibujo realista;', 'dibujo de línea;', 'silueta rellena;', 'pictograma con formas geométricas.']], 'Debajo, escribe una frase: ¿cuál de las 4 se reconoce más rápido y por qué? Usa las palabras <b>iconicidad</b>, <b>simplicidad</b> o <b>figura y fondo</b>.', ['<b>Ejercicio 2 · Pictogramas de autor y del centro.</b> Elige <b>1 pictograma de autor</b> de la teoría (jeroglíficos egipcios, pictogramas AIGA o la salida de emergencia de Yukio Ota) y <b>2 señales del instituto</b>. Dibújalos en pequeño y escribe de cada uno:', ['sus rasgos: formas geométricas, colores y figura y fondo;', 'qué significa y para qué sirve (informar, obligar, prohibir o avisar);', 'quién lo pone (emisor) y a quién va dirigido (receptor);', 'si es icono o símbolo.']], 'Termina con una frase: ¿en qué se parecen el pictograma de autor y las señales del centro?', ['<b>Ejercicio 3 · Trazados para mi señal.</b> Divide otra página en 6 recuadros y haz un trazado en cada uno, con lápiz duro:', ['cinco paralelas con escuadra y cartabón;', 'una perpendicular a una recta;', 'ángulos de 15º, 75º y 135º con el juego de escuadras;', 'la mediatriz de un segmento;', 'la bisectriz de un ángulo recto (45º: la barra de prohibición);', 'una circunferencia con su diámetro dividido en 5 partes con Thales.']], 'Al lado de cada trazado, escribe <b>para qué parte de una señal lo usarías</b> (por ejemplo: «bisectriz → barra de prohibición»). Debajo, escribe <b>el trazado que más te costó</b>, <b>cómo lo resolviste</b> y con quién lo compartiste.'],
           donde: 'En el cuaderno de artista.',
-          entrega: 'La página del cuaderno, que revisa el profesor.'
+          entrega: 'Las páginas del cuaderno, que revisa el profesor.'
         }, '<div class="fw" data-fw="cotejo"></div>'],
-        ['Trazados exprés', 'Trazar', {
+        ['Mi pictograma del aula de plástica', 'Actividad 2 · 3 ejercicios · sesión 3', {
           cuaderno: true,
-          obj: 'Usar la escuadra, el cartabón y el compás con precisión, y compartir las dificultades para resolverlas.',
-          pasos: [
-            'Divide una página del cuaderno en <b>6 recuadros</b> iguales (con paralelas y perpendiculares).',
-            ['Haz un trazado en cada recuadro, con lápiz duro:', ['cinco paralelas con escuadra y cartabón;', 'una perpendicular a una recta;', 'ángulos de 15º, 75º y 135º con el juego de escuadras;', 'la mediatriz de un segmento;', 'la bisectriz de un ángulo recto (45º: la barra de prohibición);', 'una circunferencia con su diámetro dividido en 5 partes con Thales.']],
-            'Repasa los resultados con lápiz blando y deja las líneas auxiliares finas.',
-            'Debajo, escribe <b>el trazado que más te costó</b> y <b>cómo lo resolviste</b> (sola, solo o con la ayuda de quién).'
-          ],
-          donde: 'En el cuaderno de artista.',
-          entrega: 'La página de trazados, que revisa el profesor.'
-        }, '<div class="fw" data-fw="escala"></div>'],
-        ['Mi pictograma del aula de plástica', 'Diseñar y compartir', {
-          cuaderno: true,
-          obj: 'Diseñar una señal sin palabras para una norma del aula de plástica, trazarla con instrumentos y explicar su significado.',
-          pasos: [
-            'Descarga e imprime la <b>plantilla</b> con el botón de abajo (o pídesela al profesor). Tiene dos hojas.',
-            '<b>Hoja 1 · paso 1:</b> elige <b>una norma</b> de la lista.',
-            '<b>Paso 2:</b> rodea el <b>tipo de señal</b> (obligación, prohibición, advertencia o información).',
-            '<b>Paso 3:</b> haz <b>3 bocetos</b> en las retículas pequeñas, solo con círculos, rectángulos y triángulos. Si dibujas una persona, que sea una figura neutra.',
-            '<b>Paso 4:</b> pásale la <b>prueba de los 3 segundos</b> a un compañero o compañera y mejora el boceto.',
-            '<b>Paso 5:</b> marca los trazados (al menos 2) y los colores (2 + negro).',
-            '<b>Hoja 2:</b> traza el <b>arte final</b> en el cuadrado de 15 × 15 cm siguiendo los 6 pasos, coloréalo y recórtalo.',
-            '<b>Paso 6:</b> escribe qué significa tu señal, a quién va dirigida y para qué sirve, y cuéntalo al grupo cuando se cuelgue.'
-          ],
+          obj: 'Convertir en una señal sin palabras la norma del aula de plástica que más te importa, trazarla con instrumentos y explicar su significado.',
+          pasos: ['Descarga e imprime la <b>plantilla</b> con el botón de abajo (o pídesela al profesor). Tiene dos hojas.', ['<b>Ejercicio 1 · Mi norma y mis bocetos</b> (hoja 1):', ['elige la norma que <b>más te importa</b> y escribe por qué;', 'rodea el tipo de señal (obligación, prohibición, advertencia o información);', 'haz 3 bocetos en las retículas pequeñas, solo con círculos, rectángulos y triángulos (si dibujas una persona, que sea una figura neutra);', 'pásale la prueba de los 3 segundos a un compañero o compañera, valora su boceto con respeto (algo que funciona y un consejo) y mejora el tuyo.']], ['<b>Ejercicio 2 · Arte final</b> (hoja 2):', ['marca los trazados que usarás (al menos 2: mediatriz, bisectriz, circunferencia o Thales) y los colores del código (2 + negro);', 'traza la señal en el cuadrado de 15 × 15 cm siguiendo los 6 pasos;', 'coloréala con colores planos y recórtala.']], ['<b>Ejercicio 3 · Explico mi señal:</b>', ['escribe qué significa, a quién va dirigida y para qué sirve;', 'cuéntalo al grupo cuando se cuelgue en el aula.']]],
           donde: 'Hoja 1 pegada en el cuaderno de artista; hoja 2 (arte final) recortada para la exposición del aula.',
           entrega: 'La hoja 1 en el cuaderno y el arte final, al profesor. Las señales se cuelgan en el aula de plástica.'
-        }, '<p><a class="btn-dl" href="descargas/epva1-n2-plantilla-pictograma.pdf" download>⬇ Descargar la plantilla del pictograma (PDF · 2 hojas A4)</a></p><div class="fw" data-fw="diana"></div>']
+        }, '<p><a class="btn-dl" href="descargas/epva1-n2-plantilla-pictograma.pdf" download>⬇ Descargar la plantilla del pictograma (PDF · 2 hojas A4)</a></p<div class="fw" data-fw="diana"></div>']
       ],
       cuadSi: '📒 Se realiza en el cuaderno de artista', cuadNo: 'No se realiza en el cuaderno de artista',
       cotejoT: 'Lista de cotejo: ¿cómo vas?',
       cotejoP: 'Marca lo que tienes hecho. Las marcas se guardan solo en este dispositivo.',
       grupos: [
-        ['Actividad 1', ['Tengo la escala de iconicidad en 4 casillas.', 'He analizado 3 señales del centro.', 'He escrito cuál se entiende mejor y por qué.']],
-        ['Actividad 2', ['Tengo los 6 trazados.', 'He repasado los resultados.', 'He anotado el que más me costó.']],
-        ['Actividad 3', ['He hecho 3 bocetos y la prueba de los 3 segundos.', 'Tengo el arte final trazado, coloreado y recortado.', 'He explicado mi señal.']]
+        ['Actividad 1', ['Tengo la escala de iconicidad y mi frase.', 'He analizado 1 pictograma de autor y 2 señales del centro.', 'He escrito en qué se parecen.', 'Tengo los 6 trazados.', 'He escrito para qué parte de una señal usaría cada trazado.', 'He anotado el que más me costó y cómo lo resolví.']],
+        ['Actividad 2', ['He elegido mi norma y he escrito por qué me importa.', 'He hecho 3 bocetos y la prueba de los 3 segundos.', 'He valorado con respeto el boceto de un compañero.', 'Tengo el arte final con al menos 2 trazados.', 'Lo he coloreado con el código y recortado.', 'He explicado mi señal.']]
       ],
       progreso: (n, t) => `Llevas ${n} de ${t}`, borrar: 'Borrar mis marcas', confirmar: '¿Seguro? Pulsa otra vez para borrar.'
     },
@@ -342,17 +333,18 @@
       criterio: 'Criterio',
       bloques: [
         ['Actividad 1. Del objeto al pictograma', [
-          ['IL 8.1.1', 'Significado y finalidad de las señales del centro', '8.1', 'Identifica los rasgos de 3 señales de su entorno y expone su significado, emisor, receptor y finalidad, y si son icono o símbolo.', ['No analiza las señales.', 'Analiza 1 o 2 señales con datos incompletos.', 'Analiza las 3 con algún error.', 'Analiza las 3 correctamente.', 'Análisis completo y preciso, con vocabulario de la unidad.']],
-          ['IL 2.2.1', 'Análisis guiado: iconicidad y percepción', '2.2', 'Hace la escala de iconicidad de un objeto y explica qué señal se entiende mejor usando figura y fondo, simplicidad o iconicidad.', ['No hace la escala.', 'Escala incompleta y sin explicación.', 'Escala completa con explicación sencilla.', 'Escala clara y explicación razonada.', 'Escala muy cuidada y juicio bien argumentado.']]]],
-        ['Actividad 2. Trazados exprés', [
-          ['IL 2.1.1', 'Uso de escuadra, cartabón y compás', '2.1', 'Realiza los 6 trazados con los útiles de dibujo técnico, con precisión y limpieza.', ['Menos de 3 trazados o sin útiles.', '3 o 4 trazados con imprecisiones.', 'Los 6 trazados con algún error.', 'Los 6 trazados precisos.', 'Los 6 trazados precisos, limpios y bien presentados.']],
-          ['IL 2.1.2', 'Dificultades y diálogo', '2.1', 'Explica la dificultad que encontró y cómo la resolvió, intercambiando experiencias con sus compañeros.', ['No lo explica.', 'Nombra la dificultad sin explicar.', 'Explica la dificultad y la solución.', 'Explica la solución y con quién la compartió.', 'Reflexión clara que ayuda a otros a resolverla.']]]],
-        ['Actividad 3. Mi pictograma del aula de plástica', [
-          ['IL 6.2.1', 'Mi vivencia, geometrizada', '6.2', 'Representa una norma que vive en el aula de plástica geometrizando el objeto (de forma orgánica a geométrica).', ['No hay pictograma.', 'El objeto no se reconoce o no está geometrizado.', 'Geometrizado con muchas formas o detalles.', 'Geometrizado con pocas formas y bien reconocible.', 'Síntesis excelente: se entiende al instante.']],
-          ['IL 6.2.2', 'Trazados y composición', '6.2', 'Traza el arte final usando al menos 2 trazados y lo compone en la retícula con equilibrio y margen.', ['Sin trazados.', 'Un trazado o composición descentrada.', 'Dos trazados con imprecisiones.', 'Dos o más trazados precisos y composición equilibrada.', 'Trazados impecables y composición muy equilibrada.']],
+          ['IL 2.2.1', 'Análisis guiado: mi escala de iconicidad', '2.2', 'Hace la escala de iconicidad de un objeto y explica, con el vocabulario de la unidad, cuál se reconoce mejor y por qué.', ['No hace la escala.', 'Escala incompleta y sin explicación.', 'Escala completa con explicación sencilla.', 'Escala clara y explicación razonada.', 'Escala muy cuidada y juicio bien argumentado con el vocabulario.']],
+          ['IL 8.1.1', 'Rasgos y finalidad de pictogramas y señales', '8.1', 'Identifica los rasgos básicos (formas, colores, figura y fondo) de un pictograma de autor y de 2 señales del centro, y expone su significado, emisor, receptor y finalidad, y si son icono o símbolo.', ['No analiza los pictogramas.', 'Analiza 1 o 2 con datos incompletos.', 'Analiza los 3 con algún error.', 'Analiza los 3 correctamente y los compara.', 'Análisis completo y preciso, con una comparación bien explicada.']],
+          ['IL 2.1.1', 'Los útiles al servicio de mi idea', '2.1', 'Realiza los 6 trazados con escuadra, cartabón y compás y explica para qué parte de una señal usaría cada uno.', ['Menos de 3 trazados o sin útiles.', '3 o 4 trazados, sin relacionarlos con una señal.', 'Los 6 trazados, con algún uso explicado.', 'Los 6 trazados limpios y con su uso explicado.', 'Los 6 trazados precisos y un uso bien pensado para cada uno.']],
+          ['IL 2.1.2', 'Dificultades y diálogo', '2.1', 'Explica la dificultad que encontró y cómo la resolvió, intercambiando experiencias con sus compañeros.', ['No lo explica.', 'Nombra la dificultad sin explicar.', 'Explica la dificultad y la solución.', 'Explica la solución y con quién la compartió.', 'Reflexión clara que ayuda a otros a resolverla.']]
+        ]],
+        ['Actividad 2. Mi pictograma del aula de plástica', [
+          ['IL 6.2.1', 'Mi vivencia, geometrizada', '6.2', 'Elige la norma del aula de plástica que más le importa, explica por qué y la representa geometrizando el objeto (de forma orgánica a geométrica).', ['No hay pictograma.', 'El objeto no se reconoce o no está geometrizado, y no explica su elección.', 'Geometrizado con muchas formas o detalles; explica brevemente su elección.', 'Geometrizado con pocas formas y bien reconocible; explica su elección.', 'Geometrizado sintético y original que refleja con claridad por qué la norma le importa.']],
           ['IL 2.2.2', 'Forma y color del código; mirada a los demás', '2.2', 'Usa la forma y el color del código según el tipo de señal, valora con respeto el boceto de un compañero y mejora el suyo.', ['No sigue el código.', 'Sigue el código a medias.', 'Sigue el código y hace la prueba.', 'Sigue el código, hace la prueba y mejora su boceto.', 'Código perfecto y comentarios útiles y respetuosos.']],
+          ['IL 6.2.2', 'Trazados y composición', '6.2', 'Traza el arte final usando al menos 2 trazados y lo compone en la retícula con equilibrio y margen.', ['Sin trazados.', 'Un trazado o composición descentrada.', 'Dos trazados con imprecisiones.', 'Dos o más trazados precisos y composición equilibrada.', 'Trazados impecables y composición muy equilibrada.']],
           ['IL 2.1.3', 'Proceso de la intención al arte final', '2.1', 'Sigue el proceso (norma, bocetos, prueba, arte final) con los útiles y sin estereotipos.', ['No sigue el proceso.', 'Salta pasos.', 'Sigue el proceso con algún descuido.', 'Proceso completo y cuidado.', 'Proceso ejemplar y señal inclusiva.']],
-          ['IL 8.1.2', 'Explico mi señal', '8.1', 'Expone por escrito y al grupo qué significa su señal, a quién va dirigida y para qué sirve.', ['No la explica.', 'Explicación incompleta.', 'Explica significado y finalidad.', 'Explicación clara y completa.', 'Explicación clara con vocabulario de la unidad.']]]]
+          ['IL 8.1.2', 'Explico mi señal', '8.1', 'Expone por escrito y al grupo qué significa su señal, a quién va dirigida y para qué sirve.', ['No la explica.', 'Explicación incompleta.', 'Explica significado y finalidad.', 'Explicación clara y completa.', 'Explicación clara con vocabulario de la unidad.']]
+        ]]
       ]
     },
     form: {
@@ -360,17 +352,18 @@
       borrar: 'Borrar', confirmar: '¿Seguro? Pulsa otra vez.',
       cotejo: { titulo: 'Lista de cotejo · actividad 1', items: [
         ['IL 2.2.1', 'Mi escala tiene 4 casillas, de más realista a más abstracta.'],
-        ['IL 8.1.1', 'He analizado 3 señales del centro.'],
-        ['IL 8.1.1', 'De cada una he escrito significado, emisor, receptor y finalidad.'],
-        ['IL 8.1.1', 'He dicho si cada señal es icono o símbolo.'],
-        ['IL 2.2.1', 'He explicado cuál se entiende mejor usando el vocabulario.']] },
+        ['IL 2.2.1', 'He explicado cuál se reconoce mejor usando el vocabulario.'],
+        ['IL 8.1.1', 'He analizado un pictograma de autor y 2 señales del centro.'],
+        ['IL 8.1.1', 'De cada uno he escrito rasgos, significado, emisor, receptor y finalidad.'],
+        ['IL 2.1.1', 'He hecho los 6 trazados y he escrito para qué parte de una señal sirve cada uno.'],
+        ['IL 2.1.2', 'He explicado el trazado que más me costó y cómo lo resolví.']] },
       escala: { titulo: 'Escala de valoración · actividad 2', niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'], items: [
         ['IL 2.1.1', 'Trazo paralelas y perpendiculares con escuadra y cartabón.'],
         ['IL 2.1.1', 'Consigo los ángulos con el juego de escuadras.'],
         ['IL 2.1.1', 'Trazo la mediatriz, la bisectriz y la circunferencia con compás.'],
         ['IL 2.1.1', 'Divido un segmento con Thales.'],
         ['IL 2.1.2', 'Explico el trazado que más me costó y cómo lo resolví.']] },
-      diana: { titulo: 'Diana del pictograma · actividad 3', intro: 'Cada eje es un aspecto de tu señal. Pulsa el anillo en el que estás: cuanto más hacia fuera, mejor. Usa la 1.ª revisión con el boceto y la 2.ª con el arte final.', niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'],
+      diana: { titulo: 'Diana del pictograma · actividad 2', intro: 'Cada eje es un aspecto de tu señal. Pulsa el anillo en el que estás: cuanto más hacia fuera, mejor. Usa la 1.ª revisión con el boceto y la 2.ª con el arte final.', niveles: ['Inicial', 'En proceso', 'Conseguido', 'Destacado'],
         ejes: [['Geometrizado', 'IL 6.2.1'], ['Trazados', 'IL 6.2.2'], ['Forma y color', 'IL 2.2.2'], ['Proceso', 'IL 2.1.3'], ['Explicación', 'IL 8.1.2']], rondas: ['1.ª revisión', '2.ª revisión'] }
     },
     juegos: {
@@ -525,6 +518,10 @@
   if (!document.getElementById('css-epva1n2')) {
     const st = document.createElement('style'); st.id = 'css-epva1n2';
     st.textContent = `
+.e1-fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:14px 0}
+.e1-foto{margin:0;background:#17151c;border:1px solid #3a3742;padding:8px;display:flex;flex-direction:column;gap:6px}
+.e1-foto img{width:100%;height:190px;object-fit:contain;background:#fff;display:block}
+.e1-foto figcaption{font-size:13px;line-height:1.4}.e1-foto small{opacity:.7}
 .fig-p2,.p2-game svg{direction:ltr}
 .fig-p2 text{font-family:var(--body);fill:#f3efe6}
 .fig-p2 .p2-h{font-family:var(--marker);font-size:18px}.fig-p2 .p2-s{font-size:13px}.fig-p2 .p2-t{font-size:13px}
@@ -563,12 +560,12 @@
   NIVEL.crear({
     id: 'epva1-n2', ns: NS, color: 'var(--fluor)', ES,
     DIAS: [
-      [['comunica', 'signos', 'iconicidad', 'percepcion'], [0]],
-      [['utiles', 'paralelas', 'lugares', 'circunferencia'], [1]],
-      [['geometrizar', 'codigo', 'composicion'], [2]]
+      [['comunica', 'signos', 'pictoarte', 'iconicidad', 'percepcion'], [0]],
+      [['utiles', 'paralelas', 'lugares', 'circunferencia'], [0]],
+      [['geometrizar', 'codigo', 'composicion'], [1]]
     ],
     SABER: {
-      comunica: ['EPV.1.B.1', 'EPV.1.D.1'], signos: ['EPV.1.D.1'], iconicidad: ['EPV.1.B.2'], percepcion: ['EPV.1.B.4'],
+      comunica: ['EPV.1.B.1', 'EPV.1.D.1'], signos: ['EPV.1.D.1'], pictoarte: ['EPV.1.B.1', 'EPV.1.D.1'], iconicidad: ['EPV.1.B.2'], percepcion: ['EPV.1.B.4'],
       utiles: ['EPV.1.C.2'], paralelas: ['EPV.1.E.2'], lugares: ['EPV.1.E.2'], circunferencia: ['EPV.1.E.2'],
       geometrizar: ['EPV.1.E.1'], codigo: ['EPV.1.B.3'], composicion: ['EPV.1.B.5']
     },
@@ -577,9 +574,9 @@
       utiles: [['Paralelas y perpendiculares con escuadra y cartabón', 'wFNh_wx_79o', '7 min', 'Arturo Geometría'], ['Cómo dibujar paralelas y perpendiculares con escuadra y cartabón', 'bOYgYUfm_8s', '4 min', 'PDD Profesor de Dibujo'], ['Trazado de ángulos con compás', 't15t_NRqV6U', '5 min', 'Arturo Geometría']],
       codigo: [['Señalización de seguridad', 'kgZsu3Tbylw', '14 min', 'INSST']]
     },
-    ACT_IL: [['IL 8.1.1', 'IL 2.2.1'], ['IL 2.1.1', 'IL 2.1.2'], ['IL 6.2.1', 'IL 6.2.2', 'IL 2.2.2', 'IL 2.1.3', 'IL 8.1.2']],
+    ACT_IL: [['IL 2.2.1', 'IL 8.1.1', 'IL 2.1.1', 'IL 2.1.2'], ['IL 6.2.1', 'IL 2.2.2', 'IL 6.2.2', 'IL 2.1.3', 'IL 8.1.2']],
     figs: {
-      comunica: figComunica, escala: figEscala, percepcion: figPercepcion, utiles: figUtiles, circ: figCirc, geometrizar: figGeometrizar, codigo: figCodigo, reticula: figReticula,
+      comunica: figComunica, fotosPicto: figFotosPicto, escala: figEscala, percepcion: figPercepcion, utiles: figUtiles, circ: figCirc, geometrizar: figGeometrizar, codigo: figCodigo, reticula: figReticula,
       juegoSignos: figJuego('signos'), juegoEscalera: figJuego('escalera'), juegoFondo: figJuego('fondo'), juegoEscuadras: figJuego('escuadras'), juegoDetective: figJuego('detective'), juegoReticula: figJuego('reticula')
     },
     players,
