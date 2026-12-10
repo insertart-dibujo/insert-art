@@ -54,7 +54,7 @@ ol.fases-n2.f8 em{display:none}
     const KEY = 'insertart-' + id + '-cotejo';
 
     /* ---------- vídeos ---------- */
-    const ytLink = ([t, vid, dur, canal]) => `<li><a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener noreferrer" title="${ui().abreYT}"><span class="v-play" aria-hidden="true">▶</span><span><b>${t}</b><small>${canal}${dur ? ' · ' + dur : ''}</small></span></a></li>`;
+    const ytLink = ([t, vid, dur, canal]) => `<li><a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener noreferrer" title="${ui().abreYT}"><span class="v-play" aria-hidden="true">▶</span><span><b>${L(t)}</b><small>${canal}${dur ? ' · ' + dur : ''}</small></span></a></li>`;
     const bloqueVideos = k => VIDEOS[k] ? `<div class="videos"><p>${ui().verMas}</p><ul>${VIDEOS[k].map(ytLink).join('')}</ul></div>` : '';
 
     /* ---------- teoría ---------- */
@@ -194,7 +194,7 @@ ol.fases-n2.f8 em{display:none}
           <section class="videos" aria-labelledby="${id}-vid-t"><h2 id="${id}-vid-t" class="sub-vid">${U.videosT}</h2><p class="v-intro">${U.videosP}</p>
             ${DIAS.map(([ids], d) => { const v = ids.flatMap(k => VIDEOS[k] || []); return v.length ? `<h3>${U.diaK} ${d + 1} · ${U.dias[d]}</h3><ul>${v.map(ytLink).join('')}</ul>` : ''; }).join('')}
             <p class="v-subt">${U.subt}</p></section>
-          ${ES.enlaces ? `<section class="videos"><h2 class="sub-vid">${U.enlacesT}</h2><ul>${ES.enlaces.map(([t, url, d]) => `<li><a href="${url}" target="_blank" rel="noopener noreferrer"><span class="v-play" aria-hidden="true">↗</span><span><b>${L(t)}</b><small>${L(d)}</small></span></a></li>`).join('')}</ul></section>` : ''}
+          ${ES.enlaces ? `<section class="videos"><h2 class="sub-vid">${U.enlacesT}</h2><ul>${((TR() && TR().enlaces) || ES.enlaces).map(([t, url, d]) => `<li><a href="${url}" target="_blank" rel="noopener noreferrer"><span class="v-play" aria-hidden="true">↗</span><span><b>${L(t)}</b><small>${L(d)}</small></span></a></li>`).join('')}</ul></section>` : ''}
         </div>`;
       }
     };

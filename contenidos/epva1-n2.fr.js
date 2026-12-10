@@ -3,6 +3,13 @@
   window.EPVA1N2 = window.EPVA1N2 || {};
   window.EPVA1N2.fr = {
     t: {
+      /* títulos de los vídeos */
+      "Grados de iconicidad: realismo, figuración y abstracción": "Degrés d’iconicité : réalisme, figuration et abstraction",
+      "EPVA. Grados de iconicidad": "EPVA. Degrés d’iconicité",
+      "Paralelas y perpendiculares con escuadra y cartabón": "Parallèles et perpendiculaires avec l’équerre et l’équerre 30/60",
+      "Cómo dibujar paralelas y perpendiculares con escuadra y cartabón": "Comment tracer des parallèles et des perpendiculaires avec les équerres",
+      "Trazado de ángulos con compás": "Tracer des angles au compas",
+      "Señalización de seguridad": "La signalisation de sécurité",
       'Jeroglíficos de la tumba de Seti I': 'Hiéroglyphes de la tombe de Séthi Iᵉʳ',
       'Egipto, hacia 1290-1279 a. C. Relieve pintado': 'Égypte, vers 1290-1279 av. J.-C. Relief peint',
       'Aseos · AIGA': 'Toilettes · AIGA',

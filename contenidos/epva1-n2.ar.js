@@ -3,6 +3,13 @@
   window.EPVA1N2 = window.EPVA1N2 || {};
   window.EPVA1N2.ar = {
     t: {
+      /* títulos de los vídeos */
+      "Grados de iconicidad: realismo, figuración y abstracción": "الدرجات ديال الأيقونية: الواقعية، التشخيص والتجريد",
+      "EPVA. Grados de iconicidad": "EPVA. الدرجات ديال الأيقونية",
+      "Paralelas y perpendiculares con escuadra y cartabón": "المتوازيات والعموديات بالگونيات (escuadra y cartabón)",
+      "Cómo dibujar paralelas y perpendiculares con escuadra y cartabón": "كيفاش ترسم المتوازيات والعموديات بالگونيات",
+      "Trazado de ángulos con compás": "الرسم ديال الزوايا بالبيكار",
+      "Señalización de seguridad": "الإشارات ديال السلامة",
       'Jeroglíficos de la tumba de Seti I': 'هيروغليفية من القبر ديال سيتي الأول',
       'Egipto, hacia 1290-1279 a. C. Relieve pintado': 'مصر، تقريبا 1290-1279 قبل الميلاد. نقش مصبوغ',
       'Aseos · AIGA': 'المراحيض · AIGA',

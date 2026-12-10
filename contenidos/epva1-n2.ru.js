@@ -3,6 +3,13 @@
   window.EPVA1N2 = window.EPVA1N2 || {};
   window.EPVA1N2.ru = {
     t: {
+      /* títulos de los vídeos */
+      "Grados de iconicidad: realismo, figuración y abstracción": "Степени иконичности: реализм, фигуративность и абстракция",
+      "EPVA. Grados de iconicidad": "EPVA. Степени иконичности",
+      "Paralelas y perpendiculares con escuadra y cartabón": "Параллельные и перпендикулярные прямые с помощью угольников",
+      "Cómo dibujar paralelas y perpendiculares con escuadra y cartabón": "Как чертить параллельные и перпендикулярные прямые угольниками",
+      "Trazado de ángulos con compás": "Построение углов циркулем",
+      "Señalización de seguridad": "Знаки безопасности",
       'Jeroglíficos de la tumba de Seti I': 'Иероглифы из гробницы Сети I',
       'Egipto, hacia 1290-1279 a. C. Relieve pintado': 'Египет, около 1290–1279 гг. до н. э. Расписной рельеф',
       'Aseos · AIGA': 'Туалет · AIGA',
